@@ -1,0 +1,4 @@
+Bas: 0.7.5.2.
+Ändrade filer: style.css, index.html, consumer-ui.js, LAS-MIG.txt.
+Individuella korthöjder i hem- och jämförelserutnät. Kopparguld (#C68E56) på befintliga länkar. Fem mörka redaktionella licenskort under demospel, alfabetiskt urval, interna informationslänkar och riskinformation. Ingen roterande bonusreklam eller bonusuppmaning i demovyn.
+Node-syntaxkontroll: godkänd. Chromium-funktionstest: blockerat av ERR_BLOCKED_BY_ADMINISTRATOR. Visuell acceptans återstår. Originaldata och demoimplementering oförändrade.

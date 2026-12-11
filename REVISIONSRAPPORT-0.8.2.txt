@@ -1,0 +1,1 @@
+0.8.2: Varje redaktionellt demokort leder till egen intern informationssida med licenshavare, licensperiod, källreferens, uttagsinformation och riskinformation. Sökfilter påverkas inte. Befintliga kort och guider oförändrade. Externa casinoreklamlänkar under demospel ej införda.

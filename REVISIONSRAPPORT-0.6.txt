@@ -1,0 +1,9 @@
+SPELHÖRNAN 0.6 – Sportsbetting och designjusteringar
+Bas: 0.5. Tidigare ZIP oförändrad.
+SH-UI-015: kontrollerat att generiska Visa guider/Öppna undersida inte finns i besökargränssnittet.
+SH-UI-016: Craps, Sic Bo, Keno, Bingo och Video Poker borttagna från guider, länkar och tillhörande identifierbara arkivutkast. Fem huvudguider kvar.
+SH-UI-017: kompakt tvåspråkig demoinformation, ingen punktlista; ekonomisk risk skiljs från beteenderisk. Inga demospel aktiverade.
+SH-UI-018: Sportsbetting i huvudmeny och sidfot, sökindex, åtta separata ämnessidor med kort redaktionell grund på svenska och engelska. Ingen liveoddsdata, speltips, operatörsrankning eller reklamlänk.
+SH-ADS-001 rev.02: upp till tre sidoannonsytor per sida på startsidan om innehållshöjden räcker, två horisontella prototypytor. Bredare sidoformat vid 1800px. Inga riktiga annonser. Ingen administration. Spelansvarssidan reklamfri.
+Granskning: JavaScript-syntax OK (node --check); inga duplicerade ID:n, brutna interna länkmål eller ensidiga översättningsattribut. Fem huvudguider och åtta sportämnen verifierade i HTML. Tre huvudguiders artikeltexter samt logotyp och originalfotografier oförändrade från 0.5.
+Begränsning: Chromium blockerar lokal fil och syntetisk testadress (ERR_BLOCKED_BY_ADMINISTRATOR). Responsivitet, sökning och navigering är inte praktiskt webbläsarverifierade. Redaktionell faktagranskning och publiceringskontroller återstår. Annonsytornas faktiska antal beror på tillgänglig höjd och bredd.

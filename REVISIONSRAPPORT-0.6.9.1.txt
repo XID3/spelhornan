@@ -1,0 +1,10 @@
+Spelhörnan prototyp 0.6.9.1
+
+Ändring:
+- Enhetlig rubriktypografi infördes för innehållsrubriker i alla huvudflikar.
+- Samma sans-serif-uttryck används nu konsekvent för H1, H2, H3 samt centrala sektions- och korttitlar.
+- Varumärkeslogotyp, navigation och footer-rubriker lämnades oförändrade.
+
+Syfte:
+- Skapa ett mer sammanhållet visuellt uttryck mellan Hem, Bonusar, Casino, Sportsbetting, Spelbibliotek, Guider och Spelansvar.
+- Minska känslan av blandad typografi mellan olika vyer.

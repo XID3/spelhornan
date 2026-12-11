@@ -1,0 +1,31 @@
+Spelhörnan 0.7.0.1 – designprototyp
+Packa upp hela ZIP-filen och öppna index.html i webbläsaren.
+Läs REVISIONSRAPPORT-0.5.txt för ändringar, testresultat och kvarstående arbete.
+Utveckling/artikelutkast.html.txt innehåller arkiverade tomma artikelutkast och ingår inte i besökarnavigeringen.
+Prototypen är inte avsedd för offentlig publicering.
+
+Version 0.6.1: Sportsbetting, fem spelguider, demoinformation och annonslayout. Se REVISIONSRAPPORT-0.6.1.txt.
+
+Version 0.6.3: Se REVISIONSRAPPORT-0.6.3.txt.
+
+Version 0.6.4: Se REVISIONSRAPPORT-0.6.4.txt.
+
+Version 0.6.4.1: Endast tre nya fotografier i Upptäck spelvärlden.
+
+Version 0.6.5: Se REVISIONSRAPPORT-0.6.5.txt.
+
+Version 0.6.6: Se REVISIONSRAPPORT-0.6.6.txt. Internet krävs för externa demospel.
+
+Version 0.6.7: Se REVISIONSRAPPORT-0.6.7.txt.
+
+Version 0.6.8: Se REVISIONSRAPPORT-0.6.8.txt.
+
+Version 0.6.8.1: Direktstart vid lokal prototyptestning (file://). Publicerad/HTTP-version behåller samtyckesspärren tills central samtyckeshantering är klar.
+
+Version 0.6.9: 20 BTG-spel, fyra studior, 80 spel totalt.
+
+Version 0.7.0: kortare introduktion, resultaträknare, avstånd och lokal metadata för spelbiblioteket.
+
+Version 0.7.0.1: lättare rubrikvikt, 600, genomgående.
+
+Version 0.7.6: Individuella korthöjder, kopparguldiga knappar och fem redaktionella licenskort under demospel. Se REVISIONSRAPPORT-0.7.6.txt.

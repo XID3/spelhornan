@@ -1,0 +1,30 @@
+Spelhörnan 0.6.4 – revisionsrapport
+Bas: 0.6.3, oförändrad original-ZIP. Samtliga tidigare HTML-id:n bevarade; 59 guide-, sport-, casino-, bonus-, marknads- och infosidor kvar. Ingen ny saktext om spelbolag eller erbjudanden.
+SH-UI-034: back-home-länk borttagen, logotyp navigerar till #hem.
+SH-UI-035: bild- och rubrikjustering genomförd. De tre valda fotografierna kunde inte hämtas (DNS/nätverksblockering); tidigare bilder och sportillustration kvar. Inga bildrättigheter verifierade för nya bilder.
+SH-UI-036: överflödig licenslänk borttagen på startsidan; myndighetslänk finns på informationssidan.
+SH-UI-037: mörk sökpanel, ikon, overlay, titelprioritering, kategorier, Escape, klick utanför, piltangenter och Enter; svenska/engelska.
+SH-UI-038: fyra footer-kolumner, full logotyp, separat spelansvar, kontakttelefon, befintliga informationssidor. Myndighetslogotyper ej hämtade; textlänkar används. Inga påhittade företagsuppgifter.
+
+Simulerad UX-granskning – 20 hypotetiska perspektiv, inte intervjuer eller uppmätta användarreaktioner:
+1 Förstagångsbesökare: tydligare huvudmeny; platshållare signalerar prototyp.
+2 Återkommande: färre redundanta hemlänkar.
+3 Mobilanvändare: sökpanel inom viewport; kompakt header.
+4 Datoranvändare: sökpanelen öppnas utan omflöde.
+5 Tangentbordsanvändare: Escape och pilnavigering; synligt fokus.
+6 Synsvag: kontrast i mörk panel, inga enbart färgbaserade resultat.
+7 Skärmläsaranvändare: etiketter och live-region; full skärmläsartest återstår.
+8 Svenskspråkig: relevans i titelträffar.
+9 Engelskspråkig: licence/license normalisering.
+10 Slarvstavare: accentnormalisering, ej full fuzzy search.
+11 Guidebesökare: färre orelaterade resultat.
+12 Konsument: tydliga myndighetslänkar i footer.
+13 Riskmedveten: spelansvar kvar.
+14 Stöd­sökande: telefonlänk och externa stödresurser.
+15 Integritetsmedveten: befintliga policysidor kvar; innehåll ej färdigställt.
+16 Designkritiker: återhållsamma färger och avdelare.
+17 Långsam anslutning: gamla lokala bilder kvar; inga externa bildanrop till nya foton.
+18 Smal mobil: panelbredd anpassad; test vid 390 px.
+19 Informationssökare: marknadssidor nås via footer.
+20 Faktagranskare: inga fabricerade erbjudanden eller betyg.
+Andra omgången: titelträffar filtrerar bort svaga brödtextträffar, normalisering av licence/license och accenter, diskret fokus, maximal panelhöjd, sista avdelaren borttagen, mindre header på små skärmar. Ändringar testade i Chromium via direkt inmatning av HTML/CSS/JS och inbäddade gamla bilder. Poker gav tre relevanta titelträffar, Enter navigerade, Escape stängde, språkväxling och licence-sökning fungerade. Mobil 390 px: ingen horisontell överströmning, panel inom viewport. Inga JavaScript-fel observerades i dessa testfall. Node-syntaxkontroll godkänd. file:// och direkt URL blockerade av miljön, komplett lokal Windows-verifiering återstår. Ingen fullständig tillgänglighets- eller regressionsgranskning. Framtida menystruktur och register enligt konkurrentanalysen tillhör senare versioner; ingen ny affiliatefunktion eller aktiv spelintegration. 

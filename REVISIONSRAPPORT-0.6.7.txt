@@ -1,0 +1,10 @@
+Spelhörnan 0.6.7 — 2026-12-09
+Bas: 0.6.6 med 20 ägarlevererade bilder.
+SH-UI-016: Två duplicerade demotexter borttagna; spelansvar och övrig demoinformation kvar.
+SH-UI-017: Förhandsvisning begränsad till 20, komplett bibliotek obegränsat.
+SH-UI-018: Större knapp, laddningstillstånd, timeout och nytt försök. Iframe-load innebär inte verifierad spelstart.
+SH-UI-019: Cover och individuell positionering på vissa bilder. Visuell granskning återstår.
+SH-UI-020: Ingen extra fokusmarkering vid musklick, tangentbordsfokus behålls.
+SH-UI-021: Sex filterknappar, sökning kombineras med studiofilter.
+Test: Node syntax PASS. 20 unika demolänkar och bildfiler PASS. Chromium med inline-kod: förhandsvisning, bläddring, fokus, filter och sökning PASS; iframe-test inte godkänt i blockerad miljö. Fullständig mobil-, språk- och Windows-verifiering samt verklig uppspelning återstår.
+Status: AWAITING PRODUCT OWNER UAT. Ej lanseringsgodkänd.

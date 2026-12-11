@@ -1,0 +1,1 @@
+SH-BUG-002: Lokal prototyp startar demots iframe direkt vid öppning av spelvyn, utan separat godkännandeknapp. Ingen samtyckesflagga sätts automatiskt. HTTP(S) behåller tidigare spärr. Offentlig lansering kräver central samtyckeshantering och granskning av externa tjänster. Övrig kod och spelregister oförändrade.

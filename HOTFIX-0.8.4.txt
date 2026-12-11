@@ -1,0 +1,1 @@
+Gemensam spelbolagsmall: tre visade licens-/datumrader dolda; originaldata oförändrade. Individuell officiell webbplatslänk via befintligt register. JavaScript-syntax och ZIP-integritet kontrollerade. Visuell kontroll och externa länkars tillgänglighet ej testade.

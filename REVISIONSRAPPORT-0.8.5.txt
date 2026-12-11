@@ -1,0 +1,1 @@
+0.8.5: Blackjack – 10 researchavsnitt och källflik, två språk. Originalfiler bevarade. Inga nya länkar till speloperatörer. Källor enligt Work, ej oberoende omgranskade. Statisk kontroll; visuellt test återstår.

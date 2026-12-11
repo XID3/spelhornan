@@ -1,0 +1,8 @@
+Spelhörnan 0.7.0
+SH-UI-025 Kortare introduktion (SV/EN), bibehållen riskinformation.
+SH-UI-027 Dynamisk resultaträknare (SV/EN).
+SH-UI-028 Kompaktare avstånd kring sökfält och filter.
+SH-SEO-001 Språkberoende dokumenttitel och metabeskrivning i biblioteksvyn. Hash-routing och noindex kvarstår; indexerbar routing inför lansering återstår.
+SH-UI-026 Utgår enligt produktägaren. Ingen separat statistiköversikt eller uppräkning av studior i introduktionen.
+Extra: återställd vit rubrikfärg på mörka kategorikort efter typografiändringen.
+Kontroller: JS-syntax, statisk kontroll av 80 oförändrade spelposter och bilder, introduktion och metadata. Chromium blockerade lokal filnavigation (ERR_BLOCKED_BY_ADMINISTRATOR); visuell granskning och praktiska funktionstester återstår. Inga ändringar i demofunktioner.

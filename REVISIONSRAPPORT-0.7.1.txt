@@ -1,0 +1,43 @@
+Spelhörnan – revisionsrapport 0.7.1
+
+Datum: 2026-12-10
+Basversion: 0.7.0.1
+
+Genomförda ändringar
+1. Startsidan
+- Ersatt tomma platshållare med 3 reklammärkta välkomsterbjudanden på startsidan.
+- Lagt in logotyper/bilder för LeoVegas, BetMGM och Expekt.
+- Lagt till externa länkar till respektive spelbolag.
+
+2. Bonusar
+- Byggt om bonussektionen till en dynamisk, datadriven registerlösning i register.js.
+- Lagt in 15 välkomsterbjudanden för LeoVegas, BetMGM, Expekt och GoGoCasino.
+- Stöd för sökning och filtrering per erbjudandetyp: Casino, Live casino, Sportsbook och Kombinerat.
+- Lagt till fullständiga villkor i expanderbara detaljer.
+
+3. Casinoinformation
+- Lagt in dynamiska operatörskort under Svenska casinon och Bettingbolag.
+- Visar licenshavare, licensnummer, lanseringsdatum, betalningar, support, appar, slots/live casino och sportsbook.
+- Lagt till tydlig reklammärkning och externa länkar.
+
+4. Sportsbetting
+- Lagt till dynamisk sektion med utvalda spelbolag även på Sportsbetting-sidan.
+
+5. Reklammärkning och transparens
+- Tydliga "Reklam"-etiketter på kommersiella kort och listor.
+- Uppdaterat sidfotstexter så att de matchar att kommersiella länkar nu förekommer i prototypen.
+
+6. Teknisk struktur
+- Ny datamodell i register.js för framtida adminpanel.
+- Tillagd mapp assets/brands/ för operatörslogotyper.
+- Nya CSS-regler för bonuskort, operatörskort och CTA-länkar.
+
+Källor för innehåll
+- Underlag tillhandahållet i chatten (welcome offers, media IDs, payment methods, support, USPs, compliance, licensnummer och uppskattat spelutbud).
+- Viss licens-/operatörsinformation kompletterad mot offentliga källor för strukturstöd.
+
+Kvar att verifiera före publik lansering
+- Slutliga affiliatelänkar per spelbolag.
+- Slutliga villkors- och landningssidor kopplade till Media IDs.
+- Aktuella licensuppgifter och eventuella framtida bonusändringar.
+- Juridisk finjustering av reklam- och ansvarsdisclaimer inför skarp publicering.

@@ -1,0 +1,14 @@
+(()=>{
+ const page=document.getElementById('casino'), preview=document.getElementById('casino-brand-preview'), demos=document.getElementById('casino-demo-grid');
+ const brands=review75.operators.map(a=>({name:a.name,src:'assets/brands/'+(alias75[a.id]||a.id)+'.webp'}));
+ const track=preview.querySelector('.casino-slide-track086'), images=Array.from(track.querySelectorAll('img')), motion=matchMedia('(prefers-reduced-motion: reduce)');
+ let active=false,timer=null,transitionTimer=null,index=0,previous=[],sliding=false;
+ const cardLink=preview.closest('a');
+ function resetTrack(){clearTimeout(transitionTimer);sliding=false;track.style.transition='none';track.style.transform='translateX(0)';}
+ function showBrand(){resetTrack();images[0].src=brands[index].src;images[1].src=brands[(index+1)%brands.length].src;}
+ function advance(){if(sliding||motion.matches||!active||document.hidden||cardLink.matches(':hover,:focus-within'))return;sliding=true;images[1].src=brands[(index+1)%brands.length].src;track.getBoundingClientRect();track.style.transition='transform 600ms ease-in-out';track.style.transform='translateX(-50%)';transitionTimer=setTimeout(()=>{index=(index+1)%brands.length;showBrand();},650);}
+ function stop(){clearInterval(timer);timer=null;}
+ function start(){stop();if(active&&!motion.matches&&!document.hidden)timer=setInterval(advance,3000);}
+ function sync(){const next=!page.hidden;if(next&&!active){const pool=mockGames.slice();const chosen=[];for(let i=0;i<5&&pool.length;i++){chosen.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);}if(pool.length&&chosen.every(g=>previous.includes(g.id)))chosen[chosen.length-1]=pool.find(g=>!previous.includes(g.id))||pool[0];previous=chosen.map(g=>g.id);demos.replaceChildren(...chosen.map(card));index=0;showBrand();}active=next;if(!active)resetTrack();start();}
+ motion.addEventListener('change',()=>{showBrand();start();});window.addEventListener('hashchange',sync);document.getElementById('language').addEventListener('click',sync);document.addEventListener('visibilitychange',start);sync();
+})();

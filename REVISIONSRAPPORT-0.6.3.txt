@@ -1,0 +1,6 @@
+Spelhörnan 0.6.3 – designprototyp
+Bas: 0.6.2. Originalarkiv oförändrat.
+SH-UI-025–033: Bonusar som egen flik mellan Hem och Casino, neutral bonusöversikt med tre inaktiva informationsplatser, omarbetad utforskarsektion, dekorativa interna länkpilar borttagna, centrerade SVG-bläddringspilar, ny marknadssektion, varmgrå spelansvarssektion, footer utan dubbletter, brödsmulor borttagna. Fyra förberedda marknadsundersidor samt fyra informationssidor för footer. Sökikon och lika stora språkflaggor.
+Befintliga bilder bevarade; sportsektionen använder enkel planillustration eftersom sportfoto saknas.
+Bonusuppgifter, externa casinodestinationer och affiliatelänkar ingår inte. Ingen komplett operatörsdatabas. Informationssidor är utkast.
+Verifiering: Node syntax PASS. Chromium med HTML/CSS/JS inlästa direkt: startsida, karusell, nio navigeringsmål, engelskt språk, sökning, 390 px bredd utan horisontell överströmning, inga JS-fel. Direkt file:// blockerades av testmiljön; lokal Windows-verifiering återstår. Bildernas rendering i lokal filmiljö ej verifierad.

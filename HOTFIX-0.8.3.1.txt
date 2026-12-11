@@ -1,0 +1,1 @@
+Ändrat logotypbild på individuella spelbolagssidor till object-fit: cover, centrerad 16:9. Inga övriga ändringar. Visuell kontroll ej utförd.

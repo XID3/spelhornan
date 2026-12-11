@@ -1,0 +1,1927 @@
+{
+  "schema_version": "1.0.0",
+  "research_id": "SH-RO-001",
+  "project": "Spelhörnan",
+  "checked_on": "2026-12-11",
+  "timezone": "Europe/Stockholm",
+  "locales": [
+    "sv-SE",
+    "en"
+  ],
+  "title": {
+    "sv-SE": "Roulette",
+    "en": "Roulette"
+  },
+  "summary": {
+    "sv-SE": "Hjul, insatser och utbetalningar med verifierade jämförelser mellan vanliga roulettevarianter.",
+    "en": "Wheels, wagers and payouts with checked comparisons of common roulette variants."
+  },
+  "method_notes": [
+    {
+      "id": "ro-note-product",
+      "text": {
+        "sv-SE": "Ingen gemensam RTP anges för studiovarumärken. För Double Ball anges två separata belagda källmodeller och för Lightning den dokumenterade tabellen.",
+        "en": "No shared RTP is assigned to branded products. Double Ball includes two separately evidenced examples and Lightning uses the documented paytable."
+      }
+    },
+    {
+      "id": "ro-note-math",
+      "text": {
+        "sv-SE": "Hjulmatematiken utgår från rättvist, oberoende snurr. En Prison-siffran gäller en förenklad upprepningsregel.",
+        "en": "Wheel mathematics assumes fair, independent spins. The En Prison figure uses a simplified repeat-zero rule."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "ro-overview",
+      "title": {
+        "sv-SE": "Vad är roulette?",
+        "en": "What is roulette?"
+      },
+      "description": {
+        "sv-SE": "Spelaren satsar på var kulan hamnar eller vilket nummer programvaran väljer.",
+        "en": "Players wager on where the ball lands or which number the software selects."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ro-game",
+          "text": {
+            "sv-SE": "Roulette kombinerar ett hjul med numrerade fack och ett bord där insatser kan täcka ett eller flera fack. Hjulets nummer ligger i en särskild ordning. Bordet grupperar i stället numren för att visa möjliga insatser. En riskjämförelse utgår från antalet fack, vilka nummer insatsen täcker och vad en vinst betalar.",
+            "en": "Roulette combines a wheel with numbered pockets and a layout on which bets cover one or more pockets. Wheel numbers follow a particular sequence. The layout groups numbers to show available wagers. A risk comparison starts with the number of pockets, the numbers covered and the win payout."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-modes",
+          "text": {
+            "sv-SE": "Vid fysisk roulette snurrar en kula i ett fysiskt hjul på plats. Vid live roulette strömmas motsvarande händelse från en studio medan insatser läggs digitalt. Bordet kan ha en givare eller automatiserad kulstart. Digital roulette kan i stället använda en slumptalsgenerator som avgör numret och en animation som visar det. Vissa liveprodukter kombinerar fysisk roulette med digital slump för tilläggsfunktioner.",
+            "en": "In physical roulette, a ball spins on a real wheel at the venue. Live roulette streams the physical event from a studio while wagers are placed digitally. The table may have a dealer or an automated ball launch. Digital roulette can use a random number generator to determine the number, with animation showing the outcome. Some live products combine a physical wheel with additional digital randomness."
+          },
+          "source_ids": [
+            "ro-rng",
+            "ro-lightning",
+            "ro-speed",
+            "ro-mass"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-history-section",
+      "title": {
+        "sv-SE": "Roulettens historia",
+        "en": "The history of roulette"
+      },
+      "description": {
+        "sv-SE": "De dokumenterade kasinotraditionerna är säkrare än teorierna om en uppfinnare.",
+        "en": "Documented casino traditions are better established than claims about an inventor."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ro-origins",
+          "text": {
+            "sv-SE": "Roulette utvecklades som kasinospel i Frankrike och var etablerat i Paris kring slutet av 1700-talet och början av 1800-talet. Ursprunget till den exakta hjulkonstruktionen är osäkert. Kopplingen till Blaise Pascal förekommer som ursprungsberättelse och bör inte anges som fastslagen.",
+            "en": "Roulette developed as a casino game in France and was established in Paris around the end of the 18th century and the beginning of the 19th. The origin of the exact wheel design remains uncertain. The attribution to Blaise Pascal is a traditional account and should be treated as unconfirmed."
+          },
+          "source_ids": [
+            "ro-history"
+          ],
+          "evidence_status": "uncertain"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-development",
+          "text": {
+            "sv-SE": "Under 1800-talet utvecklades flera hjul och layouter. Hjulet med en nolla fick fäste i europeisk casinotradition, medan 0 och 00 blev typiska i den vanligaste amerikanska modellen. I dag finns också digitala versioner, livebord och studioprodukter med särskilda multiplikatorer eller fler än en kula.",
+            "en": "Several wheels and layouts developed during the 19th century. The single-zero wheel became established in European casino practice, while 0 and 00 became typical of the common American model. Modern formats also include software titles, live tables and studio products with special multipliers or more than one ball."
+          },
+          "source_ids": [
+            "ro-history",
+            "ro-mass",
+            "ro-lightning",
+            "ro-double"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-rules",
+      "title": {
+        "sv-SE": "Hjulet, spelbordet och avräkningen",
+        "en": "The wheel, layout and settlement"
+      },
+      "description": {
+        "sv-SE": "Så fastställs och betalas ett standardutfall.",
+        "en": "How a standard result is determined and paid."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ro-numbers",
+          "text": {
+            "sv-SE": "Standardhjulet har talen 1–36 och antingen 0 eller både 0 och 00. De röda numren är 1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34 och 36. Övriga nummer från 1 till 36 är svarta. 0 och 00 är normalt gröna och ingår inte i rött/svart, udda/jämnt, lågt/högt, dussin eller kolumn.",
+            "en": "A standard wheel has numbers 1–36 and either 0 or both 0 and 00. The red numbers are 1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34 and 36. The remaining numbers from 1 to 36 are black. 0 and 00 are usually green and are outside red/black, odd/even, low/high, dozens and columns."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-round",
+          "text": {
+            "sv-SE": "Insatser tas emot när bordet är öppet och låses när insatsperioden stänger. I fysisk och live roulette avgör det giltiga fack som kulan stannar i. Ett ogiltigt snurr eller tekniskt avbrott hanteras enligt bordets regler. När utfallet är fastställt förlorar normalt insatser som inte täcker numret. En vinnande insats betalar angiven nettovinst och insatsen återgår. Kvoten 35:1 betyder alltså 35 enheter i nettovinst och 36 totalt tillbaka vid träff.",
+            "en": "Bets are accepted while the table is open and locked when betting closes. In physical and live roulette, the valid pocket in which the ball comes to rest determines the result. A no-spin or technical interruption is handled under table rules. Once the outcome is confirmed, bets that do not cover the number normally lose. A winning bet pays the stated net profit plus the returned stake. Thus 35:1 means 35 units of profit and 36 returned in total on a hit."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-france",
+            "ro-lightning"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-bets",
+      "title": {
+        "sv-SE": "Insatstyper och utbetalningar",
+        "en": "Bet types and payouts"
+      },
+      "description": {
+        "sv-SE": "Tabellen visar vanliga enkelkuleinsatser med nettokvoter.",
+        "en": "The table gives common one-ball wagers with net odds."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "ro-bets-table",
+          "heading": {
+            "sv-SE": "Standardinsatser",
+            "en": "Standard bets"
+          },
+          "columns": [
+            {
+              "sv-SE": "Insats",
+              "en": "Bet"
+            },
+            {
+              "sv-SE": "Täckning",
+              "en": "Coverage"
+            },
+            {
+              "sv-SE": "Nettovinst",
+              "en": "Net payout"
+            },
+            {
+              "sv-SE": "Fack",
+              "en": "Pockets"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ro-bets-table-straight",
+              "cells": [
+                {
+                  "sv-SE": "Straight Up · enskilt nummer",
+                  "en": "Straight Up"
+                },
+                {
+                  "sv-SE": "Ett enskilt fack, exempelvis 17 eller 0.",
+                  "en": "One pocket, such as 17 or 0."
+                },
+                {
+                  "sv-SE": "35:1",
+                  "en": "35:1"
+                },
+                {
+                  "sv-SE": "1",
+                  "en": "1"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-split",
+              "cells": [
+                {
+                  "sv-SE": "Split · två nummer",
+                  "en": "Split"
+                },
+                {
+                  "sv-SE": "Två intilliggande nummer enligt layouten, exempelvis 17 och 20.",
+                  "en": "Two adjacent numbers on the layout, such as 17 and 20."
+                },
+                {
+                  "sv-SE": "17:1",
+                  "en": "17:1"
+                },
+                {
+                  "sv-SE": "2",
+                  "en": "2"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-street",
+              "cells": [
+                {
+                  "sv-SE": "Street · radinsats",
+                  "en": "Street"
+                },
+                {
+                  "sv-SE": "En rad med tre, exempelvis 16–18. Särskilda nollkombinationer kan förekomma.",
+                  "en": "One row of three, such as 16–18. Special zero combinations may exist."
+                },
+                {
+                  "sv-SE": "11:1",
+                  "en": "11:1"
+                },
+                {
+                  "sv-SE": "3",
+                  "en": "3"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-corner",
+              "cells": [
+                {
+                  "sv-SE": "Corner · hörninsats",
+                  "en": "Corner"
+                },
+                {
+                  "sv-SE": "Fyra nummer runt ett hörn, exempelvis 17, 18, 20 och 21.",
+                  "en": "Four numbers sharing a corner, such as 17, 18, 20 and 21."
+                },
+                {
+                  "sv-SE": "8:1",
+                  "en": "8:1"
+                },
+                {
+                  "sv-SE": "4",
+                  "en": "4"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-six",
+              "cells": [
+                {
+                  "sv-SE": "Six Line · två rader",
+                  "en": "Six Line"
+                },
+                {
+                  "sv-SE": "Två angränsande treradiga grupper, exempelvis 16–21.",
+                  "en": "Two adjacent rows of three, such as 16–21."
+                },
+                {
+                  "sv-SE": "5:1",
+                  "en": "5:1"
+                },
+                {
+                  "sv-SE": "6",
+                  "en": "6"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-dozens",
+              "cells": [
+                {
+                  "sv-SE": "Dozens · dussin",
+                  "en": "Dozens"
+                },
+                {
+                  "sv-SE": "1–12, 13–24 eller 25–36.",
+                  "en": "1–12, 13–24 or 25–36."
+                },
+                {
+                  "sv-SE": "2:1",
+                  "en": "2:1"
+                },
+                {
+                  "sv-SE": "12",
+                  "en": "12"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-columns",
+              "cells": [
+                {
+                  "sv-SE": "Columns · kolumner",
+                  "en": "Columns"
+                },
+                {
+                  "sv-SE": "En kolumn, till exempel 1, 4, 7 och vidare i steg om tre till 34. De två andra börjar på 2 respektive 3.",
+                  "en": "One column, for example 1, 4, 7 and so on in steps of three to 34. The other two start on 2 and 3."
+                },
+                {
+                  "sv-SE": "2:1",
+                  "en": "2:1"
+                },
+                {
+                  "sv-SE": "12",
+                  "en": "12"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-color",
+              "cells": [
+                {
+                  "sv-SE": "Red/Black · rött/svart",
+                  "en": "Red/Black"
+                },
+                {
+                  "sv-SE": "Samtliga röda eller samtliga svarta nummer från 1 till 36.",
+                  "en": "All red or all black numbers from 1 to 36."
+                },
+                {
+                  "sv-SE": "1:1",
+                  "en": "1:1"
+                },
+                {
+                  "sv-SE": "18",
+                  "en": "18"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-parity",
+              "cells": [
+                {
+                  "sv-SE": "Odd/Even · udda/jämnt",
+                  "en": "Odd/Even"
+                },
+                {
+                  "sv-SE": "Antingen de udda eller jämna numren från 1 till 36. Båda nollfacken är undantagna.",
+                  "en": "Either the odd or even numbers from 1 to 36. Both zero pockets are excluded."
+                },
+                {
+                  "sv-SE": "1:1",
+                  "en": "1:1"
+                },
+                {
+                  "sv-SE": "18",
+                  "en": "18"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-bets-table-hi-lo",
+              "cells": [
+                {
+                  "sv-SE": "High/Low · högt/lågt",
+                  "en": "High/Low"
+                },
+                {
+                  "sv-SE": "19–36 eller 1–18.",
+                  "en": "19–36 or 1–18."
+                },
+                {
+                  "sv-SE": "1:1",
+                  "en": "1:1"
+                },
+                {
+                  "sv-SE": "18",
+                  "en": "18"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-location",
+          "text": {
+            "sv-SE": "Inside bets placeras på eller mellan numren i rutnätet. Outside bets placeras på de större områdena utanför rutnätet. Valet mellan större och mindre täckning ändrar träffchans och vinststorlek. Vilka specialinsatser som är tillgängliga kan variera.",
+            "en": "Inside bets sit on or between the numbers on the grid. Outside bets occupy the larger areas outside it. Larger or smaller coverage changes the hit probability and payout size. Available special wagers can vary."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-variants",
+      "title": {
+        "sv-SE": "Roulettevarianter och bordsregler",
+        "en": "Roulette variants and table rules"
+      },
+      "description": {
+        "sv-SE": "Hjultyp, nollregel och eventuell tilläggsfunktion behöver kontrolleras var för sig.",
+        "en": "Wheel type, zero rule and any special feature need to be checked individually."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "ro-variant-table",
+          "heading": {
+            "sv-SE": "Standardvarianter och produktnamn",
+            "en": "Standard variants and product names"
+          },
+          "columns": [
+            {
+              "sv-SE": "Variant",
+              "en": "Variant"
+            },
+            {
+              "sv-SE": "Regelskillnader och avräkning",
+              "en": "Rules and settlement differences"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ro-variant-table-european",
+              "cells": [
+                {
+                  "sv-SE": "European Roulette",
+                  "en": "European Roulette"
+                },
+                {
+                  "sv-SE": "Ett nollfack. I basmodellen förlorar vanliga utsidesinsatser när 0 vinner. La Partage eller En Prison gäller enbart där det anges.",
+                  "en": "One zero pocket. In the baseline model, standard outside bets lose on zero. La Partage or En Prison applies where specified."
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-variant-table-american",
+              "cells": [
+                {
+                  "sv-SE": "American Roulette",
+                  "en": "American Roulette"
+                },
+                {
+                  "sv-SE": "Vanligen 0 och 00 utöver 1–36. I en dokumenterad modell finns också ett femnummerfält för 0, 00, 1, 2 och 3 med 6:1 netto.",
+                  "en": "Usually 0 and 00 in addition to 1–36. A documented model also has a five-number wager on 0, 00, 1, 2 and 3 paying 6:1 net."
+                }
+              ],
+              "source_ids": [
+                "ro-mass"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-variant-table-french",
+              "cells": [
+                {
+                  "sv-SE": "French Roulette",
+                  "en": "French Roulette"
+                },
+                {
+                  "sv-SE": "En nolla. Franska regler för klassisk roulette omfattar La Partage och En Prison vid 0 för jämna pengar-insatser, med särskilda villkor för upprepade nollor. Spel med samma namn online kan använda ett urval av reglerna.",
+                  "en": "One zero. French rules for classic roulette provide for La Partage and En Prison on zero for even-money wagers, with specific rules for repeated zeros. Online games with the same name may use a subset of those rules."
+                }
+              ],
+              "source_ids": [
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-variant-table-double-ball",
+              "cells": [
+                {
+                  "sv-SE": "Double Ball Roulette",
+                  "en": "Double Ball Roulette"
+                },
+                {
+                  "sv-SE": "Evolution dokumenterar två kulor och högsta utbetalning 1 300:1. En separat verifierad tvåkulorsmodell betalar 17:1 vid en träff och 34:1 vid två på samma enskilda nummer, med separat dubbelträffinsats på 1 200:1. Evolutions fullständiga tabell bekräftades inte i den öppna produktsidan.",
+                  "en": "Evolution documents two balls and a maximum payout of 1,300:1. A separately verified two-ball model pays 17:1 for one hit and 34:1 for two hits on the same straight number, with a separate 1,200:1 double-hit wager. Evolution’s complete paytable was not confirmed on its public product page."
+                }
+              ],
+              "source_ids": [
+                "ro-double",
+                "ro-double-math"
+              ],
+              "evidence_status": "scope_limited"
+            },
+            {
+              "id": "ro-variant-table-lightning",
+              "cells": [
+                {
+                  "sv-SE": "Lightning Roulette · Evolution",
+                  "en": "Lightning Roulette · Evolution"
+                },
+                {
+                  "sv-SE": "En fysisk kula plus en digital dragning av 1–5 Lucky Numbers med studions visade utbetalningar 50×–500× för utvalda Straight Up-vinster. En Straight Up-vinst utan multiplikator betalar 29:1. Övriga standardinsatser behåller sina ordinarie kvoter i denna produkt.",
+                  "en": "A physical ball plus a digital draw of 1–5 Lucky Numbers, with the studio displaying 50×–500× payouts for selected Straight Up wins. An unmultiplied Straight Up win pays 29:1. Other standard bets keep their ordinary payouts in this product."
+                }
+              ],
+              "source_ids": [
+                "ro-lightning"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-variant-table-speed",
+              "cells": [
+                {
+                  "sv-SE": "Speed Roulette · Evolution",
+                  "en": "Speed Roulette · Evolution"
+                },
+                {
+                  "sv-SE": "Liveformat där studion anger cirka 25 sekunder mellan snurr och att insatser tas medan kulan snurrar. Hastigheten är en produktegenskap. Utbetalningarna följer bordets regler.",
+                  "en": "A live format in which the studio states about 25 seconds between spins and accepts bets while the ball spins. Speed is a product feature. Payouts follow the table’s rules."
+                }
+              ],
+              "source_ids": [
+                "ro-speed"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-variant-table-live",
+              "cells": [
+                {
+                  "sv-SE": "Live Roulette",
+                  "en": "Live Roulette"
+                },
+                {
+                  "sv-SE": "Fysisk kula och digitala insatser. Hjul, tempo, nollregel och eventuell funktion som använder RNG varierar mellan produkter.",
+                  "en": "Physical ball and electronic wagering. Wheel, pace, zero rule and any RNG feature can vary by product."
+                }
+              ],
+              "source_ids": [
+                "ro-speed",
+                "ro-lightning",
+                "ro-double"
+              ],
+              "evidence_status": "variable"
+            }
+          ],
+          "source_ids": [
+            "ro-mass",
+            "ro-france",
+            "ro-double",
+            "ro-lightning",
+            "ro-speed"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-math",
+      "title": {
+        "sv-SE": "Sannolikhet, husets fördel och varians",
+        "en": "Probability, house edge and variance"
+      },
+      "description": {
+        "sv-SE": "Beräkningarna förutsätter ett rättvist hjul med lika sannolika fack.",
+        "en": "Calculations assume a fair wheel with equally likely pockets."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ro-prob",
+          "text": {
+            "sv-SE": "En satsning på k fack av N har träffsannolikhet k/N. Ett enskilt nummer träffar då 1/37 ≈ 2,70 % vid en nolla och 1/38 ≈ 2,63 % vid två. En färg täcker 18 fack och träffar 18/37 ≈ 48,65 % respektive 18/38 ≈ 47,37 %. För netto b:1 och full förlust i övrigt är förväntat nettoutfall per enhet (k/N) × b − (1 − k/N). Husets fördel är motsvarande förväntade nettoförlust.",
+            "en": "A wager covering k of N pockets has hit probability k/N. A single number therefore hits 1/37 ≈ 2.70% on a single-zero wheel and 1/38 ≈ 2.63% on a double-zero wheel. A colour covers 18 pockets and hits 18/37 ≈ 48.65% or 18/38 ≈ 47.37%. With net odds b:1 and a full loss otherwise, expected net return per unit is (k/N) × b − (1 − k/N). The house edge is the corresponding expected net loss."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "recalculated"
+        },
+        {
+          "type": "table",
+          "id": "ro-edge-table",
+          "heading": {
+            "sv-SE": "Husets fördel med olika nollregler",
+            "en": "House edge under different zero rules"
+          },
+          "columns": [
+            {
+              "sv-SE": "Villkor",
+              "en": "Conditions"
+            },
+            {
+              "sv-SE": "Härledning",
+              "en": "Calculation"
+            },
+            {
+              "sv-SE": "Husets fördel",
+              "en": "House edge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ro-edge-table-single",
+              "cells": [
+                {
+                  "sv-SE": "Enkel nolla, standardinsats",
+                  "en": "Single zero, standard bet"
+                },
+                {
+                  "sv-SE": "1/37",
+                  "en": "1/37"
+                },
+                {
+                  "sv-SE": "2,70 %",
+                  "en": "2.70%"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-edge-table-double",
+              "cells": [
+                {
+                  "sv-SE": "Dubbel nolla, standardinsats",
+                  "en": "Double zero, standard bet"
+                },
+                {
+                  "sv-SE": "2/38",
+                  "en": "2/38"
+                },
+                {
+                  "sv-SE": "5,26 %",
+                  "en": "5.26%"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-edge-table-basket",
+              "cells": [
+                {
+                  "sv-SE": "Dubbel nolla, femnummerinsats 6:1",
+                  "en": "Double zero, five-number bet at 6:1"
+                },
+                {
+                  "sv-SE": "1 − 35/38 = 3/38",
+                  "en": "1 − 35/38 = 3/38"
+                },
+                {
+                  "sv-SE": "7,89 %",
+                  "en": "7.89%"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-edge-table-partage",
+              "cells": [
+                {
+                  "sv-SE": "La Partage på enkel nolla och 1:1-insats",
+                  "en": "La Partage on single-zero even-money bet"
+                },
+                {
+                  "sv-SE": "0,5/37 = 1/74",
+                  "en": "0.5/37 = 1/74"
+                },
+                {
+                  "sv-SE": "1,35 %",
+                  "en": "1.35%"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-edge-table-prison",
+              "cells": [
+                {
+                  "sv-SE": "En Prison, idealiserad modell med oförändrad låsning vid ny 0",
+                  "en": "En Prison, simplified model with unchanged imprisonment on another zero"
+                },
+                {
+                  "sv-SE": "Villkorad återbetalning 1/2 efter 0, så 1/74 totalt.",
+                  "en": "Conditional stake recovery of 1/2 after zero, yielding 1/74 overall."
+                },
+                {
+                  "sv-SE": "1,35 % i denna modell",
+                  "en": "1.35% in this model"
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "scope_limited"
+            }
+          ],
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-zero",
+          "text": {
+            "sv-SE": "Med La Partage återbetalas halva en kvalificerad 1:1-insats direkt vid 0. Med En Prison kan insatsen i stället låsas. Ett senare vinnande utfall frigör normalt insatsen utan nettovinst, medan motsatt utfall gör att den förloras. Regler för ny 0 är avgörande. Det franska regelverket för klassisk roulette minskar det aktuella värdet vid upprepade nollor. Tabellen räknar En Prison enligt en särskilt angiven förenklad modell.",
+            "en": "Under La Partage, half of an eligible even-money stake is immediately returned on zero. En Prison may lock the stake instead. A later winning result normally releases the stake without profit, while the opposite result loses it. The rule for another zero matters. The French rules for classic roulette reduce the stake’s effective value after repeated zeros. The table gives En Prison under a specified simplified model."
+          },
+          "source_ids": [
+            "ro-france"
+          ],
+          "evidence_status": "scope_limited"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-dispersion",
+          "text": {
+            "sv-SE": "En rödinsats och en Straight Up-insats har samma förväntade förlust per enhet i standardmodellen med en nolla. Straight Up träffar sällan och betalar mer vid träff, vilket ger väsentligt större varians. En sessions resultat kan därför avvika mycket från långtidsvärdet.",
+            "en": "A wager on red and a Straight Up wager have the same expected loss per unit in standard single-zero roulette. Straight Up hits less often and pays more when it hits, giving substantially greater variance. Session results can therefore be far from their long-run expectation."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "recalculated"
+        }
+      ]
+    },
+    {
+      "id": "ro-myths",
+      "title": {
+        "sv-SE": "Insatssystem och spelmyter",
+        "en": "Betting systems and myths"
+      },
+      "description": {
+        "sv-SE": "Systemen ändrar hur mycket pengar som exponeras för nästa utfall.",
+        "en": "Betting systems change the amount of money exposed to the next outcome."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "ro-systems",
+          "heading": {
+            "sv-SE": "Vanliga insatssystem i korthet",
+            "en": "Common betting systems at a glance"
+          },
+          "columns": [
+            {
+              "sv-SE": "System",
+              "en": "System"
+            },
+            {
+              "sv-SE": "Princip och ekonomisk begränsning",
+              "en": "Principle and financial limitation"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ro-systems-martingale",
+              "cells": [
+                {
+                  "sv-SE": "Martingale",
+                  "en": "Martingale"
+                },
+                {
+                  "sv-SE": "Ökar insatsen efter en förlust, klassiskt genom fördubbling. Exponeringen växer snabbt under en följd av förluster och begränsas av kapital eller bordsgräns.",
+                  "en": "Increases the stake after a loss, classically by doubling. Exposure grows quickly in a run of losses and is constrained by funds or table limits."
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france",
+                "ro-rng",
+                "ro-systems-study"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-systems-fibonacci",
+              "cells": [
+                {
+                  "sv-SE": "Fibonacci",
+                  "en": "Fibonacci"
+                },
+                {
+                  "sv-SE": "Använder talföljden som modell för insatsstorlek. En längre förlustsvit kan ge stora satsningar även när ökningen är gradvis.",
+                  "en": "Uses the number sequence to set stake sizes. A long losing run can still produce large wagers despite gradual increases."
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france",
+                "ro-rng",
+                "ro-systems-study"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-systems-dalembert",
+              "cells": [
+                {
+                  "sv-SE": "D’Alembert",
+                  "en": "D’Alembert"
+                },
+                {
+                  "sv-SE": "Ändrar insatsen stegvis upp efter förlust och ned efter vinst. Fast stegstorlek ändrar inte spelets avräkning.",
+                  "en": "Moves the stake up by a step after a loss and down after a win. Fixed increments do not change game settlement."
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france",
+                "ro-rng",
+                "ro-systems-study"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-systems-paroli",
+              "cells": [
+                {
+                  "sv-SE": "Paroli",
+                  "en": "Paroli"
+                },
+                {
+                  "sv-SE": "Ökar exponeringen under vinstsviter. En senare förlust kan ta tillbaka tidigare netto, beroende på satsad summa.",
+                  "en": "Increases exposure during winning runs. A later loss can consume earlier gains, depending on the amount wagered."
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france",
+                "ro-rng",
+                "ro-systems-study"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-systems-flat",
+              "cells": [
+                {
+                  "sv-SE": "Fast insats · flat betting",
+                  "en": "Flat betting"
+                },
+                {
+                  "sv-SE": "Samma insatsbelopp från omgång till omgång. Det håller beloppet per omgång konstant och har samma husfördel för den valda insatsen.",
+                  "en": "Stakes the same amount each round. The amount per round remains constant and the chosen wager retains its house edge."
+                }
+              ],
+              "source_ids": [
+                "ro-mass",
+                "ro-france",
+                "ro-rng",
+                "ro-systems-study"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ro-mass",
+            "ro-france",
+            "ro-rng",
+            "ro-systems-study"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-fallacy",
+          "text": {
+            "sv-SE": "Spelarens felslut är att tro att ett slumpmässigt utfall blivit mer sannolikt därför att det inte inträffat på länge. I modellen med oberoende snurr ändras inte nästa snurrs sannolikhet efter en viss följd. Varma och kalla nummer är beskrivningar av ett valt urval. Varken urvalet eller ett insatssystem ändrar den väntade förlusten per satsad enhet när samma avräkning gäller.",
+            "en": "The gambler’s fallacy is the belief that a random outcome becomes more likely because it has not occurred for a while. With independent spins, the next spin’s probabilities do not change after a particular sequence. Hot and cold numbers describe a selected sample. Neither the sample nor a stake progression changes expected loss per unit wagered under the same settlement rules."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-rng"
+          ],
+          "evidence_status": "recalculated"
+        }
+      ]
+    },
+    {
+      "id": "ro-terms",
+      "title": {
+        "sv-SE": "Ordlista",
+        "en": "Glossary"
+      },
+      "description": {
+        "sv-SE": "Begrepp på svenska och engelska för bord, hjul och spelmatematik.",
+        "en": "Swedish and English terms for the table, wheel and mathematics."
+      },
+      "blocks": [
+        {
+          "type": "glossary",
+          "id": "ro-glossary",
+          "entries": [
+            {
+              "id": "ro-glossary-ball",
+              "term": {
+                "sv-SE": "Kula · ball",
+                "en": "Ball"
+              },
+              "definition": {
+                "sv-SE": "Det fysiska föremål som landar i ett hjulfack.",
+                "en": "The physical object that lands in a wheel pocket."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-basket",
+              "term": {
+                "sv-SE": "Femnummerinsats · basket bet",
+                "en": "Basket bet"
+              },
+              "definition": {
+                "sv-SE": "Insats på 0, 00, 1, 2 och 3 i en dokumenterad dubbelnollemodell.",
+                "en": "Wager on 0, 00, 1, 2 and 3 in a documented double-zero model."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-betting-layout",
+              "term": {
+                "sv-SE": "Spelbord · betting layout",
+                "en": "Betting layout"
+              },
+              "definition": {
+                "sv-SE": "Nummer och markerade insatsområden.",
+                "en": "Numbers and marked betting areas."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-column",
+              "term": {
+                "sv-SE": "Kolumn · column",
+                "en": "Column"
+              },
+              "definition": {
+                "sv-SE": "En av de tre längsgående grupperna på tolv nummer.",
+                "en": "One of three lengthwise groups of twelve numbers."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-corner",
+              "term": {
+                "sv-SE": "Hörninsats · corner",
+                "en": "Corner"
+              },
+              "definition": {
+                "sv-SE": "Insats på fyra nummer runt ett hörn.",
+                "en": "Bet on four numbers sharing a corner."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-croupier",
+              "term": {
+                "sv-SE": "Croupier · givare",
+                "en": "Croupier · dealer"
+              },
+              "definition": {
+                "sv-SE": "Person som leder spelet vid ett bemannat bord.",
+                "en": "Person who runs the game at a staffed table."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-dolly",
+              "term": {
+                "sv-SE": "Dolly · vinstmarkör",
+                "en": "Dolly · winning marker"
+              },
+              "definition": {
+                "sv-SE": "Markör som visar vinnande nummer på bordet.",
+                "en": "Marker placed on the winning number on the layout."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-dozen",
+              "term": {
+                "sv-SE": "Dussin · dozen",
+                "en": "Dozen"
+              },
+              "definition": {
+                "sv-SE": "Insats på 1–12, 13–24 eller 25–36.",
+                "en": "Wager on 1–12, 13–24 or 25–36."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-en-prison",
+              "term": {
+                "sv-SE": "En Prison · låst insats",
+                "en": "En Prison · imprisoned bet"
+              },
+              "definition": {
+                "sv-SE": "Villkorad avräkning där en insats kan ligga kvar efter 0.",
+                "en": "Conditional settlement under which a bet can remain locked after zero."
+              },
+              "source_ids": [
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-even-money",
+              "term": {
+                "sv-SE": "Jämna pengar · even money",
+                "en": "Even money"
+              },
+              "definition": {
+                "sv-SE": "Utbetalning 1:1 i nettovinst.",
+                "en": "Payout of 1:1 in net profit."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-inside",
+              "term": {
+                "sv-SE": "Inside bet · inre insats",
+                "en": "Inside bet"
+              },
+              "definition": {
+                "sv-SE": "Insats i själva nummerrutnätet.",
+                "en": "Bet within the main number grid."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-la-partage",
+              "term": {
+                "sv-SE": "La Partage · halva åter",
+                "en": "La Partage · half back"
+              },
+              "definition": {
+                "sv-SE": "Halva kvalificerade 1:1-insatsen åter vid 0.",
+                "en": "Half of an eligible even-money stake is returned on zero."
+              },
+              "source_ids": [
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-no-spin",
+              "term": {
+                "sv-SE": "No spin · ogiltigt snurr",
+                "en": "No spin"
+              },
+              "definition": {
+                "sv-SE": "Snurr som ogiltigförklaras enligt reglerna.",
+                "en": "Spin declared invalid under the rules."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-outside",
+              "term": {
+                "sv-SE": "Outside bet · yttre insats",
+                "en": "Outside bet"
+              },
+              "definition": {
+                "sv-SE": "Insats på de större områdena utanför nummerrutnätet.",
+                "en": "Bet on the larger areas outside the number grid."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-pocket",
+              "term": {
+                "sv-SE": "Fack · pocket",
+                "en": "Pocket"
+              },
+              "definition": {
+                "sv-SE": "En numrerad plats på hjulet.",
+                "en": "A numbered position on the wheel."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-rng",
+              "term": {
+                "sv-SE": "Slumptalsgenerator · RNG",
+                "en": "Random number generator · RNG"
+              },
+              "definition": {
+                "sv-SE": "Programvara eller system för slumpvärden som spelet använder.",
+                "en": "Software or a system generating random values used by the game."
+              },
+              "source_ids": [
+                "ro-rng"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-split",
+              "term": {
+                "sv-SE": "Split · tvånummerinsats",
+                "en": "Split"
+              },
+              "definition": {
+                "sv-SE": "Insats på två nummer som delar gräns.",
+                "en": "Bet on two numbers sharing a boundary."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-straight",
+              "term": {
+                "sv-SE": "Straight Up · enskilt nummer",
+                "en": "Straight Up"
+              },
+              "definition": {
+                "sv-SE": "Insats på ett fack.",
+                "en": "Bet on one pocket."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-street",
+              "term": {
+                "sv-SE": "Street · radinsats",
+                "en": "Street"
+              },
+              "definition": {
+                "sv-SE": "Insats på en rad med tre nummer.",
+                "en": "Bet on one row of three numbers."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-glossary-wheel",
+              "term": {
+                "sv-SE": "Roulettehjul · roulette wheel",
+                "en": "Roulette wheel"
+              },
+              "definition": {
+                "sv-SE": "Hjulet med fack där kulan landar.",
+                "en": "Wheel containing the pockets in which the ball can land."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-faq-section",
+      "title": {
+        "sv-SE": "Vanliga frågor om roulette",
+        "en": "Roulette FAQs"
+      },
+      "description": {
+        "sv-SE": "Svar om nollor, vinstkvoter och olika spelformat.",
+        "en": "Answers about zeros, payouts and game formats."
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "id": "ro-faq",
+          "entries": [
+            {
+              "id": "ro-faq-zero",
+              "question": {
+                "sv-SE": "Räknas 0 som jämnt på roulette?",
+                "en": "Is 0 treated as even in roulette?"
+              },
+              "answer": {
+                "sv-SE": "Spelreglerna för jämnt omfattar 2, 4 och vidare till 36. Facket 0 ligger utanför den insatsen och hanteras enligt nollregeln.",
+                "en": "The even wager covers 2, 4 and so on to 36. The 0 pocket is outside that wager and is handled under the zero rule."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-faq-payout",
+              "question": {
+                "sv-SE": "Vad betyder utbetalning 35:1?",
+                "en": "What does a 35:1 payout mean?"
+              },
+              "answer": {
+                "sv-SE": "Den ger 35 enheter i nettovinst och den satsade enheten tillbaka när insatsen vinner.",
+                "en": "It gives 35 units in net profit and returns the staked unit on a win."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-faq-frequency",
+              "question": {
+                "sv-SE": "Gör åtta röda i följd svart sannolikare?",
+                "en": "Do eight reds in a row make black more likely?"
+              },
+              "answer": {
+                "sv-SE": "Vid oberoende snurr med rättvist hjul är nästa svartsannolikhet fortfarande 18/37 eller 18/38 beroende på hjultyp.",
+                "en": "For independent spins on a fair wheel, the next black probability is still 18/37 or 18/38, depending on the wheel."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-rng"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-faq-lapartage",
+              "question": {
+                "sv-SE": "Gäller La Partage för Straight Up?",
+                "en": "Does La Partage apply to Straight Up?"
+              },
+              "answer": {
+                "sv-SE": "Den granskade franska nollregeln gäller insatser som betalar jämna pengar. Straight Up avräknas enligt sin egen utbetalning.",
+                "en": "The French zero rule reviewed applies to even-money bets. Straight Up settles under its own payout."
+              },
+              "source_ids": [
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-faq-live",
+              "question": {
+                "sv-SE": "Har livebord samma vinstchans som digital roulette?",
+                "en": "Does live roulette have the same odds as digital roulette?"
+              },
+              "answer": {
+                "sv-SE": "Vid samma utfallsmodell och utbetalningar kan matematiken vara densamma. Hjultyp, nollregel och tilläggsfunktioner behöver stämma överens.",
+                "en": "They can have the same mathematics if the outcome model and payouts match. Wheel type, zero rule and added features need to agree."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-rng",
+                "ro-lightning"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ro-faq-both-colors",
+              "question": {
+                "sv-SE": "Går det att undvika förlust genom att täcka rött och svart?",
+                "en": "Can betting on both red and black avoid a loss?"
+              },
+              "answer": {
+                "sv-SE": "Med lika stora insatser tar vinsten och förlusten ut varandra på ett rött eller svart nummer. I basmodellen förlorar båda vid 0 och vid 00 där det facket finns.",
+                "en": "With equal wagers, the win and loss offset on a red or black number. In the baseline model both lose on 0 and on 00 where present."
+              },
+              "source_ids": [
+                "ro-mass",
+                "ro-france"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ro-mass",
+            "ro-france"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ro-consumer",
+      "title": {
+        "sv-SE": "Risker och spelansvar",
+        "en": "Risks and safer gambling"
+      },
+      "description": {
+        "sv-SE": "Ekonomisk risk, svenska konsumentskydd och kontaktvägar för stöd.",
+        "en": "Financial risk, Swedish consumer safeguards and sources of support."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ro-risk",
+          "text": {
+            "sv-SE": "Snabba omgångar och samtidiga insatser kan göra den sammanlagda exponeringen större än det belopp som visas på en enskild markering. När utfall med hög utbetalning träffar sällan kan den ekonomiska variationen vara stor även med samma förväntade förlust per satsad enhet.",
+            "en": "Fast rounds and simultaneous wagers can make total exposure larger than the amount on any one marker. When high payouts land rarely, financial variation can be large even at the same expected loss per unit wagered."
+          },
+          "source_ids": [
+            "ro-mass",
+            "ro-speed",
+            "ro-lightning"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-demo",
+          "text": {
+            "sv-SE": "Demospel med virtuella poäng har ingen insats eller vinst i riktiga pengar. Ett demoresultat säger inget om nästa omgång. Vid jämförelse mellan lägen behöver regler, utbetalningstabell och, där det är relevant, spelkonfiguration stämma överens.",
+            "en": "A demo with virtual credits has no real-money stake or prize. A demo result tells you nothing about the next round. Comparisons between modes require matching rules, paytables and, where relevant, game configurations."
+          },
+          "source_ids": [
+            "uk-demo",
+            "ro-mass",
+            "ro-speed",
+            "ro-lightning"
+          ],
+          "evidence_status": "scope_limited"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-swe",
+          "text": {
+            "sv-SE": "Svensklicensierat onlinespel om pengar har 18-årsgräns. Licenshavaren ska registrera spelaren, erbjuda skydd som insättningsgränser och självavstängning samt vidta åtgärder vid tecken på överdrivet spelande. Insättningsgränser anges per dag, vecka och månad. En sänkning gäller omedelbart och en höjning får börja gälla tidigast efter 72 timmar. Spelregler och vinstmöjligheter ska vara lättillgängliga på svenska. Spelreklam ska vara måttfull och får inte riktas särskilt till personer under 18 år. Licens och webbadress kan kontrolleras i Spelinspektionens licensregister. Vid tvist kan konsumenten först klaga skriftligt hos spelbolaget och ta del av Konsumentverkets vägledning.",
+            "en": "Swedish-licensed real-money online gambling is restricted to people aged 18 or over. The licensee must register players, provide safeguards such as deposit limits and self-exclusion, and take action when signs of excessive gambling arise. Deposit limits are set by day, week and month. A decrease applies immediately and an increase can take effect only after at least 72 hours. Rules and opportunities to win must be readily available in Swedish. Gambling advertising must be moderate and cannot be directed specifically at people under 18. The Swedish Gambling Authority’s register lists licences and websites. In a dispute, consumers can first complain in writing to the operator and consult the Swedish Consumer Agency’s guidance."
+          },
+          "source_ids": [
+            "se-act",
+            "se-register",
+            "se-ordinance",
+            "se-responsibility",
+            "se-kov"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ro-support",
+          "text": {
+            "sv-SE": "Spelpaus stänger av dig från spel som kräver registrering hos aktörer med svensk licens. Stödlinjen ger kostnadsfritt och anonymt stöd för spelare och närstående på 020‑81 91 00 och via chatt.",
+            "en": "Spelpaus lets you self-exclude from gambling that requires registration with Swedish-licensed operators. Stödlinjen offers free, anonymous support to players and people close to them via chat and by phone on 020‑81 91 00."
+          },
+          "source_ids": [
+            "se-spelpaus",
+            "se-support"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    }
+  ],
+  "mathematical_references": [
+    {
+      "id": "ro-wheel-math-single-zero-edge",
+      "value": 2.702702703,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Ett enhetligt och rättvist hjul med 37 eller 38 fack och angivna nettokvoter.",
+          "en": "A uniform fair wheel with 37 or 38 pockets and the stated net odds."
+        }
+      },
+      "basis": "single_zero_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-mass",
+        "ro-france"
+      ],
+      "model_id": "ro-wheel-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-wheel-math-double-zero-edge",
+      "value": 5.263157895,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Ett enhetligt och rättvist hjul med 37 eller 38 fack och angivna nettokvoter.",
+          "en": "A uniform fair wheel with 37 or 38 pockets and the stated net odds."
+        }
+      },
+      "basis": "double_zero_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-mass",
+        "ro-france"
+      ],
+      "model_id": "ro-wheel-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-wheel-math-five-number-edge",
+      "value": 7.894736842,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Ett enhetligt och rättvist hjul med 37 eller 38 fack och angivna nettokvoter.",
+          "en": "A uniform fair wheel with 37 or 38 pockets and the stated net odds."
+        }
+      },
+      "basis": "five_number_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-mass",
+        "ro-france"
+      ],
+      "model_id": "ro-wheel-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-wheel-math-single-zero-red-variance",
+      "value": 0.9992695398100804,
+      "metric": "variance_stake_units_squared",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Ett enhetligt och rättvist hjul med 37 eller 38 fack och angivna nettokvoter.",
+          "en": "A uniform fair wheel with 37 or 38 pockets and the stated net odds."
+        }
+      },
+      "basis": "single_zero_red_variance",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-mass",
+        "ro-france"
+      ],
+      "model_id": "ro-wheel-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-wheel-math-single-zero-straight-variance",
+      "value": 34.08035062089116,
+      "metric": "variance_stake_units_squared",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Ett enhetligt och rättvist hjul med 37 eller 38 fack och angivna nettokvoter.",
+          "en": "A uniform fair wheel with 37 or 38 pockets and the stated net odds."
+        }
+      },
+      "basis": "single_zero_straight_variance",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-mass",
+        "ro-france"
+      ],
+      "model_id": "ro-wheel-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-zero-math-la-partage-edge",
+      "value": 1.351351351,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "1:1-insats på enkel nolla. För förenklad En Prison antas att en ny nolla varken frigör eller minskar den låsta insatsen.",
+          "en": "Even-money bet on single zero. Simplified En Prison assumes another zero neither releases nor reduces the locked stake."
+        }
+      },
+      "basis": "la_partage_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-france",
+        "ro-mass"
+      ],
+      "model_id": "ro-zero-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-zero-math-simplified-en-prison-edge",
+      "value": 1.351351351,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "1:1-insats på enkel nolla. För förenklad En Prison antas att en ny nolla varken frigör eller minskar den låsta insatsen.",
+          "en": "Even-money bet on single zero. Simplified En Prison assumes another zero neither releases nor reduces the locked stake."
+        }
+      },
+      "basis": "simplified_en_prison_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ro-france",
+        "ro-mass"
+      ],
+      "model_id": "ro-zero-math",
+      "evidence_status": "recalculated"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ro-history",
+      "publisher": "ETH Zürich / ETH Library",
+      "title": "Roulette",
+      "url": "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/Its-all-math-and-games/roulette.html",
+      "type": "history",
+      "scope": {
+        "sv-SE": "Historisk översikt och skillnader mellan äldre och moderna hjul.",
+        "en": "Historical overview and differences between older and modern wheels."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-france",
+      "publisher": "Légifrance",
+      "title": "Arrêté du 14 mai 2007 relatif à la réglementation des jeux dans les casinos, articles 51–53",
+      "url": "https://www.legifrance.gouv.fr/codes/section_lc/JORFTEXT000000278899/LEGISCTA000006138048/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "Franska regler om spelbord, utbetalningar och hantering av nollor.",
+        "en": "French table rules, payouts and treatment of zeros."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-mass",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Roulette Rules",
+      "url": "https://massgaming.com/wp-content/uploads/RULES-Roulette-9-24-26.pdf",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Regelkatalog, roulette med dubbel och enkel nolla, insatsområden och avräkning.",
+        "en": "Rules catalogue, double- and single-zero roulette, wagers and settlement."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-double",
+      "publisher": "Evolution",
+      "title": "Double Ball Roulette",
+      "url": "https://games.evolution.com/live-casino/live-roulette/double-ball-roulette/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Tvåkulorsprodukt och angiven högsta utbetalning.",
+        "en": "Two-ball product and stated maximum payout."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-double-math",
+      "publisher": "Wizard of Odds",
+      "title": "Double Ball Roulette",
+      "url": "https://wizardofodds.com/games/double-ball-roulette/",
+      "type": "math_reference",
+      "scope": {
+        "sv-SE": "Separat dokumenterat tvåkulorsregelverk, inte bekräftat som Evolutions tabell.",
+        "en": "Separately documented two-ball rules, not confirmed as Evolution’s paytable."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-lightning",
+      "publisher": "Evolution",
+      "title": "Lightning Roulette",
+      "url": "https://games.evolution.com/live-casino/live-roulette/lightning-roulette/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Lucky Numbers, utbetalningar och RNG-tillägg.",
+        "en": "Lucky Numbers, payouts and RNG feature."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-speed",
+      "publisher": "Evolution",
+      "title": "Speed Roulette",
+      "url": "https://games.evolution.com/live-casino/live-roulette/speed-roulette/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Dokumenterat snabbare livebord.",
+        "en": "Documented faster live table."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-systems-study",
+      "publisher": "Journal of Computer Sciences Institute",
+      "title": "Comparison of the effectiveness of roulette betting strategies using Monte Carlo simulation",
+      "url": "https://ph.pollub.pl/index.php/jcsi/article/download/9728/5594",
+      "type": "research",
+      "scope": {
+        "sv-SE": "Exempel på etablerade insatsprogressioner.",
+        "en": "Examples of established stake progressions."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ro-rng",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 7: Generation of random outcomes",
+      "url": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Teknisk referens för korrekt slumputfall och modellering av fysiska spel.",
+        "en": "Technical reference for random outcomes and simulation of physical games."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-act",
+      "publisher": "Sveriges riksdag",
+      "title": "Spellag (2018:1138)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "Licens, registrering, åldersgräns, spelansvar och marknadsföring.",
+        "en": "Licensing, registration, age limits, gambling safeguards and marketing."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-register",
+      "publisher": "Spelinspektionen",
+      "title": "Licensregistret",
+      "url": "https://www2.spelinspektionen.se/licens-o-tillstand/licensregister/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Kontroll av svenska licenser och webbplatser.",
+        "en": "Checking Swedish licences and websites."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-ordinance",
+      "publisher": "Sveriges riksdag",
+      "title": "Spelförordning (2018:1475)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spelforordning-20181475_sfs-2018-1475/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "11 kap. 3 §, tidsperioder och ändring av insättningsgränser.",
+        "en": "Chapter 11, section 3: periods and changes for deposit limits."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-responsibility",
+      "publisher": "Spelinspektionen",
+      "title": "Spelansvar",
+      "url": "https://www.spelinspektionen.se/spelare/spelansvar/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Omsorgsplikt, gränser och konsumentskydd.",
+        "en": "Duty of care, limits and consumer protection."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-kov",
+      "publisher": "Konsumentverket",
+      "title": "Spel om pengar och problem med spelbolag",
+      "url": "https://www.konsumentverket.se/varor-och-tjanster/onlinespel-och-problem-med-spelbolag/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Måttfull marknadsföring och konsumentvägledning vid tvister.",
+        "en": "Moderate marketing and consumer guidance for disputes."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-spelpaus",
+      "publisher": "Spelinspektionen",
+      "title": "Så här fungerar Spelpaus",
+      "url": "https://www.spelpaus.se/sa-har-fungerar-det/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Nationell självavstängning och dess omfattning.",
+        "en": "National self-exclusion and its scope."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-support",
+      "publisher": "Stödlinjen",
+      "title": "Stödlinjen för spelare och anhöriga",
+      "url": "https://stodlinjen.se/",
+      "type": "support",
+      "scope": {
+        "sv-SE": "Kostnadsfritt och anonymt stöd via telefon och chatt.",
+        "en": "Free, anonymous support by phone and chat."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "uk-demo",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 6: Result determination for play-for-free games",
+      "url": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Brittisk teknisk referens för jämförbarhet inom föreskriftens tillämpningsområde.",
+        "en": "British technical reference on comparability within the scope of the standard."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    }
+  ],
+  "calculation_models": [
+    {
+      "id": "ro-wheel-math",
+      "title": {
+        "sv-SE": "Standardhjul och utbetalningar",
+        "en": "Standard wheels and payouts"
+      },
+      "model": {
+        "sv-SE": "Ett enhetligt och rättvist hjul med 37 eller 38 fack och angivna nettokvoter.",
+        "en": "A uniform fair wheel with 37 or 38 pockets and the stated net odds."
+      },
+      "method": {
+        "sv-SE": "För varje standardinsats ger k × (b+1) = 36 insatsens återbetalningsfaktor över antalet möjliga utfall. Femnummerinsatsen vid 6:1 ger 35 i stället. Varians beräknas som E[X²] − E[X]².",
+        "en": "For each standard wager, k × (b+1) = 36 is the numerator of the gross return over the possible outcomes. The five-number wager paying 6:1 instead gives 35. Variance is E[X²] − E[X]²."
+      },
+      "values": {
+        "single_zero_edge": 0.02702702702702703,
+        "double_zero_edge": 0.05263157894736842,
+        "five_number_edge": 0.07894736842105263,
+        "single_zero_red_variance": 0.9992695398100804,
+        "single_zero_straight_variance": 34.08035062089116
+      },
+      "source_ids": [
+        "ro-mass",
+        "ro-france"
+      ],
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ro-zero-math",
+      "title": {
+        "sv-SE": "Särskilda nollregler",
+        "en": "Special zero rules"
+      },
+      "model": {
+        "sv-SE": "1:1-insats på enkel nolla. För förenklad En Prison antas att en ny nolla varken frigör eller minskar den låsta insatsen.",
+        "en": "Even-money bet on single zero. Simplified En Prison assumes another zero neither releases nor reduces the locked stake."
+      },
+      "method": {
+        "sv-SE": "La Partage förlorar en halv insats vid 0, så 1/37 × 1/2. Med förenklad En Prison är den villkorade återbetalningssannolikheten 18/(18+18) = 1/2 när en senare omgång först ger ett annat nummer än 0.",
+        "en": "La Partage loses half the stake on zero, so 1/37 × 1/2. In simplified En Prison, conditional stake recovery occurs with probability 18/(18+18) = 1/2 when a later spin first produces a nonzero number."
+      },
+      "values": {
+        "la_partage_edge": 0.013513513513513514,
+        "simplified_en_prison_edge": 0.013513513513513514
+      },
+      "source_ids": [
+        "ro-france",
+        "ro-mass"
+      ],
+      "evidence_status": "recalculated"
+    }
+  ]
+}

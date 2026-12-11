@@ -1,0 +1,8 @@
+Spelhörnan 0.6.6 – utvecklingsprototyp
+Bas: 0.6.5 (original-ZIP oförändrad).
+20 unika ägarlevererade PLAYIN-URL:er för Nolimit City, svenska och VC0, gemensam dynamisk hashbaserad spelvy, studiofilter med fem studior och Alla spel, sökning i spelbibliotek och global sökpanel. Extern iframe skapas först vid uttryckligt klick och tas bort vid navigering. Inga nya affiliatelänkar eller kommersiella erbjudanden.
+Bildmaterial: titelbaserade platshållare, inga officiella spelbilder har verifierats eller införts.
+Test: Node syntax PASS för app.js och register.js. Chromium med direkt inbäddad HTML/CSS/JS: 20 spelrutter, 20 iframe-inläsningar med simulerat svar, borttagning vid navigering, sökning/filter, bibliotekets bredd vid 390 px, inga JavaScript-sidfel: PASS. Lokala fil-URL:er blockerades i testmiljön. Verkliga PLAYIN-svar, mobilspel, bildrättigheter, full regression, Windows och publiceringsmiljö ej verifierade. Inga slutsatser om leverantörens faktiska tillgänglighet kan dras av simulerade svar.
+Status: utvecklingsprototyp för lokal granskning, inte publiceringsklar.
+
+Bildkomplettering 0.6.6: 20/20 användartillhandahållna WebP-bilder matchade mot spel-ID. Samma kortfunktion används för förhandsvisning och bibliotek. Bilder visas med object-fit:contain för att undvika beskärning. Ingen ändring av demolänkar eller versionsnummer. Visuell webbläsarverifiering återstår.

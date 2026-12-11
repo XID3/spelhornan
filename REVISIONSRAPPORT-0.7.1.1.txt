@@ -1,0 +1,15 @@
+Spelhörnan – revisionsrapport 0.7.1.1
+
+Datum: 2026-12-10
+Basversion: 0.7.1
+
+Genomförda ändringar
+- Lagt till en stor primärknapp i bonuskorten: "Gå till casino".
+- Knappen visas direkt i varje välkomsterbjudande, ovanför "Fullständiga villkor".
+- Länkarna är nu förberedda för framtida affiliatebyte via datafältet `offerUrl` i `register.js`.
+- Nuvarande `offerUrl` pekar till respektive spelbolags ordinarie sida och kan senare bytas till affiliate-URL utan att layouten behöver byggas om.
+- Justerat knappdesignen så den syns tydligt och fungerar responsivt även på mobil.
+
+Teknisk notering
+- Varje operatörspost har fått ett nytt fält: `offerUrl`.
+- Knappen använder i första hand `offer.offerUrl`, annars `operator.offerUrl`, annars `operator.url`.

@@ -1,0 +1,6 @@
+0.6.9 – innehållsuppdatering
+20 BTG-spel och bilder tillagda; Sneaky Slots borttaget ur filter.
+Startsidan: 5 spel per studio, 20 totalt.
+Verifierat: 80 unika spel-ID, 80 bildfiler, oförändrade tidigare 60 poster, JS-syntax, fördelning 5/5/5/5 samt visuell kontroll av nya bildbeskärningar.
+Extra Chilli-bilden innehåller More Chilli; exakt variant behöver bekräftas.
+Extern uppspelning och webbläsartest återstår. Samtyckeslogik oförändrad.

@@ -1,0 +1,11 @@
+SPELHÖRNAN 0.6.1 – ÄNDRINGSLOGG OCH REVISION
+Bas: 0.6, bevarad separat.
+SH-ADS-001 rev.03: två horisontella annonsytor avlägsnade; vertikala sidoytor bevarade. Ingen administration eller aktiv reklam.
+SH-UI-019 rev.03: åtta huvudämnen i Sportsbetting, samlad sportöversikt med 16 sporter, sökning i svenska/engelska namn och alias (NHL, SHL m.fl.). Villkor och integritet nås från relevanta ämnen. Spelbolag flyttade till Casino. Sporttexter är korta redaktionella grunder; inga sportfotografier har lagts till eftersom inga godkända bilder tillhandahållits.
+SH-UI-020: Casinoinformation bytt till Casino, separat huvudsida och fyra kategorier: Svenska casinon, Bettingbolag, Bonusar och erbjudanden, Casinorecensioner. Inga påhittade omdömen, aktörer eller erbjudanden. Grundtexter, inte färdig operatörskatalog.
+SH-UI-021: användarens fotografier införda för Roulette och Spelautomater i guideöversikt och respektive guide. Originalfiler bevarade. Tre tidigare huvudguider bevarade.
+Kontroll 1: interna länkar, lokala bilder, unika id. PASS.
+Kontroll 2: JavaScript-syntax (node --check), CSS-parser på stilmallens översta nivå, översättningsattribut. PASS.
+Kontroll 3: 16 sportposter, åtta sportsämnen, fyra casinoämnen, inga horisontella annonsplatser i HTML. PASS.
+Upptäckt och korrigerat: ny gridklass saknade koppling till tidigare responsiv styling; Casino behövde egen routing och sökindex.
+Praktiskt Chromium-test: BLOCKERAT (ERR_BLOCKED_BY_ADMINISTRATOR på file://). Interaktivitet och visuellt resultat är inte verifierade i webbläsare. Externa länkar och faktauppgifter inte slutgranskade. Bildrättigheter före publicering återstår.

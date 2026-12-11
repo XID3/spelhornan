@@ -1,0 +1,24 @@
+Spelhörnan 0.6.5 – revisionsrapport
+Bas: 0.6.4.1. 62 tidigare sid-ID:n kvar; 64 nu. Alla tidigare WebP-bilder byte-identiska.
+Analys: navigationen bör hjälpa besökaren hitta saklig information; bonusar delas i två kategorier, sportöversikt samlar befintliga 16 sporter, guider grupperas efter nivå. Casino och guider får relaterad information där sidmål finns. Spelansvar förblir tillgängligt.
+SH-UI-039: sökikon utan ram, centrerad; flaggor oförändrade. SH-FUNC-003/004, SH-UI-040, SH-CONT-007/008: två undersidor och tomt gemensamt erbjudanderegister med sök/filter och expanderbara villkor; startsidans tre platser kvar, alfabetisk neutral presentation vid verifierade poster. SH-UI-041/043, SH-FUNC-006, SH-CONT-009: sportfoto, direkta sportlänkar, grupperade guider, FAQ och länkar till saklig bolagsinformation. Sportbilder per sport och interaktiv oddskalkylator ej införda. Bolagsregister har förberedd tom informationsyta, inte fullt dataregister. Inga aktiva erbjudanden, affiliatelänkar, rangordningar eller nya spel.
+Test: Node-syntax båda JS-filerna; tidigare sid-ID:n och bildfiler bevarade. Chromium med direkt inbäddning av HTML/CSS/JS (file:// och navigering till test-URL blockerades).
+bonusar OK
+bonusar/valkomst OK
+bonusar/ovriga OK
+sportsbetting OK
+casinon OK
+guider OK
+spelbibliotek OK
+ansvar OK
+mobile hem 390
+mobile bonusar 390
+mobile bonusar/valkomst 390
+mobile sportsbetting 390
+mobile casinon 390
+mobile guider 390
+mobile spelbibliotek 390
+mobile ansvar 390
+PASS: no page errors
+
+Ej verifierat: komplett visuellt webbläsartest med bilder, Windows file://, full regression, register med verkliga uppgifter, bildrättigheter.

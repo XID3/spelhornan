@@ -1,0 +1,23 @@
+SPELHÖRNAN 0.5 — SH-DR-001
+Underlag: uppladdad 0.4.2. Designprototyp, ej för publicering.
+DR-001: redundanta länkar borttagna.
+DR-002: tydligare startsidesrubrik och introduktion.
+DR-003: illustration ersatt av befintligt blackjackfoto och relevant guideinnehåll. Licensinformation finns kvar i marknadssektionen.
+DR-004: förbättrad artikeltypografi, rubrikmarkeringar, tabeller och källsektion.
+DR-005: 110 tomma utkast arkiverade i utveckling/artikelutkast.html.txt. Ämnesöversikterna visar korta beskrivningar utan tomma länkar; sju övriga spel har korta introduktioner, ej fullständiga guider.
+DR-006: tre dubbla ID:n och fem brutna spelautomatlänkar korrigerade.
+DR-007: Om Spelhörnan och redaktionella principer tillagda; verkliga avsändar-/kontaktuppgifter återstår.
+DR-008: systemfontprofil med Inter/Segoe UI fallback, inga fontfiler eller externa fontanrop. Exakt typsnitt beror på dator.
+DR-009: större menylänkar och aktiv sida.
+DR-010: sammanhängande ämnesnavigation.
+DR-011: kopparaccent i rubriker och navigering.
+DR-012: guideöversikt i responsiv grid, ingen intern scroll.
+DR-013: gemensam innehållsbredd 1120 px, läsbredd 780 px.
+DR-014: utbyggd sidfot; juridiska villkor och kontaktuppgifter återstår.
+DR-015: två neutrala 160x600-annonsplatser från 1510 px; dolda på spelansvar och Om. Inga verkliga annonser eller administration.
+DR-016: lokal sökning över guider och ämnen.
+DR-017: källsektioner och redaktionella principer. Slutlig faktagranskning och verifierade uppdateringsdatum återstår.
+DR-018: dynamiska sidtitlar och beskrivningar; noindex för prototyp. Riktiga URL:er och produktions-SEO återstår hos Codex.
+DR-019: responsiv CSS för ämnesknappar, sökning, guideöversikt och sidfot. Praktisk mobilverifiering återstår.
+DR-020: språkknapp visar aktivt språk.
+KONTROLLER: Node syntax PASS; CSS-parse PASS; 28 interna navigeringsmål PASS; 45 unika ID PASS; lokala resurser PASS; tvåspråkiga attribut PASS; bild-alt PASS; originalbilder, logotyp och huvudguidernas artikeltexter bevarade PASS. Chromium nekade både file:// och lokal HTTP med ERR_BLOCKED_BY_ADMINISTRATOR. Inga praktiska webbläsartester eller visuella resultat kan därför hävdas. Externa länkar och faktainnehåll inte verifierade i denna revision. Ingen publicering. Inga casinon rankade eller annonser aktiverade.

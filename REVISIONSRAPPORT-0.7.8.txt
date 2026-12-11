@@ -1,0 +1,2 @@
+0.7.8
+Fem unika redaktionella informationskort väljs vid öppning av demospel, med nytt urval vid navigering. Synlig rubrik, introduktion och licensdatum borttagna. Intern informationslänk filtrerar licensregistret. Riskinformation, befintlig kortdesign och övriga data bevarade. Inga nya externa spellänkar eller reklamlänkar. Syntax och paket kontrolleras; visuellt webbläsartest ej genomfört.

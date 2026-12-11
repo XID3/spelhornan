@@ -1,0 +1,2444 @@
+{
+  "schema_version": "1.0.0",
+  "research_id": "SH-PK-001",
+  "project": "Spelhörnan",
+  "checked_on": "2026-12-11",
+  "timezone": "Europe/Stockholm",
+  "locales": [
+    "sv-SE",
+    "en"
+  ],
+  "title": {
+    "sv-SE": "Poker",
+    "en": "Poker"
+  },
+  "summary": {
+    "sv-SE": "Regler, handrankningar och spelvarianter med fokus på skillnaderna mellan deltagarpoker och casinopoker.",
+    "en": "Rules, hand rankings and variants, with a focus on the differences between player-versus-player and house-banked poker."
+  },
+  "method_notes": [
+    {
+      "id": "pk-note-casinos",
+      "text": {
+        "sv-SE": "Regulatorns casinopokerregler är exempel på dokumenterade spelmodeller utanför Sverige. Svenska bord kan ha andra villkor.",
+        "en": "The regulator’s house-banked poker rules are documented examples from outside Sweden. Swedish tables may use other terms."
+      }
+    },
+    {
+      "id": "pk-note-history",
+      "text": {
+        "sv-SE": "Skilj samtida dokument från senare minnesbilder. Ingen ensam upphovsperson anges.",
+        "en": "Contemporary documents and later recollections are distinct. No sole inventor is identified."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "pk-overview",
+      "title": {
+        "sv-SE": "Vad är poker?",
+        "en": "What is poker?"
+      },
+      "description": {
+        "sv-SE": "Poker omfattar flera kortspel med olika upplägg och motståndare.",
+        "en": "Poker covers several card games with different rules and opponents."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "pk-objective",
+          "text": {
+            "sv-SE": "I deltagarpoker tävlar spelarna om en pott av satsningar. En spelare vinner antingen när alla andra lägger sig eller genom att ha den bästa kvalificerade handen vid showdown. En del varianter delar potten mellan en hög och en låg hand.",
+            "en": "In player-versus-player poker, players compete for a pot made up of bets. A player wins when everyone else folds or by showing the best qualifying hand at showdown. Some variants split the pot between a high hand and a low hand."
+          },
+          "source_ids": [
+            "pk-games",
+            "pk-hilo"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "table",
+          "id": "pk-context",
+          "heading": {
+            "sv-SE": "Vem spelar du mot?",
+            "en": "Who are you playing against?"
+          },
+          "columns": [
+            {
+              "sv-SE": "Miljö",
+              "en": "Setting"
+            },
+            {
+              "sv-SE": "Motpart och upplägg",
+              "en": "Opponent and format"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-context-home",
+              "cells": [
+                {
+                  "sv-SE": "Traditionell poker",
+                  "en": "Traditional poker"
+                },
+                {
+                  "sv-SE": "Vid ett fysiskt bord tävlar deltagarna om potten. Husregler kan styra giv, insatser och tvister.",
+                  "en": "At a physical table, participants compete for the pot. House rules may govern dealing, bets and disputes."
+                }
+              ],
+              "source_ids": [
+                "pk-games",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-context-online",
+              "cells": [
+                {
+                  "sv-SE": "Nätpoker",
+                  "en": "Online poker"
+                },
+                {
+                  "sv-SE": "Digitalt bord med automatiserad giv och avräkning. I vanliga pokerrum tävlar deltagarna mot varandra.",
+                  "en": "A digital table with automated dealing and settlement. In standard poker rooms, participants compete against one another."
+                }
+              ],
+              "source_ids": [
+                "pk-games",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-context-casino",
+              "cells": [
+                {
+                  "sv-SE": "Casinopoker mot huset",
+                  "en": "House-banked casino poker"
+                },
+                {
+                  "sv-SE": "Exempelvis Three Card Poker eller Caribbean Stud. Givarens hand och utbetalningstabellen styr avräkningen. Ett casino kan också ha separata bord med deltagarpoker.",
+                  "en": "Examples include Three Card Poker and Caribbean Stud. The dealer’s hand and the paytable determine settlement. A casino may also host separate player-versus-player tables."
+                }
+              ],
+              "source_ids": [
+                "pk-casino",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-games",
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-history-section",
+      "title": {
+        "sv-SE": "Pokerns historia",
+        "en": "The history of poker"
+      },
+      "description": {
+        "sv-SE": "Tidiga beskrivningar dokumenterar hur spelet spreds och förändrades.",
+        "en": "Early accounts document how the game spread and changed."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "pk-origins",
+          "text": {
+            "sv-SE": "Poker är belagt i USA under 1800-talets första hälft. James Hildreth beskriver spelet i tryck 1836. Joseph Crowells memoarer från 1844 återger spel i New Orleans 1829. Tidig poker spelades bland annat med 20 kort. Franskt poque och persiskt as nas förekommer i teorier om släktskap, men en direkt utvecklingslinje är osäker.",
+            "en": "Poker is documented in the United States in the first half of the 19th century. James Hildreth described it in print in 1836. Joseph Crowell’s memoirs, published in 1844, recount play in New Orleans in 1829. Some early forms used 20 cards. French poque and Persian as nas appear in theories of ancestry, but a direct line of development is uncertain."
+          },
+          "source_ids": [
+            "pk-history"
+          ],
+          "evidence_status": "uncertain"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-modern",
+          "text": {
+            "sv-SE": "En lek med 52 kort fick genomslag under 1800-talet. Dragpoker och stud utvecklades i olika riktningar. Texas Hold’em blev senare ett centralt turneringsspel, bland annat genom World Series of Poker. Under 1990-talet växte organiserad nätpoker fram. Planet Poker 1998 är ett tidigt rapporterat exempel på nätpoker om pengar. Nätet gjorde cash games och turneringar möjliga vid digitala bord.",
+            "en": "The 52-card deck became widely used in the 19th century. Draw and stud poker developed along different lines. Texas Hold’em later became a major tournament game, including at the World Series of Poker. Organised online poker emerged in the 1990s. Planet Poker in 1998 is an early reported example of online real-money poker. Digital tables supported both cash games and tournaments."
+          },
+          "source_ids": [
+            "pk-history",
+            "pk-internet",
+            "pk-internet-confirm",
+            "pk-skill"
+          ],
+          "evidence_status": "scope_limited"
+        }
+      ]
+    },
+    {
+      "id": "pk-rules",
+      "title": {
+        "sv-SE": "Spelregler och handens förlopp",
+        "en": "Rules and the course of a hand"
+      },
+      "description": {
+        "sv-SE": "Texas Hold’em visar hur en vanlig pokergiv är uppbyggd. Andra varianter kan ha en annan giv och turordning.",
+        "en": "Texas Hold’em illustrates a typical poker hand. Other variants may use different dealing and betting orders."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "pk-stakes",
+          "text": {
+            "sv-SE": "Dealer button markerar den nominella givarplatsen och flyttar normalt ett steg medsols efter varje hand. Vid fler än två spelare lägger platserna närmast till vänster liten respektive stor mörk. I heads-up är knappen liten mörk. En ante är en obligatorisk satsning enligt bordets regler. Alla kan betala varsin ante, eller så kan en plats betala en gemensam ante i exempelvis en turnering. I fixed limit har satsningar fasta steg. Pot limit begränsar den största satsningen enligt pottens storlek och synbeloppet, medan no limit begränsas av de marker som kan satsas.",
+            "en": "The dealer button marks the nominal dealer position and normally moves one seat clockwise after each hand. With more than two players, the next seats to the left post the small and big blinds. Heads-up, the button posts the small blind. An ante is a compulsory contribution set by the table rules. Each player may pay one, or one seat may post a common ante in a tournament, for example. Fixed limit uses set betting increments. Pot limit caps wagers based on the pot and the amount to call, while no limit is constrained by the chips that can be wagered."
+          },
+          "source_ids": [
+            "pk-holdem",
+            "pk-tda",
+            "pk-games"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "table",
+          "id": "pk-sequence",
+          "heading": {
+            "sv-SE": "Texas Hold’em från giv till avräkning",
+            "en": "Texas Hold’em from deal to settlement"
+          },
+          "columns": [
+            {
+              "sv-SE": "Skede",
+              "en": "Stage"
+            },
+            {
+              "sv-SE": "Förlopp",
+              "en": "Procedure"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-sequence-preflop",
+              "cells": [
+                {
+                  "sv-SE": "Preflop",
+                  "en": "Preflop"
+                },
+                {
+                  "sv-SE": "Två privata kort per spelare. Vid fler än två börjar satsningen normalt direkt till vänster om stora mörken.",
+                  "en": "Two private cards per player. With more than two players, betting normally starts immediately to the left of the big blind."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-sequence-flop",
+              "cells": [
+                {
+                  "sv-SE": "Flop",
+                  "en": "Flop"
+                },
+                {
+                  "sv-SE": "Tre gemensamma kort läggs upp. Efter floppen börjar normalt första aktiva platsen till vänster om knappen.",
+                  "en": "Three community cards are dealt face up. After the flop, the first active seat to the left of the button normally acts first."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-sequence-turn",
+              "cells": [
+                {
+                  "sv-SE": "Turn",
+                  "en": "Turn"
+                },
+                {
+                  "sv-SE": "Ett fjärde gemensamt kort och en satsningsrunda.",
+                  "en": "A fourth community card and another betting round."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-sequence-river",
+              "cells": [
+                {
+                  "sv-SE": "River",
+                  "en": "River"
+                },
+                {
+                  "sv-SE": "Ett femte gemensamt kort och sista satsningsrundan.",
+                  "en": "A fifth community card and the final betting round."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-sequence-showdown",
+              "cells": [
+                {
+                  "sv-SE": "Showdown",
+                  "en": "Showdown"
+                },
+                {
+                  "sv-SE": "Återstående händer bedöms enligt regelverket. Bästa femkortshand ur egna och gemensamma kort vinner eller delar potten.",
+                  "en": "Remaining hands are assessed under the rules. The best five-card hand from private and community cards wins or shares the pot."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-holdem",
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "table",
+          "id": "pk-actions",
+          "heading": {
+            "sv-SE": "Spelarens alternativ",
+            "en": "Player actions"
+          },
+          "columns": [
+            {
+              "sv-SE": "Begrepp",
+              "en": "Action"
+            },
+            {
+              "sv-SE": "Innebörd",
+              "en": "Meaning"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-actions-fold",
+              "cells": [
+                {
+                  "sv-SE": "Fold · lägga sig",
+                  "en": "Fold"
+                },
+                {
+                  "sv-SE": "Ge upp handen och rätten till potten. Tidigare satsade marker ligger kvar.",
+                  "en": "Give up the hand and any claim to the pot. Previously committed chips stay in the pot."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-actions-check",
+              "cells": [
+                {
+                  "sv-SE": "Check · passa",
+                  "en": "Check"
+                },
+                {
+                  "sv-SE": "Fortsätt utan att lägga in fler marker när det saknas ett belopp att syna.",
+                  "en": "Continue without committing more chips when there is no outstanding amount to call."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-actions-call",
+              "cells": [
+                {
+                  "sv-SE": "Call · syna",
+                  "en": "Call"
+                },
+                {
+                  "sv-SE": "Matcha beloppet som krävs för att fortsätta, eller gå all-in för mindre om stacken är mindre.",
+                  "en": "Match the required amount, or go all-in for less if the stack is smaller."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-actions-bet",
+              "cells": [
+                {
+                  "sv-SE": "Bet · satsa",
+                  "en": "Bet"
+                },
+                {
+                  "sv-SE": "Öppna satsningen på den aktuella rundan.",
+                  "en": "Open betting on the current round."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-actions-raise",
+              "cells": [
+                {
+                  "sv-SE": "Raise · höja",
+                  "en": "Raise"
+                },
+                {
+                  "sv-SE": "Öka en befintlig satsning. Minsta höjning och om en kort all-in öppnar satsningen igen beror på reglerna.",
+                  "en": "Increase an existing bet. Minimum raise and whether a short all-in reopens betting depend on the rules."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-holdem",
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-pots",
+          "text": {
+            "sv-SE": "All-in betyder att spelaren satsar sin återstående stack. Huvudpotten består av matchade bidrag upp till den nivå spelaren kan delta i. Ytterligare matchade satsningar mellan övriga bildar en eller flera sidopotter. Endast spelare med rätt till respektive pott kan vinna den. En markerrest efter delning hanteras enligt bordets regler, till exempel TDA:s placeringsregel för knappspel.",
+            "en": "All-in means committing the remainder of a player’s stack. The main pot comprises matched contributions up to the level that player is eligible for. Additional matched bets among other players form one or more side pots. Only eligible players can win a given pot. The table rules allocate any odd chip after a split, for example the TDA’s positional rule in button games."
+          },
+          "source_ids": [
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-hand-ranks",
+      "title": {
+        "sv-SE": "Handrankning och lika händer",
+        "en": "Hand rankings and ties"
+      },
+      "description": {
+        "sv-SE": "Rangordningen gäller vanliga femkortsspel som Texas Hold’em och Omaha High.",
+        "en": "The ranking applies to standard five-card high games such as Texas Hold’em and Omaha High."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "pk-hand-table",
+          "heading": {
+            "sv-SE": "De tio etablerade handnamnen",
+            "en": "The ten established hand names"
+          },
+          "columns": [
+            {
+              "sv-SE": "Rang",
+              "en": "Rank"
+            },
+            {
+              "sv-SE": "Hand",
+              "en": "Hand"
+            },
+            {
+              "sv-SE": "Beskrivning",
+              "en": "Description"
+            },
+            {
+              "sv-SE": "Exempel",
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-hand-table-royal",
+              "cells": [
+                {
+                  "sv-SE": "1",
+                  "en": "1"
+                },
+                {
+                  "sv-SE": "Royal flush",
+                  "en": "Royal flush"
+                },
+                {
+                  "sv-SE": "Esshög färgstege.",
+                  "en": "Ace-high straight flush."
+                },
+                {
+                  "sv-SE": "A♠ K♠ Q♠ J♠ 10♠",
+                  "en": "A♠ K♠ Q♠ J♠ 10♠"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-straight-flush",
+              "cells": [
+                {
+                  "sv-SE": "2",
+                  "en": "2"
+                },
+                {
+                  "sv-SE": "Färgstege · straight flush",
+                  "en": "Straight flush"
+                },
+                {
+                  "sv-SE": "Fem i följd i samma färg, här under esshög.",
+                  "en": "Five consecutive ranks in one suit, shown below ace-high."
+                },
+                {
+                  "sv-SE": "9♥ 8♥ 7♥ 6♥ 5♥",
+                  "en": "9♥ 8♥ 7♥ 6♥ 5♥"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-quads",
+              "cells": [
+                {
+                  "sv-SE": "3",
+                  "en": "3"
+                },
+                {
+                  "sv-SE": "Fyrtal · four of a kind",
+                  "en": "Four of a kind"
+                },
+                {
+                  "sv-SE": "Fyra kort av samma valör.",
+                  "en": "Four cards of one rank."
+                },
+                {
+                  "sv-SE": "7♠ 7♥ 7♦ 7♣ Q♦",
+                  "en": "7♠ 7♥ 7♦ 7♣ Q♦"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-full-house",
+              "cells": [
+                {
+                  "sv-SE": "4",
+                  "en": "4"
+                },
+                {
+                  "sv-SE": "Kåk · full house",
+                  "en": "Full house"
+                },
+                {
+                  "sv-SE": "Triss och par av olika valörer.",
+                  "en": "Three of one rank and a pair of another."
+                },
+                {
+                  "sv-SE": "K♠ K♥ K♦ 4♣ 4♥",
+                  "en": "K♠ K♥ K♦ 4♣ 4♥"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-flush",
+              "cells": [
+                {
+                  "sv-SE": "5",
+                  "en": "5"
+                },
+                {
+                  "sv-SE": "Färg · flush",
+                  "en": "Flush"
+                },
+                {
+                  "sv-SE": "Fem kort i samma färg, utan stege.",
+                  "en": "Five cards in one suit, without a straight."
+                },
+                {
+                  "sv-SE": "A♦ Q♦ 9♦ 6♦ 2♦",
+                  "en": "A♦ Q♦ 9♦ 6♦ 2♦"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-straight",
+              "cells": [
+                {
+                  "sv-SE": "6",
+                  "en": "6"
+                },
+                {
+                  "sv-SE": "Stege · straight",
+                  "en": "Straight"
+                },
+                {
+                  "sv-SE": "Fem i följd i minst två färger.",
+                  "en": "Five consecutive ranks across at least two suits."
+                },
+                {
+                  "sv-SE": "10♠ 9♦ 8♣ 7♥ 6♠",
+                  "en": "10♠ 9♦ 8♣ 7♥ 6♠"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-trips",
+              "cells": [
+                {
+                  "sv-SE": "7",
+                  "en": "7"
+                },
+                {
+                  "sv-SE": "Triss · three of a kind",
+                  "en": "Three of a kind"
+                },
+                {
+                  "sv-SE": "Tre kort av en valör och två olika sidokort.",
+                  "en": "Three cards of one rank and two unrelated side cards."
+                },
+                {
+                  "sv-SE": "5♠ 5♥ 5♣ K♦ 8♠",
+                  "en": "5♠ 5♥ 5♣ K♦ 8♠"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-two-pair",
+              "cells": [
+                {
+                  "sv-SE": "8",
+                  "en": "8"
+                },
+                {
+                  "sv-SE": "Tvåpar · two pair",
+                  "en": "Two pair"
+                },
+                {
+                  "sv-SE": "Två olika par och ett sidokort.",
+                  "en": "Two different pairs and one side card."
+                },
+                {
+                  "sv-SE": "J♥ J♣ 3♦ 3♠ A♣",
+                  "en": "J♥ J♣ 3♦ 3♠ A♣"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-one-pair",
+              "cells": [
+                {
+                  "sv-SE": "9",
+                  "en": "9"
+                },
+                {
+                  "sv-SE": "Par · one pair",
+                  "en": "One pair"
+                },
+                {
+                  "sv-SE": "Ett par och tre sidokort av olika valör.",
+                  "en": "One pair and three side cards of distinct ranks."
+                },
+                {
+                  "sv-SE": "8♥ 8♦ Q♣ 6♦ 2♠",
+                  "en": "8♥ 8♦ Q♣ 6♦ 2♠"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-hand-table-high-card",
+              "cells": [
+                {
+                  "sv-SE": "10",
+                  "en": "10"
+                },
+                {
+                  "sv-SE": "Högt kort · high card",
+                  "en": "High card"
+                },
+                {
+                  "sv-SE": "Ingen annan kategori uppfylld.",
+                  "en": "No other category applies."
+                },
+                {
+                  "sv-SE": "A♣ J♦ 9♥ 5♠ 3♣",
+                  "en": "A♣ J♦ 9♥ 5♠ 3♣"
+                }
+              ],
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-ranks"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-tie-rule",
+          "text": {
+            "sv-SE": "Inom kategorin jämförs först kombinationens valörer. Kåk avgörs av trissen före paret. Tvåpar jämför högsta paret, sedan det lägre och sist sidokortet. Vid par, triss och fyrtal kan återstående kort bland de bästa fem fungera som kickers. Färg och högt kort jämförs från högsta kort nedåt. Stegar jämförs efter högsta kortet. A–2–3–4–5 är femhög stege, medan ess också ligger högst i 10–J–Q–K–A. Exakt lika bästa fem kort ger delad pott. Kortfärgen avgör aldrig vem som har den bättre handen i standardmodellen.",
+            "en": "Within a category, compare the ranks that define the combination first. Full houses compare trips before pairs. Two pair compares the higher pair, the lower pair and then the side card. For pairs, trips and quads, the remaining cards in the best five may act as kickers. Flushes and high-card hands compare ranks from highest down. Straights compare their top card. A–2–3–4–5 is a five-high straight, and the ace is also high in 10–J–Q–K–A. Identical best-five ranks result in a split pot. Suit never decides which hand is stronger under standard rankings."
+          },
+          "source_ids": [
+            "pk-ranks",
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-card-notation",
+          "text": {
+            "sv-SE": "Exemplen använder A för ess, K för kung, Q för dam och J för knekt. Royal flush listas som eget handnamn och är den högsta färgstegen. I en slumpmässig femkortshand ur en full kortlek finns fyra sådana kombinationer bland 2 598 960 möjliga. Den jämförelsen gäller exakt fem kort.",
+            "en": "The examples use A for ace, K for king, Q for queen and J for jack. A royal flush is listed as a separate name and is the highest straight flush. There are four royals among 2,598,960 possible unordered five-card hands from a full deck. That comparison applies to exactly five cards."
+          },
+          "source_ids": [
+            "pk-ranks"
+          ],
+          "evidence_status": "recalculated"
+        }
+      ]
+    },
+    {
+      "id": "pk-variants",
+      "title": {
+        "sv-SE": "Pokervarianter",
+        "en": "Poker variants"
+      },
+      "description": {
+        "sv-SE": "Handbildning, satsning och avräkning beror på variant och bord.",
+        "en": "Hand construction, betting and settlement depend on the variant and table."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "pk-variant-table",
+          "heading": {
+            "sv-SE": "Deltagarpoker och spel mot huset",
+            "en": "Player-versus-player and house-banked games"
+          },
+          "columns": [
+            {
+              "sv-SE": "Spel",
+              "en": "Game"
+            },
+            {
+              "sv-SE": "Motpart",
+              "en": "Opponent"
+            },
+            {
+              "sv-SE": "Regelskillnader",
+              "en": "Rule differences"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-variant-table-holdem",
+              "cells": [
+                {
+                  "sv-SE": "Texas Hold’em",
+                  "en": "Texas Hold’em"
+                },
+                {
+                  "sv-SE": "Deltagare",
+                  "en": "Other players"
+                },
+                {
+                  "sv-SE": "Två hålkort, fem gemensamma. Välj vilka fem som helst av sju, även hela bordet.",
+                  "en": "Two hole cards, five community cards. Use any five of seven, including the complete board."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-variant-table-omaha",
+              "cells": [
+                {
+                  "sv-SE": "Omaha High",
+                  "en": "Omaha High"
+                },
+                {
+                  "sv-SE": "Deltagare",
+                  "en": "Other players"
+                },
+                {
+                  "sv-SE": "Fyra hålkort i vanlig Omaha. Exakt två egna och tre från bordet. Fem- och sexkortsversioner förekommer separat.",
+                  "en": "Four hole cards in standard Omaha. Use exactly two hole cards and three board cards. Separate five- and six-card versions exist."
+                }
+              ],
+              "source_ids": [
+                "pk-omaha",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-variant-table-omaha-hilo",
+              "cells": [
+                {
+                  "sv-SE": "Omaha Hi-Lo",
+                  "en": "Omaha Hi-Lo"
+                },
+                {
+                  "sv-SE": "Deltagare",
+                  "en": "Other players"
+                },
+                {
+                  "sv-SE": "Exakt två och tre för varje hand. Bästa höga och lägsta kvalificerade handen delar, med fem olika valörer högst åtta för low. Ess räknas lågt för low, stege och färg stör inte low. Höga handen får hela potten om low saknas.",
+                  "en": "Use exactly two and three for each hand. Best high and best qualifying low share the pot, with five distinct ranks no higher than eight for low. Ace is low for that purpose and straights and flushes are ignored. High wins the whole pot if there is no qualifying low."
+                }
+              ],
+              "source_ids": [
+                "pk-hilo",
+                "pk-omaha"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-variant-table-stud",
+              "cells": [
+                {
+                  "sv-SE": "Seven Card Stud",
+                  "en": "Seven Card Stud"
+                },
+                {
+                  "sv-SE": "Deltagare",
+                  "en": "Other players"
+                },
+                {
+                  "sv-SE": "Normalt ante och bring-in. Två privata och ett öppet kort först, sedan tre öppna och ett sista privat kort. Spelaren använder bästa femkortshand av sju. Vissa bordsregler använder ett gemensamt sista kort vid kortbrist.",
+                  "en": "Typically uses an ante and bring-in. Two downcards and one upcard come first, followed by three upcards and a final downcard. The best five of seven count. Some rules provide a shared final card if the deck runs low."
+                }
+              ],
+              "source_ids": [
+                "pk-stud",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-variant-table-draw",
+              "cells": [
+                {
+                  "sv-SE": "Five Card Draw",
+                  "en": "Five Card Draw"
+                },
+                {
+                  "sv-SE": "Deltagare",
+                  "en": "Other players"
+                },
+                {
+                  "sv-SE": "Fem privata kort, en satsningsrunda, ett kortbyte och ytterligare en satsningsrunda. Spelaren kan behålla hela handen.",
+                  "en": "Five private cards, a betting round, one draw and another betting round. A player may keep all five cards."
+                }
+              ],
+              "source_ids": [
+                "pk-draw"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-variant-table-short-deck",
+              "cells": [
+                {
+                  "sv-SE": "Short Deck · 6+ Hold’em",
+                  "en": "Short Deck · 6+ Hold’em"
+                },
+                {
+                  "sv-SE": "Deltagare",
+                  "en": "Other players"
+                },
+                {
+                  "sv-SE": "36 kort med 2–5 borttagna. I den kontrollerade 6+-modellen slår färg kåk och A–6–7–8–9 är den lägsta stegen. Här behåller stege sin plats över triss. Operatören använder ante och en mörk på knappen. Andra bord kan använda egna rankningar och satsningsregler.",
+                  "en": "A 36-card deck omitting 2–5. In the 6+ model checked, a flush beats a full house and A–6–7–8–9 is the lowest straight. In this ruleset a straight still ranks above trips. The operator uses antes and a single button blind. Other tables may set their own rankings and betting rules."
+                }
+              ],
+              "source_ids": [
+                "pk-short",
+                "pk-six"
+              ],
+              "evidence_status": "variable"
+            },
+            {
+              "id": "pk-variant-table-three-card",
+              "cells": [
+                {
+                  "sv-SE": "Three Card Poker",
+                  "en": "Three Card Poker"
+                },
+                {
+                  "sv-SE": "Huset",
+                  "en": "House"
+                },
+                {
+                  "sv-SE": "Tre kort var. I den granskade Ante/Play-modellen kvalificerar sig givaren med damhög eller bättre. Stege slår färg. En kvalificerad givarhand som förlorar ger 1:1 på Ante och Play. Om givaren inte kvalificerar sig betalas Ante 1:1 och Play återgår. Pair Plus är en separat insats på den egna handen.",
+                  "en": "Three cards each. In the Ante/Play model reviewed, the dealer qualifies with queen-high or better. A straight beats a flush. When the dealer qualifies and loses, both Ante and Play pay 1:1. Without dealer qualification, Ante pays 1:1 and Play pushes. Pair Plus is a separate wager on the player’s hand."
+                }
+              ],
+              "source_ids": [
+                "pk-three"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-variant-table-caribbean",
+              "cells": [
+                {
+                  "sv-SE": "Caribbean Stud Poker",
+                  "en": "Caribbean Stud Poker"
+                },
+                {
+                  "sv-SE": "Huset",
+                  "en": "House"
+                },
+                {
+                  "sv-SE": "Fem kort var, ett av givarens kort synligt. Givaren kvalificerar sig från ess–kung. Vid utebliven kvalifikation betalar ante normalt 1:1 och följdinsatsen återgår. Vid kvalificerad spelarvinst kan följdinsatsen ha handberoende utbetalning.",
+                  "en": "Five cards each, one dealer card exposed. The dealer qualifies at ace–king or above. Without qualification, ante normally pays 1:1 and the follow-on wager pushes. If the dealer qualifies and loses, the follow-on wager may pay by hand rank."
+                }
+              ],
+              "source_ids": [
+                "pk-caribbean"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-games",
+            "pk-casino",
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-math",
+      "title": {
+        "sv-SE": "Spelmatematik och beslut",
+        "en": "Poker mathematics and decisions"
+      },
+      "description": {
+        "sv-SE": "Kortfördelningen är slumpmässig. Besluten påverkar hur olika utfall fördelas ekonomiskt.",
+        "en": "Cards are dealt randomly. Decisions influence the financial consequences of different outcomes."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "pk-concepts",
+          "heading": {
+            "sv-SE": "Fyra begrepp för att förstå en hand",
+            "en": "Four concepts for understanding a hand"
+          },
+          "columns": [
+            {
+              "sv-SE": "Begrepp",
+              "en": "Concept"
+            },
+            {
+              "sv-SE": "Vad det beskriver",
+              "en": "What it describes"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-concepts-position",
+              "cells": [
+                {
+                  "sv-SE": "Position",
+                  "en": "Position"
+                },
+                {
+                  "sv-SE": "Turordning. Den som agerar senare kan se fler tidigare beslut i samma runda.",
+                  "en": "Order of action. A player acting later can observe more earlier decisions in the same round."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-concepts-pot-odds",
+              "cells": [
+                {
+                  "sv-SE": "Pottodds · pot odds",
+                  "en": "Pot odds"
+                },
+                {
+                  "sv-SE": "Synkostnad jämförd med potten före respektive efter syn. Med 80 enheter i potten före syn och en synkostnad på 20 blir andelen 20 / 100 = 20 % i en förenklad modell utan avgift eller fortsatt satsning.",
+                  "en": "Cost of calling compared with the pot before or after a call. With 80 units in the pot before calling and a 20-unit call, the share is 20 / 100 = 20% in a simplified model without fees or further betting."
+                }
+              ],
+              "source_ids": [
+                "pk-odds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-concepts-outs",
+              "cells": [
+                {
+                  "sv-SE": "Outs",
+                  "en": "Outs"
+                },
+                {
+                  "sv-SE": "Okända kort som uppfyller ett visst mål. Efter floppen i Hold’em ger nio kvarvarande kort av en färg 9 / 47 ≈ 19,15 % träff på nästa kort, om endast egna kort och floppen är kända. En träff kan ändå förlora handen.",
+                  "en": "Unseen cards that achieve a specified outcome. With only hole cards and the flop known in Hold’em, nine remaining cards of a suit give 9 / 47 ≈ 19.15% to hit it on the next card. Hitting can still leave a losing hand."
+                }
+              ],
+              "source_ids": [
+                "pk-holdem",
+                "pk-odds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-concepts-equity",
+              "cells": [
+                {
+                  "sv-SE": "Equity · förväntad pottandel",
+                  "en": "Equity · expected pot share"
+                },
+                {
+                  "sv-SE": "Genomsnittlig andel av potten vid upprepade utdelningar med givna händer eller antagna motståndarintervall, inklusive delade potter.",
+                  "en": "Average share of the pot over repeated deals from a given state with specified hands or assumed opponent ranges, including split pots."
+                }
+              ],
+              "source_ids": [
+                "pk-odds",
+                "pk-holdem"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-holdem",
+            "pk-odds"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-bluff",
+          "text": {
+            "sv-SE": "En bluff är en satsning eller höjning som kan vinna potten genom att motståndare lägger sig, även om handen annars skulle förlora vid showdown. Motståndarnas beslut och den okända kortfördelningen påverkar utfallet. Varians betyder att resultaten kan avvika kraftigt från den förväntade nivån under korta perioder. En studie av WSOP fann prestationsskillnader i sitt urval. Den säger inget om en viss spelares nästa hand eller turnering.",
+            "en": "A bluff is a bet or raise that may win the pot by inducing opponents to fold, even when the hand would otherwise lose at showdown. Opponent decisions and unknown cards affect the outcome. Variance means results can differ substantially from expectation over short periods. A WSOP study found performance differences within its sample. It cannot determine any particular player’s next hand or tournament."
+          },
+          "source_ids": [
+            "pk-holdem",
+            "pk-skill"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-cost",
+          "text": {
+            "sv-SE": "Rake är pokerrummets avgift. I cash games kan den dras från potten som en andel med ett tak. Turneringar har ofta en avgiftsdel i anmälningskostnaden. Avgifterna minskar det belopp deltagarna tillsammans får tillbaka och gör att nettoutfallet beror på både spelresultat och kostnad. Deltagarpoker har ingen gemensam husfördel uttryckt som en fast procent per satsning. Casinopoker mot huset har en separat matematik för varje insats och regelmodell.",
+            "en": "Rake is the poker room’s fee. In cash games it may be a percentage taken from the pot up to a cap. Tournament entry costs often contain a fee component. Fees reduce what participants receive in aggregate, and net results depend on both play and costs. Player-versus-player poker has no common house edge expressed as a fixed rate per wager. House-banked poker has separate mathematics for each wager and ruleset."
+          },
+          "source_ids": [
+            "pk-rake",
+            "pk-formats",
+            "pk-casino"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-formats-section",
+      "title": {
+        "sv-SE": "Cash games och turneringar",
+        "en": "Cash games and tournaments"
+      },
+      "description": {
+        "sv-SE": "Formatet avgör hur marker, avgifter och återinträden fungerar.",
+        "en": "The format determines how chips, fees and return entries work."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "pk-format-table",
+          "heading": {
+            "sv-SE": "Vanliga spelformat",
+            "en": "Common formats"
+          },
+          "columns": [
+            {
+              "sv-SE": "Format",
+              "en": "Format"
+            },
+            {
+              "sv-SE": "Hur det fungerar",
+              "en": "How it works"
+            }
+          ],
+          "rows": [
+            {
+              "id": "pk-format-table-cash",
+              "cells": [
+                {
+                  "sv-SE": "Cash game",
+                  "en": "Cash game"
+                },
+                {
+                  "sv-SE": "Marker har ett motsvarande kontantvärde. Spelare kan normalt ansluta och lämna mellan händer enligt bordsreglerna.",
+                  "en": "Chips have a cash value. Players can normally join and leave between hands under the table rules."
+                }
+              ],
+              "source_ids": [
+                "pk-games",
+                "pk-rake"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-format-table-tournament",
+              "cells": [
+                {
+                  "sv-SE": "Turnering · tournament",
+                  "en": "Tournament"
+                },
+                {
+                  "sv-SE": "Spelarna får turneringsmarker. Priser fördelas enligt prisstruktur och placering, medan mörkarna normalt stiger enligt ett schema.",
+                  "en": "Players receive tournament chips. Prizes are allocated by the payout structure and finishing positions, while blinds normally increase on a schedule."
+                }
+              ],
+              "source_ids": [
+                "pk-formats",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-format-table-sng",
+              "cells": [
+                {
+                  "sv-SE": "Sit & Go",
+                  "en": "Sit & Go"
+                },
+                {
+                  "sv-SE": "Startar normalt när det angivna antalet deltagare har registrerat sig.",
+                  "en": "Normally begins when the required number of entrants have registered."
+                }
+              ],
+              "source_ids": [
+                "pk-formats"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-format-table-freezeout",
+              "cells": [
+                {
+                  "sv-SE": "Freezeout",
+                  "en": "Freezeout"
+                },
+                {
+                  "sv-SE": "En start per deltagare och utslagning när spelaren förlorat sina marker.",
+                  "en": "One entry per participant, with elimination once all chips have been lost."
+                }
+              ],
+              "source_ids": [
+                "pk-formats"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-format-table-rebuy",
+              "cells": [
+                {
+                  "sv-SE": "Rebuy · återköp",
+                  "en": "Rebuy"
+                },
+                {
+                  "sv-SE": "Ytterligare marker kan köpas inom angiven period och enligt tröskeln för marker. Villkoren styr om återköp kan ske före utslagning.",
+                  "en": "Additional chips may be purchased within a stated window and under a chip threshold. The terms determine whether a rebuy can be made before elimination."
+                }
+              ],
+              "source_ids": [
+                "pk-formats"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-format-table-re-entry",
+              "cells": [
+                {
+                  "sv-SE": "Re-entry · ny anmälan",
+                  "en": "Re-entry"
+                },
+                {
+                  "sv-SE": "En utslagen spelare kan köpa en ny start under tillåten period. Ny plats eller ny lottning kan gälla.",
+                  "en": "An eliminated player can buy a new entry during the permitted window. A new seat or redraw may apply."
+                }
+              ],
+              "source_ids": [
+                "pk-formats"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-formats"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-repeated-entry",
+          "text": {
+            "sv-SE": "Rebuy och re-entry kan göra den totala kostnaden högre än den första anmälningsavgiften. Turneringsmarker omvandlas normalt inte till ett kontantbelopp under spel.",
+            "en": "Rebuys and re-entries can make the total cost higher than the original entry charge. Tournament chips are not normally converted into cash during play."
+          },
+          "source_ids": [
+            "pk-formats"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-terms",
+      "title": {
+        "sv-SE": "Ordlista",
+        "en": "Glossary"
+      },
+      "description": {
+        "sv-SE": "Vanliga ord i regler, pokerklienter och turneringsinformation.",
+        "en": "Common terms in rules, poker clients and tournament information."
+      },
+      "blocks": [
+        {
+          "type": "glossary",
+          "id": "pk-glossary",
+          "entries": [
+            {
+              "id": "pk-glossary-all-in",
+              "term": {
+                "sv-SE": "All-in",
+                "en": "All-in"
+              },
+              "definition": {
+                "sv-SE": "Satsa samtliga återstående marker.",
+                "en": "Commit all remaining chips."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-ante",
+              "term": {
+                "sv-SE": "Ante",
+                "en": "Ante"
+              },
+              "definition": {
+                "sv-SE": "Obligatoriskt bidrag före given enligt formatet.",
+                "en": "Compulsory contribution before the deal under the format."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-blind",
+              "term": {
+                "sv-SE": "Mörk · blind",
+                "en": "Blind"
+              },
+              "definition": {
+                "sv-SE": "Obligatorisk satsning från en position före given.",
+                "en": "Compulsory bet from a designated position before the deal."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-board",
+              "term": {
+                "sv-SE": "Bord · board",
+                "en": "Board"
+              },
+              "definition": {
+                "sv-SE": "De gemensamma korten.",
+                "en": "The community cards."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-bring-in",
+              "term": {
+                "sv-SE": "Bring-in",
+                "en": "Bring-in"
+              },
+              "definition": {
+                "sv-SE": "Obligatorisk öppningssatsning i exempelvis stud.",
+                "en": "Compulsory opening wager in a game such as stud."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-button",
+              "term": {
+                "sv-SE": "Dealer button · givarknapp",
+                "en": "Dealer button"
+              },
+              "definition": {
+                "sv-SE": "Markör för nominell givare och turordning.",
+                "en": "Marker for the nominal dealer and order of action."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-buy-in",
+              "term": {
+                "sv-SE": "Buy-in · inköp",
+                "en": "Buy-in"
+              },
+              "definition": {
+                "sv-SE": "Belopp för startmarker vid cashbord eller inträde i turnering.",
+                "en": "Amount for starting chips in a cash game or entry to a tournament."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-call",
+              "term": {
+                "sv-SE": "Call · syn",
+                "en": "Call"
+              },
+              "definition": {
+                "sv-SE": "Matcha en satsning för att fortsätta.",
+                "en": "Match a bet to continue."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-check",
+              "term": {
+                "sv-SE": "Check · pass",
+                "en": "Check"
+              },
+              "definition": {
+                "sv-SE": "Fortsätt utan ny satsning när inget belopp behöver synas.",
+                "en": "Continue without betting when no amount is due to call."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-draw",
+              "term": {
+                "sv-SE": "Draw · drag/kortbyte",
+                "en": "Draw"
+              },
+              "definition": {
+                "sv-SE": "Kortbyte i dragpoker eller en ännu ofullständig kortkombination.",
+                "en": "An exchange of cards in draw poker or an uncompleted card combination."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-equity",
+              "term": {
+                "sv-SE": "Equity",
+                "en": "Equity"
+              },
+              "definition": {
+                "sv-SE": "Förväntad andel av potten i en specificerad modell.",
+                "en": "Expected share of the pot in a specified model."
+              },
+              "source_ids": [
+                "pk-odds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-flop",
+              "term": {
+                "sv-SE": "Flop",
+                "en": "Flop"
+              },
+              "definition": {
+                "sv-SE": "De första tre gemensamma korten i Hold’em och Omaha.",
+                "en": "The first three community cards in Hold’em and Omaha."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-fold",
+              "term": {
+                "sv-SE": "Fold · läggning",
+                "en": "Fold"
+              },
+              "definition": {
+                "sv-SE": "Ge upp handen.",
+                "en": "Give up the hand."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-heads-up",
+              "term": {
+                "sv-SE": "Heads-up",
+                "en": "Heads-up"
+              },
+              "definition": {
+                "sv-SE": "Två deltagare, antingen i handen eller vid bordet.",
+                "en": "Two participants, either in the hand or at the table."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-hole",
+              "term": {
+                "sv-SE": "Hålkort · hole cards",
+                "en": "Hole cards"
+              },
+              "definition": {
+                "sv-SE": "Spelarens privata kort.",
+                "en": "A player’s private cards."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-kicker",
+              "term": {
+                "sv-SE": "Kicker · sidokort",
+                "en": "Kicker"
+              },
+              "definition": {
+                "sv-SE": "Kort som kan skilja händer med samma huvudsakliga kombination åt.",
+                "en": "A card that can break a tie between hands with the same main combination."
+              },
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-muck",
+              "term": {
+                "sv-SE": "Muck · kasthög",
+                "en": "Muck"
+              },
+              "definition": {
+                "sv-SE": "Kasserade kort, eller att ge upp korten utan att visa dem.",
+                "en": "Discarded cards, or the act of discarding without showing."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-outs",
+              "term": {
+                "sv-SE": "Outs",
+                "en": "Outs"
+              },
+              "definition": {
+                "sv-SE": "Okända kort som fullbordar ett definierat mål.",
+                "en": "Unseen cards that complete a specified objective."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-odds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-pot",
+              "term": {
+                "sv-SE": "Pott · pot",
+                "en": "Pot"
+              },
+              "definition": {
+                "sv-SE": "Satsningar som spelarna tävlar om.",
+                "en": "The bets players compete for."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-raise",
+              "term": {
+                "sv-SE": "Raise · höjning",
+                "en": "Raise"
+              },
+              "definition": {
+                "sv-SE": "Öka storleken på en befintlig satsning.",
+                "en": "Increase an existing bet."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-rake",
+              "term": {
+                "sv-SE": "Rake · pottavgift",
+                "en": "Rake"
+              },
+              "definition": {
+                "sv-SE": "Avgift som pokerrummet tar, ofta ur cashpotten.",
+                "en": "Poker room fee, often deducted from a cash-game pot."
+              },
+              "source_ids": [
+                "pk-rake"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-river",
+              "term": {
+                "sv-SE": "River",
+                "en": "River"
+              },
+              "definition": {
+                "sv-SE": "Det sista gemensamma kortet i Hold’em och Omaha.",
+                "en": "The final community card in Hold’em and Omaha."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-scoop",
+              "term": {
+                "sv-SE": "Scoop",
+                "en": "Scoop"
+              },
+              "definition": {
+                "sv-SE": "Vinna både hög- och lågdel i en delad pott.",
+                "en": "Win both the high and low halves of a split pot."
+              },
+              "source_ids": [
+                "pk-hilo"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-showdown",
+              "term": {
+                "sv-SE": "Showdown · visning",
+                "en": "Showdown"
+              },
+              "definition": {
+                "sv-SE": "Återstående händer visas eller avräknas enligt reglerna.",
+                "en": "Remaining hands are shown or settled under the rules."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-side-pot",
+              "term": {
+                "sv-SE": "Sidopott · side pot",
+                "en": "Side pot"
+              },
+              "definition": {
+                "sv-SE": "Separat pott som bara kvalificerade deltagare kan vinna.",
+                "en": "A separate pot contested only by eligible players."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-stack",
+              "term": {
+                "sv-SE": "Stack",
+                "en": "Stack"
+              },
+              "definition": {
+                "sv-SE": "En spelares tillgängliga marker.",
+                "en": "A player’s available chips."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-turn",
+              "term": {
+                "sv-SE": "Turn",
+                "en": "Turn"
+              },
+              "definition": {
+                "sv-SE": "Fjärde gemensamma kortet i Hold’em och Omaha.",
+                "en": "The fourth community card in Hold’em and Omaha."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-tda",
+                "pk-games"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-glossary-wheel",
+              "term": {
+                "sv-SE": "Wheel · femhög stege",
+                "en": "Wheel · five-high straight"
+              },
+              "definition": {
+                "sv-SE": "A–2–3–4–5 i normal kortlek.",
+                "en": "A–2–3–4–5 in a standard deck."
+              },
+              "source_ids": [
+                "pk-ranks"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-holdem",
+            "pk-tda",
+            "pk-games"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-faq-section",
+      "title": {
+        "sv-SE": "Vanliga frågor om poker",
+        "en": "Poker FAQs"
+      },
+      "description": {
+        "sv-SE": "Svar på frågor som påverkar hur en pott eller kostnad ska förstås.",
+        "en": "Answers to questions about pots and costs."
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "id": "pk-faq",
+          "entries": [
+            {
+              "id": "pk-faq-suits",
+              "question": {
+                "sv-SE": "Vinner spader över hjärter vid lika hand?",
+                "en": "Do spades beat hearts when the hands tie?"
+              },
+              "answer": {
+                "sv-SE": "Nej. Kortfärgen avgör inte vinnaren enligt vanlig high-rankning. Separata procedurregler kan använda kortfärg, exempelvis för en markerrest i stud.",
+                "en": "No. Suit does not determine the winner under standard high rankings. Separate procedural rules may use suits, for instance to award an odd chip in stud."
+              },
+              "source_ids": [
+                "pk-ranks",
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-faq-board",
+              "question": {
+                "sv-SE": "Kan alla fem korten på bordet räknas?",
+                "en": "Can all five community cards play?"
+              },
+              "answer": {
+                "sv-SE": "Ja i Texas Hold’em. Omaha kräver exakt två hålkort och tre gemensamma kort.",
+                "en": "Yes in Texas Hold’em. Omaha requires exactly two hole cards and three community cards."
+              },
+              "source_ids": [
+                "pk-holdem",
+                "pk-omaha"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-faq-low",
+              "question": {
+                "sv-SE": "Vad händer om ingen har en kvalificerad låg hand?",
+                "en": "What if no hand qualifies for low?"
+              },
+              "answer": {
+                "sv-SE": "I Omaha Hi-Lo eight-or-better går hela potten till bästa höga handen.",
+                "en": "In Omaha Hi-Lo eight-or-better, the entire pot goes to the best high hand."
+              },
+              "source_ids": [
+                "pk-hilo"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-faq-allin",
+              "question": {
+                "sv-SE": "Kan en spelare som är all-in vinna en sidopott?",
+                "en": "Can an all-in player win a side pot?"
+              },
+              "answer": {
+                "sv-SE": "Spelaren kan vinna de potter som hen bidragit till och fortfarande är behörig till. En pott som bildas helt ovanför spelarens bidrag tillhör andra deltagare.",
+                "en": "The player can win pots they contributed to and remain eligible for. A pot formed entirely above that contribution is contested by other participants."
+              },
+              "source_ids": [
+                "pk-tda"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-faq-skill",
+              "question": {
+                "sv-SE": "Betyder skicklighet att en bra spelare vinner varje gång?",
+                "en": "Does skill mean a strong player always wins?"
+              },
+              "answer": {
+                "sv-SE": "Nej. Kortens slumpfördelning och andras beslut skapar varians. Det gäller även när ett beslut har positivt förväntat värde i en angiven modell.",
+                "en": "No. Random cards and other players’ decisions create variance. That still applies when a decision has positive expected value in a specified model."
+              },
+              "source_ids": [
+                "pk-skill",
+                "pk-odds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "pk-faq-fees",
+              "question": {
+                "sv-SE": "Är rake och turneringsavgift alltid samma sak?",
+                "en": "Are rake and a tournament fee always the same charge?"
+              },
+              "answer": {
+                "sv-SE": "Avgiftsmodellerna skiljer sig. Ett cashbord kan dra avgift ur potten, medan anmälningspriset i en turnering kan ha en separat avgiftsdel.",
+                "en": "Fee models differ. A cash table may deduct a fee from the pot, while a tournament entry price can contain a separate fee component."
+              },
+              "source_ids": [
+                "pk-rake",
+                "pk-formats"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "pk-holdem",
+            "pk-tda"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "pk-consumer",
+      "title": {
+        "sv-SE": "Risker och spelansvar",
+        "en": "Risks and safer gambling"
+      },
+      "description": {
+        "sv-SE": "Ekonomisk risk, svenska konsumentskydd och kontaktvägar för stöd.",
+        "en": "Financial risk, Swedish consumer safeguards and sources of support."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "pk-risk",
+          "text": {
+            "sv-SE": "I cash games kan insatta pengar och satsade marker förloras. I turneringar utgör inköp, avgifter och eventuella nya starter den ekonomiska risken. En period med vinster eller förluster är ett begränsat underlag för att uppskatta varaktig skicklighet eller framtida netto.",
+            "en": "In cash games, deposits and chips wagered can be lost. In tournaments, buy-ins, fees and any additional entries are the financial exposure. A period of wins or losses is a limited basis for estimating lasting skill or future net results."
+          },
+          "source_ids": [
+            "pk-formats",
+            "pk-rake",
+            "pk-skill"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-demo",
+          "text": {
+            "sv-SE": "Demospel med virtuella poäng har ingen insats eller vinst i riktiga pengar. Ett demoresultat säger inget om nästa omgång. Vid jämförelse mellan lägen behöver regler, utbetalningstabell och, där det är relevant, spelkonfiguration stämma överens.",
+            "en": "A demo with virtual credits has no real-money stake or prize. A demo result tells you nothing about the next round. Comparisons between modes require matching rules, paytables and, where relevant, game configurations."
+          },
+          "source_ids": [
+            "uk-demo",
+            "pk-formats",
+            "pk-rake",
+            "pk-skill"
+          ],
+          "evidence_status": "scope_limited"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-swe",
+          "text": {
+            "sv-SE": "Svensklicensierat onlinespel om pengar har 18-årsgräns. Licenshavaren ska registrera spelaren, erbjuda skydd som insättningsgränser och självavstängning samt vidta åtgärder vid tecken på överdrivet spelande. Insättningsgränser anges per dag, vecka och månad. En sänkning gäller omedelbart och en höjning får börja gälla tidigast efter 72 timmar. Spelregler och vinstmöjligheter ska vara lättillgängliga på svenska. Spelreklam ska vara måttfull och får inte riktas särskilt till personer under 18 år. Licens och webbadress kan kontrolleras i Spelinspektionens licensregister. Vid tvist kan konsumenten först klaga skriftligt hos spelbolaget och ta del av Konsumentverkets vägledning.",
+            "en": "Swedish-licensed real-money online gambling is restricted to people aged 18 or over. The licensee must register players, provide safeguards such as deposit limits and self-exclusion, and take action when signs of excessive gambling arise. Deposit limits are set by day, week and month. A decrease applies immediately and an increase can take effect only after at least 72 hours. Rules and opportunities to win must be readily available in Swedish. Gambling advertising must be moderate and cannot be directed specifically at people under 18. The Swedish Gambling Authority’s register lists licences and websites. In a dispute, consumers can first complain in writing to the operator and consult the Swedish Consumer Agency’s guidance."
+          },
+          "source_ids": [
+            "se-act",
+            "se-register",
+            "se-ordinance",
+            "se-responsibility",
+            "se-kov"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "pk-support",
+          "text": {
+            "sv-SE": "Spelpaus stänger av dig från spel som kräver registrering hos aktörer med svensk licens. Stödlinjen ger kostnadsfritt och anonymt stöd för spelare och närstående på 020‑81 91 00 och via chatt.",
+            "en": "Spelpaus lets you self-exclude from gambling that requires registration with Swedish-licensed operators. Stödlinjen offers free, anonymous support to players and people close to them via chat and by phone on 020‑81 91 00."
+          },
+          "source_ids": [
+            "se-spelpaus",
+            "se-support"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    }
+  ],
+  "mathematical_references": [
+    {
+      "id": "pk-five-card-math-hand-count",
+      "value": 2598960,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Full lek med 52 olika kort, fem drag utan återläggning och utan ordning.",
+          "en": "Full deck of 52 distinct cards, five draws without replacement and in no particular order."
+        }
+      },
+      "basis": "hand_count",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "pk-ranks"
+      ],
+      "model_id": "pk-five-card-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "pk-five-card-math-royal-flush-count",
+      "value": 4,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Full lek med 52 olika kort, fem drag utan återläggning och utan ordning.",
+          "en": "Full deck of 52 distinct cards, five draws without replacement and in no particular order."
+        }
+      },
+      "basis": "royal_flush_count",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "pk-ranks"
+      ],
+      "model_id": "pk-five-card-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "pk-odds-math-required-pot-share",
+      "value": 20.0,
+      "metric": "pot_share_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Hypotetisk heads-up-syn med ingen fortsatt satsning, ingen avgift och inga delningar. Hold’em-exemplet antar endast fem kända kort.",
+          "en": "Hypothetical heads-up call with no further betting, fee or split. The Hold’em example assumes only five known cards."
+        }
+      },
+      "basis": "required_pot_share",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "pk-odds",
+        "pk-holdem"
+      ],
+      "model_id": "pk-odds-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "pk-odds-math-next-card-hit-probability",
+      "value": 19.14893617,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Hypotetisk heads-up-syn med ingen fortsatt satsning, ingen avgift och inga delningar. Hold’em-exemplet antar endast fem kända kort.",
+          "en": "Hypothetical heads-up call with no further betting, fee or split. The Hold’em example assumes only five known cards."
+        }
+      },
+      "basis": "next_card_hit_probability",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "pk-odds",
+        "pk-holdem"
+      ],
+      "model_id": "pk-odds-math",
+      "evidence_status": "recalculated"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pk-history",
+      "publisher": "David Parlett / Pagat",
+      "title": "The History of Poker",
+      "url": "https://www.pagat.com/poker/history.html",
+      "type": "history",
+      "scope": {
+        "sv-SE": "Tidiga belägg, återberättade minnen, osäkert släktskap och spelets utveckling.",
+        "en": "Early records, retrospective accounts, uncertain ancestry and development."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-internet",
+      "publisher": "PokerStars Learn",
+      "title": "Ask Shamus: When was the first...?",
+      "url": "https://www.pokerstars.com/poker/learn/news/ask-shamus-when-was-the-first/",
+      "type": "industry_history",
+      "scope": {
+        "sv-SE": "Nätpokerns tidiga utveckling, med branschperspektiv.",
+        "en": "Early online poker from an industry perspective."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "index_or_reference_verified"
+    },
+    {
+      "id": "pk-internet-confirm",
+      "publisher": "Poker.com",
+      "title": "The History of Online Poker",
+      "url": "https://poker.com/features/the-history-of-online-poker/",
+      "type": "industry_history",
+      "scope": {
+        "sv-SE": "Ytterligare branschhistorik om övergången till nätpoker.",
+        "en": "Additional industry history on the transition to online poker."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-games",
+      "publisher": "PokerStars",
+      "title": "Poker Games and Rules",
+      "url": "https://www.pokerstars.com/poker/games/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Operatörens regelkatalog för Hold’em, Omaha, Stud, Draw och 6+ Hold’em.",
+        "en": "Operator game rules covering Hold’em, Omaha, Stud, Draw and 6+ Hold’em."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-holdem",
+      "publisher": "PokerStars",
+      "title": "Texas Hold’em Poker Rules",
+      "url": "https://www.pokerstars.com/poker/games/texas-holdem/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Giv, satsningsrundor och handbildning i Hold’em.",
+        "en": "Dealing, betting rounds and hand construction in Hold’em."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-omaha",
+      "publisher": "PokerStars",
+      "title": "Hold’em/Omaha Poker Rules",
+      "url": "https://www.pokerstars.com/poker/games/holdem-omaha/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Två hålkort och tre gemensamma kort i Omaha.",
+        "en": "Exactly two hole cards and three community cards in Omaha."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-hilo",
+      "publisher": "PokerStars",
+      "title": "Poker game rules: Hi/Lo and 2-7",
+      "url": "https://www.pokerstars.com/help/articles/po-game-rules-m/217202/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Eight-or-better, delning och scoop.",
+        "en": "Eight-or-better qualification, split pot and scoop."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-ranks",
+      "publisher": "PokerStars",
+      "title": "Poker Hands Ranked and Charts",
+      "url": "https://www.pokerstars.com/poker/games/rules/hand-rankings/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Traditionella handrankningar och jämförelser.",
+        "en": "Traditional hand rankings and tiebreakers."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-short",
+      "publisher": "PokerStars",
+      "title": "Poker Hand Rankings by Variant",
+      "url": "https://www.pokerstars.com/poker/games/rules/hand-rankings/hand-rankings-by-variant/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Short Deck och skillnader i handrankning.",
+        "en": "Short Deck and differences in hand rankings."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-six",
+      "publisher": "PokerStars",
+      "title": "6+ Hold’em Rules",
+      "url": "https://www.pokerstars.com/poker/games/six-plus/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "36 kort, kort stege och anteformat för denna operatör.",
+        "en": "36 cards, low straight and ante format for this operator."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-stud",
+      "publisher": "PokerStars",
+      "title": "7 Card Stud Poker Games",
+      "url": "https://www.pokerstars.com/poker/games/stud/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Regler för giv, bring-in och sista kort.",
+        "en": "Dealing rules, bring-in and the last card."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-draw",
+      "publisher": "PokerStars",
+      "title": "Five Card Draw",
+      "url": "https://www.pokerstars.com/poker/games/draw/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Fem privata kort, två satsningsrundor och ett kortbyte.",
+        "en": "Five private cards, two betting rounds and one draw."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-three",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Three Card Poker Rules",
+      "url": "https://massgaming.com/wp-content/uploads/Rules-Three-Card-Poker-10-08-2020.pdf",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Tre kort, kvalifikation, Ante/Play och Pair Plus.",
+        "en": "Three cards, qualification, Ante/Play and Pair Plus."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-caribbean",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Caribbean Stud Poker Rules",
+      "url": "https://massgaming.com/wp-content/uploads/Rules-Caribbean-Stud-Poker-10-08-2020.pdf",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Fem kort, givarens kvalifikation och betalningsvillkor.",
+        "en": "Five cards, dealer qualification and settlement terms."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-tda",
+      "publisher": "Poker Tournament Directors Association",
+      "title": "Poker TDA Rules, Procedures, & Addendum",
+      "url": "https://www.pokertda.com/view-poker-tda-rules/",
+      "type": "industry_rules",
+      "scope": {
+        "sv-SE": "Turneringsexempel för bordsspel, showdown, sidopotter och udda mark.",
+        "en": "Tournament rules for tabling cards, showdown, side pots and odd chips."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-casino",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Table Games Rules",
+      "url": "https://massgaming.com/regulations/table-games-rules/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Regelkatalog, Three Card Poker respektive Caribbean Stud Poker.",
+        "en": "Rules catalogue for Three Card Poker and Caribbean Stud Poker."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-formats",
+      "publisher": "PokerStars",
+      "title": "Poker Tournament Types",
+      "url": "https://www.pokerstars.com/poker/tournaments/types/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Sit & Go, freezeout, rebuy och re-entry.",
+        "en": "Sit & Go, freezeout, rebuy and re-entry."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-rake",
+      "publisher": "PokerStars",
+      "title": "Poker Room Rake",
+      "url": "https://www.pokerstars.com/poker/room/rake/",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Exempel på avgiftsmodell med tak och villkor.",
+        "en": "An example of a fee schedule, caps and conditions."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-skill",
+      "publisher": "Steven D. Levitt & Thomas J. Miles / Journal of Sports Economics",
+      "title": "The Role of Skill Versus Luck in Poker: Evidence from the World Series of Poker",
+      "url": "https://journals.sagepub.com/doi/10.1177/1527002512449471",
+      "type": "research",
+      "scope": {
+        "sv-SE": "Empirisk studie av skicklighet i ett särskilt turneringsurval.",
+        "en": "Empirical study of skill in a particular tournament sample."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "pk-odds",
+      "publisher": "PokerStars Learn",
+      "title": "Pot Odds",
+      "url": "https://www.pokerstars.com/poker/learn/lesson/pot-odds/",
+      "type": "math_reference",
+      "scope": {
+        "sv-SE": "Relation mellan synkostnad, pott och sannolikhet.",
+        "en": "Relationship between call cost, pot size and probability."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-act",
+      "publisher": "Sveriges riksdag",
+      "title": "Spellag (2018:1138)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "Licens, registrering, åldersgräns, spelansvar och marknadsföring.",
+        "en": "Licensing, registration, age limits, gambling safeguards and marketing."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-register",
+      "publisher": "Spelinspektionen",
+      "title": "Licensregistret",
+      "url": "https://www2.spelinspektionen.se/licens-o-tillstand/licensregister/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Kontroll av svenska licenser och webbplatser.",
+        "en": "Checking Swedish licences and websites."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-ordinance",
+      "publisher": "Sveriges riksdag",
+      "title": "Spelförordning (2018:1475)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spelforordning-20181475_sfs-2018-1475/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "11 kap. 3 §, tidsperioder och ändring av insättningsgränser.",
+        "en": "Chapter 11, section 3: periods and changes for deposit limits."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-responsibility",
+      "publisher": "Spelinspektionen",
+      "title": "Spelansvar",
+      "url": "https://www.spelinspektionen.se/spelare/spelansvar/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Omsorgsplikt, gränser och konsumentskydd.",
+        "en": "Duty of care, limits and consumer protection."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-kov",
+      "publisher": "Konsumentverket",
+      "title": "Spel om pengar och problem med spelbolag",
+      "url": "https://www.konsumentverket.se/varor-och-tjanster/onlinespel-och-problem-med-spelbolag/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Måttfull marknadsföring och konsumentvägledning vid tvister.",
+        "en": "Moderate marketing and consumer guidance for disputes."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-spelpaus",
+      "publisher": "Spelinspektionen",
+      "title": "Så här fungerar Spelpaus",
+      "url": "https://www.spelpaus.se/sa-har-fungerar-det/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Nationell självavstängning och dess omfattning.",
+        "en": "National self-exclusion and its scope."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-support",
+      "publisher": "Stödlinjen",
+      "title": "Stödlinjen för spelare och anhöriga",
+      "url": "https://stodlinjen.se/",
+      "type": "support",
+      "scope": {
+        "sv-SE": "Kostnadsfritt och anonymt stöd via telefon och chatt.",
+        "en": "Free, anonymous support by phone and chat."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "uk-demo",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 6: Result determination for play-for-free games",
+      "url": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Brittisk teknisk referens för jämförbarhet inom föreskriftens tillämpningsområde.",
+        "en": "British technical reference on comparability within the scope of the standard."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    }
+  ],
+  "calculation_models": [
+    {
+      "id": "pk-five-card-math",
+      "title": {
+        "sv-SE": "Antal femkortshänder",
+        "en": "Number of five-card hands"
+      },
+      "model": {
+        "sv-SE": "Full lek med 52 olika kort, fem drag utan återläggning och utan ordning.",
+        "en": "Full deck of 52 distinct cards, five draws without replacement and in no particular order."
+      },
+      "method": {
+        "sv-SE": "C(52,5) = 2 598 960. En royal per färg.",
+        "en": "C(52,5) = 2,598,960. One royal per suit."
+      },
+      "values": {
+        "hand_count": 2598960,
+        "royal_flush_count": 4
+      },
+      "source_ids": [
+        "pk-ranks"
+      ],
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "pk-odds-math",
+      "title": {
+        "sv-SE": "Pottodds och outs",
+        "en": "Pot odds and outs"
+      },
+      "model": {
+        "sv-SE": "Hypotetisk heads-up-syn med ingen fortsatt satsning, ingen avgift och inga delningar. Hold’em-exemplet antar endast fem kända kort.",
+        "en": "Hypothetical heads-up call with no further betting, fee or split. The Hold’em example assumes only five known cards."
+      },
+      "method": {
+        "sv-SE": "20 / (80 + 20) = 0,20. Nio relevanta kort bland 47 okända ger 9 / 47 ≈ 0,191489.",
+        "en": "20 / (80 + 20) = 0.20. Nine relevant cards among 47 unseen cards give 9 / 47 ≈ 0.191489."
+      },
+      "values": {
+        "required_pot_share": 0.2,
+        "next_card_hit_probability": 0.19148936170212766
+      },
+      "source_ids": [
+        "pk-odds",
+        "pk-holdem"
+      ],
+      "evidence_status": "recalculated"
+    }
+  ]
+}

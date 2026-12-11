@@ -1,0 +1,3410 @@
+{
+  "schema_version": "1.0.0",
+  "research_id": "SH-BJ-001",
+  "project": "Spelhörnan",
+  "checked_on": "2026-12-11",
+  "timezone": "Europe/Stockholm",
+  "locales": [
+    "sv-SE",
+    "en"
+  ],
+  "title": {
+    "sv-SE": "Blackjack – research och faktagranskning",
+    "en": "Blackjack – research and fact-check"
+  },
+  "summary": {
+    "sv-SE": "Källgranskat faktaunderlag om blackjack för Spelhörnan. Utbetalningar, villkorade sannolikheter och risker är knutna till tydliga regelmodeller.",
+    "en": "Source-checked blackjack research for Spelhörnan. Payouts, conditional probabilities and risks are tied to specific rules models."
+  },
+  "method_notes": [
+    {
+      "id": "scope",
+      "text": {
+        "sv-SE": "Underlaget jämför standardregler med dokumenterade exempel. När ett varumärke, en studio eller en myndighet nämns avser uppgiften den länkade versionen. Ingen uppgift om faktisk tillgänglighet hos svenska operatörer ingår.",
+        "en": "The review compares conventional rules with documented examples. References to a brand, studio or regulator concern the linked version. It does not assess actual availability from Swedish operators."
+      }
+    },
+    {
+      "id": "arithmetic",
+      "text": {
+        "sv-SE": "Kortfördelningar, nettoutbetalningar och sidospelens förväntade värden har räknats om. Variant-RTP och förändringar i husets fördel som citeras från en modell återges med modellens antaganden.",
+        "en": "Card distributions, payout arithmetic and side-bet expected values were independently recalculated. Quoted variant RTP and changes in house edge are tied to the assumptions of the cited models."
+      }
+    },
+    {
+      "id": "odds-notation",
+      "text": {
+        "sv-SE": "Kvoter som 3:2 och 25:1 avser nettovinst i förhållande till insats. Räkneexemplen använder abstrakta insatsenheter.",
+        "en": "Ratios such as 3:2 and 25:1 refer to net winnings relative to the wager. Worked examples use abstract wager units."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": {
+        "sv-SE": "Vad är blackjack?",
+        "en": "What is blackjack?"
+      },
+      "description": {
+        "sv-SE": "Ett kortspel där varje hand jämförs med dealerns hand enligt bordets regler.",
+        "en": "A card game in which each hand is compared with the dealer’s hand under the table rules."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Blackjack är ett kasinospel där målet är att slå dealerns hand utan att gå över 21. En lägre totalsumma än 21 kan vinna om dealern går över 21, eller om spelaren har högre totalsumma än dealern. Övriga spelare konkurrerar normalt inte om samma vinst. Reglerna för naturlig blackjack, lika resultat och särskilda varianter avgör hur handen avräknas.",
+            "en": "Blackjack is a casino card game in which the aim is to beat the dealer’s hand without going over 21. A total below 21 can win if the dealer busts or the player finishes with the higher total. Other players do not normally compete for the same payout. The rules for a natural blackjack, ties and special variants determine settlement."
+          },
+          "source_ids": [
+            "mass",
+            "basics"
+          ]
+        },
+        {
+          "type": "table",
+          "id": "formats",
+          "heading": {
+            "sv-SE": "Fysiskt bord, digitalt spel och live",
+            "en": "Physical tables, digital games and live play"
+          },
+          "columns": [
+            {
+              "sv-SE": "Format",
+              "en": "Format"
+            },
+            {
+              "sv-SE": "Så delas korten ut",
+              "en": "How cards are dealt"
+            },
+            {
+              "sv-SE": "Detta kan variera",
+              "en": "What can vary"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Fysiskt kasinobord",
+                  "en": "Physical casino table"
+                },
+                {
+                  "sv-SE": "En dealer hanterar fysiska kort och avräknar insatserna.",
+                  "en": "A dealer handles physical cards and settles wagers."
+                },
+                {
+                  "sv-SE": "Kortantal, blandning, utbetalning och specialregler bestäms för bordet.",
+                  "en": "Deck count, shuffle procedure, payouts and special rules are table-specific."
+                }
+              ],
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Digital blackjack, RNG",
+                  "en": "Digital blackjack, RNG"
+                },
+                {
+                  "sv-SE": "Programvara genererar kortutfallen från en virtuell kortmodell.",
+                  "en": "Software produces card outcomes using a virtual deck model."
+                },
+                {
+                  "sv-SE": "Kort kan blandas inför varje hand eller delas från en virtuell kortsko som fortsätter över flera händer.",
+                  "en": "Cards may be reshuffled before each hand or drawn from a virtual shoe that continues across hands."
+                }
+              ],
+              "source_ids": [
+                "netent",
+                "classic",
+                "pragmatic"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Live blackjack",
+                  "en": "Live blackjack"
+                },
+                {
+                  "sv-SE": "Spelaren använder ett nätgränssnitt och följer ett direktsänt bord med en dealer.",
+                  "en": "The player uses an online interface and watches a streamed table with a dealer."
+                },
+                {
+                  "sv-SE": "Platser, tidsgränser, kortflöde och sidospel varierar. Vissa format delar samma startkort mellan många spelare.",
+                  "en": "Seats, decision timers, dealing mechanics and side bets vary. Some formats share the same starting cards across many players."
+                }
+              ],
+              "source_ids": [
+                "evo_live",
+                "evo_infinite",
+                "evo_sheet"
+              ]
+            }
+          ],
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": {
+        "sv-SE": "Historia och utveckling",
+        "en": "History and development"
+      },
+      "description": {
+        "sv-SE": "De äldsta beläggen beskriver en familj av tjugoettspel. Den moderna kasinovarianten utvecklades senare.",
+        "en": "The earliest records describe a family of twenty-one games. The modern casino version developed later."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Miguel de Cervantes nämner veintiuna i Rinconete y Cortadillo, publicerad i Novelas ejemplares år 1613. Det är ett tidigt belägg för ett spel kallat tjugoett. Litteraturen anger varken vem som uppfann spelet eller vilka av dagens kasinoregler som gällde.",
+            "en": "Miguel de Cervantes mentions veintiuna in Rinconete y Cortadillo, published in Novelas ejemplares in 1613. It is an early record of a game called twenty-one. The literary reference identifies neither an inventor nor which modern casino rules were used."
+          },
+          "source_ids": [
+            "cervantes",
+            "parlett"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Spelhistorikern David Parlett beskriver franska vingt-et-un som etablerat under 1700-talet och behandlar äldre spel som trettioett som en möjlig föregångare. Den amerikanska benämningen blackjack var etablerad kring början av 1900-talet enligt Parlett. Berättelsen om en särskild premie för spader ess tillsammans med en svart knekt har osäkert källstöd.",
+            "en": "Card-game historian David Parlett describes French vingt-et-un as established in the eighteenth century and discusses earlier games such as thirty-one as a possible precursor. In his account, the American name blackjack was established around the start of the twentieth century. The story of a special payout for the ace of spades with a black jack has uncertain documentary support."
+          },
+          "source_ids": [
+            "parlett"
+          ],
+          "evidence_status": "historical_origin_uncertain"
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "År 1956 publicerade Roger Baldwin, Wilbert Cantey, Herbert Maisel och James McDermott en matematisk analys av kasinovarianten. Edward O. Thorp publicerade 1961 en studie av hur dragna kort förändrar villkoren för senare händer. Studierna visar två skilda frågor, värdet av ett handbeslut och effekten av att kortlekens sammansättning förändras.",
+            "en": "In 1956 Roger Baldwin, Wilbert Cantey, Herbert Maisel and James McDermott published a mathematical analysis of casino blackjack. In 1961 Edward O. Thorp published a study of how removed cards alter the conditions for subsequent hands. The studies address two distinct questions, the value of a playing decision and the effect of a changing deck composition."
+          },
+          "source_ids": [
+            "baldwin",
+            "baldwin_archive",
+            "thorp"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Moderna fysiska kasinon kan erbjuda både standardspel och bord med särskilda regler. På nätet finns programvarubaserade versioner med flera spelhänder och direktsända format med egna spelmekaniker. I Sverige stängde Casino Cosmopol i Stockholm 2025 och möjligheten till statligt kasinospel avvecklades från 1 januari 2026. Licensierat restaurangkasino och kommersiellt onlinespel är andra svenska spelformer.",
+            "en": "Modern land-based casinos may offer both conventional games and tables with special rules. Online products include software-based games with multiple hands and streamed formats with their own mechanics. Sweden’s Casino Cosmopol in Stockholm closed in 2025 and the legal framework for state-run casinos ended on 1 January 2026. Licensed restaurant casino gambling and commercial online gambling are separate Swedish categories."
+          },
+          "source_ids": [
+            "mass",
+            "switch",
+            "netent",
+            "evo_live",
+            "se_history",
+            "se_annual",
+            "se_casino",
+            "authority_online"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": {
+        "sv-SE": "Spelregler och utbetalningar",
+        "en": "Rules and payouts"
+      },
+      "description": {
+        "sv-SE": "Detta avsnitt beskriver vanlig kasinoblackjack. Varianttabellen visar undantag.",
+        "en": "This section describes conventional casino blackjack. The variant table identifies departures."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "card-values",
+          "heading": {
+            "sv-SE": "Kortvärden",
+            "en": "Card values"
+          },
+          "columns": [
+            {
+              "sv-SE": "Kort",
+              "en": "Cards"
+            },
+            {
+              "sv-SE": "Värde",
+              "en": "Value"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "2 till 10",
+                  "en": "2 through 10"
+                },
+                {
+                  "sv-SE": "Kortets valör.",
+                  "en": "Face value."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Knekt, dam och kung",
+                  "en": "Jack, queen and king"
+                },
+                {
+                  "sv-SE": "10 poäng vardera.",
+                  "en": "10 points each."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Ess",
+                  "en": "Ace"
+                },
+                {
+                  "sv-SE": "1 eller 11. En hand är mjuk så länge ett ess kan räknas som 11 utan att totalsumman går över 21.",
+                  "en": "1 or 11. A hand is soft while an ace can count as 11 without taking the total above 21."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Exempel med kortvärden. Ess och sex är mjuka 17. Med ytterligare en tia räknas esset som 1 och samma hand blir hårda 17. Flera ess kan ingå i en hand, men högst ett kan räknas som 11 utan att handen går över 21.",
+            "en": "Card-value example. Ace and six make soft 17. With a further ten, the ace counts as 1 and the hand becomes hard 17. A hand can contain several aces, but at most one can count as 11 without the total exceeding 21."
+          },
+          "source_ids": [
+            "mass",
+            "basics"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "En runda börjar normalt med en huvudinsats och två startkort till spelaren. Dealern visar ett kort. Om dealern får sitt andra kort direkt ligger det vanligen dolt. I en typisk amerikansk peek-variant kontrolleras det vid ess eller tiovärt uppkort. Vid no-hole-card får dealern sitt andra kort först efter spelarens beslut. Kortets tidpunkt, kontrollen och vilka insatser som förloras vid dealerblackjack är tre separata regler.",
+            "en": "A round normally begins with a main wager and two starting cards for the player. The dealer shows one card. If the second dealer card is dealt immediately, it is usually face down. In a typical US peek variant it is checked with an ace or ten-value upcard. In a no-hole-card game the dealer takes the second card after player decisions. Card timing, checking procedures and which amounts are lost to dealer blackjack are separate rules."
+          },
+          "source_ids": [
+            "mass",
+            "basics",
+            "rule_deltas",
+            "enhc"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Efter spelarbesluten fullföljer dealern sin hand enligt fasta regler. I standardspel drar dealern på 16 eller lägre och stannar på hårda 17 eller högre. Vid mjuka 17 skiljer sig borden. S17 betyder att dealern stannar. H17 betyder att dealern drar. Spelaren kan bli tjock före dealern och förlorar då normalt den handen även om dealern senare går över 21.",
+            "en": "After player decisions, the dealer completes the hand under fixed rules. In conventional games the dealer draws on 16 or below and stands on hard 17 or above. Tables differ on soft 17. S17 means the dealer stands. H17 means the dealer hits. The player can bust before the dealer and normally loses that hand even if the dealer later goes over 21."
+          },
+          "source_ids": [
+            "mass",
+            "nj",
+            "basics"
+          ]
+        },
+        {
+          "type": "table",
+          "id": "settlement",
+          "heading": {
+            "sv-SE": "Avräkning av huvudinsatsen",
+            "en": "Main-wager settlement"
+          },
+          "columns": [
+            {
+              "sv-SE": "Utfall",
+              "en": "Outcome"
+            },
+            {
+              "sv-SE": "Vanlig regel",
+              "en": "Conventional settlement"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Naturlig blackjack",
+                  "en": "Natural blackjack"
+                },
+                {
+                  "sv-SE": "Ess och ett tiovärt kort bland de två ursprungliga korten. Slår vanlig 21 och betalar ofta 3:2 vid vinst. Vissa bord har 6:5 eller annan tariff.",
+                  "en": "Ace and a ten-value card among the two original cards. Beats an ordinary 21 and often pays 3:2 on a win. Some tables pay 6:5 or another rate."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Vanlig vinst",
+                  "en": "Ordinary win"
+                },
+                {
+                  "sv-SE": "Spelarens giltiga hand är högre än dealerns eller dealern blir tjock. Vanlig vinst betalar normalt 1:1.",
+                  "en": "The player’s valid hand is higher or the dealer busts. An ordinary win normally pays 1:1."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Vanlig 21",
+                  "en": "Ordinary 21"
+                },
+                {
+                  "sv-SE": "21 på tre eller fler kort, eller normalt ess och tiovärt kort efter split. Vinner ingen blackjackpremie i standardregler.",
+                  "en": "21 made with three or more cards, or normally an ace and a ten-value card after a split. The conventional rules pay no natural-blackjack premium."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Push",
+                  "en": "Push"
+                },
+                {
+                  "sv-SE": "Oavgjort ger vanligtvis insatsen tillbaka, även när båda har naturlig blackjack. Variantregler kan också skapa push vid andra totalsummor.",
+                  "en": "A tie normally returns the wager, including when both have natural blackjack. Variant rules can also create a push at other totals."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics",
+                "switch"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Bust och förlust",
+                  "en": "Bust and loss"
+                },
+                {
+                  "sv-SE": "Över 21 innebär bust. En lägre giltig hand än dealerns förlorar också normalt, och dealerblackjack slår vanlig 21.",
+                  "en": "A total above 21 busts. A lower valid hand also normally loses, and dealer blackjack beats an ordinary 21."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Utbetalningarna här anges som nettovinst per insatsenhet. Vid 3:2 är nettovinsten 1,50 och totalen tillbaka 2,50 per enhet. Vid 6:5 är motsvarande värden 1,20 och 2,20. Vid vanlig vinst 1:1 återkommer två enheter totalt. Push innebär noll i netto och en enhet tillbaka.",
+            "en": "Payouts here are net winnings per unit wagered. At 3:2 the net win is 1.50 and the total returned is 2.50 per unit. At 6:5 the corresponding figures are 1.20 and 2.20. An ordinary 1:1 win returns two units in total. A push has zero net return and returns one unit."
+          },
+          "source_ids": [
+            "mass",
+            "basics",
+            "rule_deltas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": {
+        "sv-SE": "Spelarens alternativ",
+        "en": "Player options"
+      },
+      "description": {
+        "sv-SE": "Varje alternativ påverkar handen, det belopp som står på spel eller båda.",
+        "en": "Each option changes the hand, the amount at risk or both."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "player-actions",
+          "heading": {
+            "sv-SE": "Beslut, villkor och ekonomisk risk",
+            "en": "Decisions, conditions and financial risk"
+          },
+          "columns": [
+            {
+              "sv-SE": "Alternativ",
+              "en": "Option"
+            },
+            {
+              "sv-SE": "Vad händer?",
+              "en": "What happens?"
+            },
+            {
+              "sv-SE": "Begränsning och ekonomisk risk",
+              "en": "Limit and financial risk"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Ta kort · Hit",
+                  "en": "Hit"
+                },
+                {
+                  "sv-SE": "Spelaren tar ett kort. Om reglerna tillåter och handen fortfarande är aktiv kan spelaren ta fler.",
+                  "en": "The player takes a card. Further cards may be taken while the hand remains active and the rules allow it."
+                },
+                {
+                  "sv-SE": "Ingen ny huvudinsats. Bust förlorar hela handens insats direkt.",
+                  "en": "No new main wager. Busting immediately loses the full wager on the hand."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Stanna · Stand",
+                  "en": "Stand"
+                },
+                {
+                  "sv-SE": "Handen behåller sin aktuella totalsumma och får inga fler kort.",
+                  "en": "The hand keeps its current total and receives no more cards."
+                },
+                {
+                  "sv-SE": "Ingen ny insats. Den befintliga insatsen är fortsatt beroende av dealerns hand och avräkningen.",
+                  "en": "No new wager. The existing wager remains subject to the dealer’s hand and settlement."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Dubbla · Double down",
+                  "en": "Double down"
+                },
+                {
+                  "sv-SE": "Normalt läggs en lika stor tilläggsinsats och handen får exakt ett ytterligare kort. Vissa bord tillåter ett mindre tillägg.",
+                  "en": "Normally an equal additional wager is placed and the hand receives exactly one further card. Some tables allow a smaller addition."
+                },
+                {
+                  "sv-SE": "Vanligen bara på de första två korten, ibland endast vissa totalsummor. Med fullt tillägg är hela handens dubbla belopp i risk. Dubbling efter split styrs särskilt.",
+                  "en": "Usually available only on the first two cards, sometimes only for selected totals. A full double places twice the original amount at risk on the hand. Doubling after a split is a separate rule."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics",
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Dela · Split",
+                  "en": "Split"
+                },
+                {
+                  "sv-SE": "Två kort av samma valör eller poängvärde enligt spelregeln blir två händer. En lika stor insats krävs normalt för den andra handen.",
+                  "en": "Two cards of equal rank or equal value, as defined by the game, form two hands. The second hand normally requires an equal wager."
+                },
+                {
+                  "sv-SE": "Båda händerna kan förlora. Regler kan begränsa återsplit, likvärdiga tiokort av olika valör, ett ytterligare kort för delade ess och dubbling efter split. Delade händer avräknas var för sig.",
+                  "en": "Both hands can lose. Rules may restrict resplitting, different-rank ten-value cards, draws to split aces and doubling after a split. Split hands are settled separately."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics",
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Ge upp handen · Surrender",
+                  "en": "Surrender"
+                },
+                {
+                  "sv-SE": "Spelaren avslutar normalt en tvåkortshand och förlorar halva insatsen. Early surrender sker före kontroll eller utan att valet upphävs av dealerblackjack enligt regelbladet. Late surrender gäller först när dealerblackjack har uteslutits.",
+                  "en": "The player usually ends a two-card hand and loses half the wager. Early surrender takes effect before the check, or remains valid against dealer blackjack under the stated rules. Late surrender takes effect only after dealer blackjack has been ruled out."
+                },
+                {
+                  "sv-SE": "Tillgång, ordning och berörda uppkort varierar. Ingen del av den förlorade halvan återfås genom handens senare utfall.",
+                  "en": "Availability, timing and eligible upcards vary. No subsequent result on that hand recovers the surrendered half."
+                }
+              ],
+              "source_ids": [
+                "nj",
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Försäkring · Insurance",
+                  "en": "Insurance"
+                },
+                {
+                  "sv-SE": "En separat insats på att dealern har blackjack när uppkortet är ess. Den får ofta vara högst halva huvudinsatsen och betalar normalt 2:1 netto vid vinst.",
+                  "en": "A separate wager on dealer blackjack when the upcard is an ace. It is often capped at half the main wager and normally pays 2:1 net on a win."
+                },
+                {
+                  "sv-SE": "Hela försäkringsinsatsen förloras annars, oavsett hur huvudspelet slutar. Den skyddar bara mot ett av de möjliga förlustutfallen. I 3:2-spel kan even money erbjudas vid spelarblackjack och dealeress. Det motsvarar full försäkring under vanlig avräkning.",
+                  "en": "Otherwise the entire insurance wager is lost, whatever happens to the main hand. It covers only one possible losing outcome. In a 3:2 game, even money may be offered with a player natural against a dealer ace. It is equivalent to full insurance under conventional settlement."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            }
+          ],
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "mathematics",
+      "title": {
+        "sv-SE": "Strategier och spelmatematik",
+        "en": "Strategy and game mathematics"
+      },
+      "description": {
+        "sv-SE": "Sannolikheter och förväntat värde beskriver vad som händer i en modell över många händer.",
+        "en": "Probabilities and expected value describe what happens in a model over many hands."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Basic Strategy, eller grundstrategi, jämför förväntat netto för varje tillåtet val givet spelarens hand, dealerns uppkort och bordets regler. Ett förväntat netto är summan av varje utfalls sannolikhet multiplicerad med dess nettoutbetalning. En tabell som bygger på handens totalsumma skiljer vanligen mellan hårda händer, mjuka händer och par. Ett sammansättningsberoende sätt kan dessutom skilja mellan händer med samma summa men olika kort. När bordets regler ändras kan både valens rangordning och den beräknade återbetalningen ändras.",
+            "en": "Basic strategy compares the expected net result of each permitted action given the player’s hand, dealer upcard and table rules. Expected net return is the sum of outcome probabilities multiplied by their net payoffs. A total-dependent table commonly distinguishes hard hands, soft hands and pairs. A composition-dependent method can also distinguish hands with the same total but different cards. A rules change can alter both the ranking of actions and the expected return."
+          },
+          "source_ids": [
+            "baldwin",
+            "basics",
+            "calculator"
+          ],
+          "heading": {
+            "sv-SE": "Vad Basic Strategy mäter",
+            "en": "What basic strategy measures"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Husets fördel är spelarens förväntade nettoförlust uttryckt som andel av den insatsbas modellen använder. Vid vanlig huvudspelsmatematik anges den ofta per ursprunglig insats, med resultatet av dubbling och split inräknat. Vissa mätetal använder i stället all omsättning som nämnare. RTP är teoretisk återbetalning inklusive återfådda insatser. RTP och husets fördel summerar till 100 % om båda använder samma insatsbas och samma spelmodell. RTP anger varken vinstsannolikheten eller andelen vinnande spelare.",
+            "en": "House edge is the player’s expected net loss as a share of the wager base used by the model. Main-game analysis commonly reports it per initial wager, including the net effects of doubles and splits. Some metrics instead use total turnover as the denominator. RTP is the theoretical return including returned stakes. RTP and house edge add to 100% when both use the same wager base and game model. RTP gives neither the probability of winning nor the proportion of players who win."
+          },
+          "source_ids": [
+            "baldwin",
+            "calculator",
+            "rtp_monitor"
+          ],
+          "heading": {
+            "sv-SE": "Husets fördel och RTP",
+            "en": "House edge and RTP"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Spelets ordning ger dealern en grundläggande fördel. Spelaren kan förlora genom att gå över 21 innan dealern spelar ut sin hand. Utbetalningen för naturlig blackjack, valmöjligheterna efter split och reglerna för dealerblackjack förändrar nettot. Kortantal och blandning påverkar sannolikheterna och hur mycket av den tidigare given som är relevant. En gynnsam enskild regel säger därför lite om ett bord utan de övriga reglerna.",
+            "en": "The order of play gives the dealer a structural advantage. A player can bust before the dealer completes their hand. The natural-blackjack payout, options after a split and the treatment of dealer blackjack change expected net return. Deck count and shuffling affect probabilities and how much previous card removal matters. A favourable single rule therefore tells little about a table without the other rules."
+          },
+          "source_ids": [
+            "mass",
+            "rule_deltas",
+            "calculator"
+          ]
+        },
+        {
+          "type": "table",
+          "id": "rule-effects",
+          "heading": {
+            "sv-SE": "Hur enskilda regler påverkar husets fördel",
+            "en": "How individual rules affect the house edge"
+          },
+          "columns": [
+            {
+              "sv-SE": "Ändring från referensen",
+              "en": "Change from baseline"
+            },
+            {
+              "sv-SE": "Effekt på husets fördel",
+              "en": "Effect on house edge"
+            },
+            {
+              "sv-SE": "Varför",
+              "en": "Why"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "3:2 blir 6:5 för naturlig blackjack",
+                  "en": "Natural blackjack changes from 3:2 to 6:5"
+                },
+                {
+                  "sv-SE": "+1,39 procentenheter",
+                  "en": "+1.39 percentage points"
+                },
+                {
+                  "sv-SE": "Varje vinnande naturlig blackjack betalar 0,30 enheter mindre.",
+                  "en": "Each winning natural pays 0.30 units less."
+                }
+              ],
+              "source_ids": [
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "S17 blir H17",
+                  "en": "S17 changes to H17"
+                },
+                {
+                  "sv-SE": "+0,22 procentenheter",
+                  "en": "+0.22 percentage points"
+                },
+                {
+                  "sv-SE": "Dealern drar från mjuka 17 och fördelningen av slutresultat ändras.",
+                  "en": "The dealer draws from soft 17, changing the distribution of final totals."
+                }
+              ],
+              "source_ids": [
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Dubbling efter split tas bort",
+                  "en": "Doubling after a split is removed"
+                },
+                {
+                  "sv-SE": "+0,14 procentenheter",
+                  "en": "+0.14 percentage points"
+                },
+                {
+                  "sv-SE": "En valmöjlighet för den nya handen försvinner.",
+                  "en": "A decision option for the new hand is removed."
+                }
+              ],
+              "source_ids": [
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Åtta kortlekar blir fyra",
+                  "en": "Eight decks change to four"
+                },
+                {
+                  "sv-SE": "−0,06 procentenheter",
+                  "en": "−0.06 percentage points"
+                },
+                {
+                  "sv-SE": "Ändrar sannolikheterna under just denna regelmodell.",
+                  "en": "Changes probabilities under this particular rules model."
+                }
+              ],
+              "source_ids": [
+                "rule_deltas"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Jämförelsen ovan använder Wizard of Odds referens med åtta kortlekar, S17, dubbling på valfria första två kort och efter split, samt upp till fyra händer efter split. Källan justerar grundstrategin när en regel ändras och redovisar effekten på spelarens återbetalning. Tabellen här visar motsatt tecken, effekten på huset. Värdena är ungefärliga, gäller en regel i taget och ska inte summeras till ett erbjudet bords exakta husfördel.",
+            "en": "The comparison uses the Wizard of Odds baseline of eight decks, S17, doubling on any first two cards and after splitting, and splitting to four hands. The source adjusts basic strategy as each rule changes and reports the effect on player return. This table reverses the sign to show the house effect. The values are approximate, apply one change at a time and should not be added to price an actual table."
+          },
+          "source_ids": [
+            "rule_deltas",
+            "calculator"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "En naturlig blackjack kan beräknas för två slumpmässiga kort från en ny sko med D kortlekar. Det finns 4D ess och 16D tiovärda kort. Båda kortordningarna ger sannolikheten 2 × (4D) × (16D) / [(52D) × (52D − 1)]. Det ger 4,83 % med en kortlek och 4,75 % med åtta, avrundat. Sannolikheten säger inget om huruvida dealern också har blackjack.",
+            "en": "A natural can be calculated for two random cards from a fresh shoe of D decks. There are 4D aces and 16D ten-value cards. Counting both card orders gives a probability of 2 × (4D) × (16D) / [(52D) × (52D − 1)]. Rounded values are 4.83% with one deck and 4.75% with eight. This probability does not say whether the dealer also has blackjack."
+          },
+          "source_ids": [
+            "mass",
+            "basics"
+          ],
+          "heading": {
+            "sv-SE": "Räkneexempel med blackjack och försäkring",
+            "en": "Worked examples for blackjack and insurance"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Med åtta kortlekar och ett synligt dealeress, när inga andra kort är kända, är sannolikheten att nästa okända dealerkort är tiovärt 128/415, cirka 30,84 %. Vid 2:1 är försäkringens nollpunkt 1/3, cirka 33,33 %. Nettoförväntan per försäkrad enhet är 2p − (1 − p) = 3p − 1. I det exemplet blir husets fördel för enbart försäkringsinsatsen 7,47 %. Synliga spelarkort eller delvis uttömd sko ändrar det villkorade resultatet.",
+            "en": "With eight decks and a known dealer ace, and no other card information, the probability of a ten-value dealer card is 128/415, about 30.84%. At a 2:1 payout, insurance breaks even at 1/3, about 33.33%. The expected net per insurance unit is 2p − (1 − p) = 3p − 1. In this example the house edge on the insurance wager alone is 7.47%. Visible player cards or a partially depleted shoe change the conditional result."
+          },
+          "source_ids": [
+            "mass",
+            "basics",
+            "probability"
+          ]
+        },
+        {
+          "type": "table",
+          "id": "staking-systems",
+          "heading": {
+            "sv-SE": "Vanliga insatssystem och deras begränsningar",
+            "en": "Common staking systems and their limitations"
+          },
+          "columns": [
+            {
+              "sv-SE": "System",
+              "en": "System"
+            },
+            {
+              "sv-SE": "Princip",
+              "en": "Principle"
+            },
+            {
+              "sv-SE": "Matematisk begränsning",
+              "en": "Mathematical limitation"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Martingale",
+                  "en": "Martingale"
+                },
+                {
+                  "sv-SE": "Beloppet ökar kraftigt efter förlust, klassiskt genom dubbling.",
+                  "en": "The amount rises sharply after a loss, classically by doubling."
+                },
+                {
+                  "sv-SE": "Insatsbehovet växer exponentiellt under en förlustföljd. Begränsat saldo och bordstak kan avbryta följden när förlusten är stor.",
+                  "en": "The stake requirement grows exponentially through a losing sequence. Finite funds and table limits can stop it after a substantial loss."
+                }
+              ],
+              "source_ids": [
+                "probability",
+                "progressions"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Paroli eller omvänd martingale",
+                  "en": "Paroli or reverse Martingale"
+                },
+                {
+                  "sv-SE": "Insatsen ökar efter vinst.",
+                  "en": "The wager grows after a win."
+                },
+                {
+                  "sv-SE": "Förskjuter risk mot vinstrader. En hög senare insats kan förbruka tidigare vinster. Förväntad avkastning per satsad enhet ändras inte vid oförändrade odds.",
+                  "en": "Shifts risk towards winning streaks. A larger later loss can consume earlier gains. Expected return per unit does not change while the odds are unchanged."
+                }
+              ],
+              "source_ids": [
+                "probability",
+                "progressions_atcm"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Fibonacci och d’Alembert",
+                  "en": "Fibonacci and d’Alembert"
+                },
+                {
+                  "sv-SE": "Insatsen följer en talföljd eller höjs och sänks i fasta steg efter utfall.",
+                  "en": "The stake follows a number sequence or moves up and down in fixed steps after results."
+                },
+                {
+                  "sv-SE": "Förlustföljder kan fortfarande koncentrera förlusterna. Utfallen gör inte ett högre belopp mer gynnsamt i en modell med oförändrat villkorat förväntat värde.",
+                  "en": "Losing streaks can still concentrate losses. Past results do not make a larger wager more favourable in a model with unchanged conditional expected value."
+                }
+              ],
+              "source_ids": [
+                "probability",
+                "progressions",
+                "progressions_atcm"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Flat betting",
+                  "en": "Flat betting"
+                },
+                {
+                  "sv-SE": "Samma ursprungliga belopp varje hand.",
+                  "en": "The same initial amount each hand."
+                },
+                {
+                  "sv-SE": "Gör huvudinsatsen jämn. Varians och möjliga tillägg vid split och dubbling kvarstår.",
+                  "en": "Keeps the starting wager even. Variance and possible extra split and double wagers remain."
+                }
+              ],
+              "source_ids": [
+                "probability",
+                "basics"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "När varje satsad enhet under jämförbara villkor har samma negativa förväntade netto finns inget sätt att vända tecknet genom att bara växla insatsstorlek efter tidigare vinster eller förluster. För en ändlig serie är den förväntade förlusten då husets fördel multiplicerad med den förväntade totala insatsbasen. Ett insatssystem kan ge många små plusutfall och några stora minusutfall. Det antagandet om konstant villkorat värde ska hållas isär från kortborttagning i en ändlig, oblandad sko. Blackjack har dessutom push, blackjackpremier och flerhandsspel, vilket gör rena modeller för lika stora vinster och förluster till förenklingar.",
+            "en": "When each wagered unit under comparable conditions has the same negative expected net return, changing stake size in response to previous wins or losses cannot reverse the sign. Over a finite series, the expected loss is then the house edge multiplied by the expected total wager base. A progression can produce many small positive results and a few large losses. That constant-conditional-value assumption is distinct from card removal in a finite shoe that has not been reshuffled. Blackjack also has pushes, natural premiums and multiple-hand outcomes, so a simple even-money win/loss model is a simplification."
+          },
+          "source_ids": [
+            "probability",
+            "thorp",
+            "basics",
+            "progressions"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Korträkning bygger på att kort som har delats från en ändlig sko utan återläggning förändrar vilka kort som är kvar. En sammanfattning av sammansättningen kan därför förändra uppskattade sannolikheter och förväntat värde i en modell. Informationsvärdet krymper när få kort exponeras före blandning och återställs mellan händer om hela den virtuella skon då blandas om. Vid kontinuerlig blandning återförs kort ofta och sambandet med tidigare händer försvagas. En direktsändning eller etiketten RNG räcker inte för att avgöra hur skon hanteras. Bordets regler, blandningsmodell, ofullständig information och varians begränsar slutsatserna.",
+            "en": "Card counting relies on the fact that cards dealt without replacement from a finite shoe change what remains. A summary of the composition can therefore change estimated probabilities and expected value in a model. The information is less useful when few cards are exposed before a shuffle, and it resets between hands when the entire virtual shoe is reshuffled. Continuous shuffling frequently returns cards and weakens the link to past hands. A live stream or an RNG label alone does not establish how the shoe is handled. Table rules, shuffle model, incomplete information and variance limit the conclusions."
+          },
+          "source_ids": [
+            "thorp",
+            "classic",
+            "pragmatic",
+            "calculator"
+          ],
+          "heading": {
+            "sv-SE": "Korträkning på övergripande nivå",
+            "en": "Card counting at a high level"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Ingen strategi garanterar vinst. Även ett beslut med högre förväntat värde kan ge förlust i den aktuella handen. Vid teoretisk RTP på 99 % skulle nettoförlusten i genomsnitt vara en enhet per 100 enheter av den angivna insatsbasen. En verklig serie med samma insatsbas kan ge vinst eller en betydligt större förlust. Långtidsgenomsnitt handlar om många utfall över jämförbara villkor, medan en enskild spelomgång eller session har egen variation.",
+            "en": "No strategy guarantees a profit. Even an action with higher expected value can lose on the hand. A theoretical RTP of 99% would imply an average net loss of one unit per 100 units of the stated wager base. An actual series with that wager base can end in profit or a much larger loss. Long-run averages refer to many outcomes under comparable conditions, while an individual hand or session has its own variation."
+          },
+          "source_ids": [
+            "probability",
+            "rtp_monitor",
+            "calculator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "variants",
+      "title": {
+        "sv-SE": "Blackjackvarianter",
+        "en": "Blackjack variants"
+      },
+      "description": {
+        "sv-SE": "Varje rad beskriver ett dokumenterat exempel eller en tydligt avgränsad regelfamilj.",
+        "en": "Each row describes a documented example or a clearly defined family of rules."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "variant-matrix",
+          "heading": {
+            "sv-SE": "Regler, utbetalning och specifik risk",
+            "en": "Rules, payouts and variant-specific risk"
+          },
+          "columns": [
+            {
+              "sv-SE": "Variant",
+              "en": "Variant"
+            },
+            {
+              "sv-SE": "Dokumenterade regler",
+              "en": "Documented rules"
+            },
+            {
+              "sv-SE": "Utbetalning och risk",
+              "en": "Payout and risk"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Classic Blackjack",
+                  "en": "Classic Blackjack"
+                },
+                {
+                  "sv-SE": "PokerStars exempel använder åtta kortlekar, omblandning inför varje hand, H17 och inget dolt dealerkort i startgiven. Dubbling efter vanlig split tillåts. Surrender saknas i det exemplet.",
+                  "en": "The PokerStars example uses eight decks, reshuffling before each hand, H17 and no initial dealer hole card. Doubling after an ordinary split is allowed. The example has no surrender."
+                },
+                {
+                  "sv-SE": "Naturlig blackjack 3:2. Vid dealerblackjack förloras obligatorisk första insats och obustade tillägg återgår enligt spelets regler. Namnet Classic anger ingen gemensam standard.",
+                  "en": "Naturals pay 3:2. Against dealer blackjack the mandatory initial wager is lost and non-busted extra wagers are returned under the game rules. The Classic label defines no universal ruleset."
+                }
+              ],
+              "source_ids": [
+                "classic"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "European Blackjack",
+                  "en": "European Blackjack"
+                },
+                {
+                  "sv-SE": "No-hole-card är en vanlig regelmodell. Dealern får andra kortet efter spelarens beslut. I den citerade ENHC-modellen används åtta kortlekar, S17 och split upp till fyra händer utom ess.",
+                  "en": "No-hole-card is a common model. The dealer takes the second card after player decisions. The cited ENHC model uses eight decks, S17 and splitting to four hands except for aces."
+                },
+                {
+                  "sv-SE": "3:2 är vanlig konvention, med kontroll av faktisk tariff. I modellen med full förlust kan dealerblackjack ta både grund- och tilläggsinsatser vid split/dubbling. Andra no-hole-card-regler kan återbetala tilläggen.",
+                  "en": "3:2 is conventional, subject to the actual pay table. In the full-loss model, dealer blackjack can take both original and extra split or double wagers. Other no-hole-card rules can return the added wagers."
+                }
+              ],
+              "source_ids": [
+                "enhc",
+                "rule_deltas",
+                "basics"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "American Blackjack",
+                  "en": "American Blackjack"
+                },
+                {
+                  "sv-SE": "Vanligt upplägg med ett dolt dealerkort från start och tidig kontroll på ess eller tiovärt uppkort. Kortantal och S17/H17 beror på bord.",
+                  "en": "A common format uses an initial dealer hole card and checks early with an ace or ten-value upcard. Deck count and S17/H17 depend on the table."
+                },
+                {
+                  "sv-SE": "Naturlig blackjack kan betala 3:2 eller exempelvis 6:5. En tidig kontroll avslutar vanligen omgången vid dealerblackjack innan extra split- och dubbelinsatser läggs.",
+                  "en": "A natural can pay 3:2 or, for example, 6:5. An early check usually resolves dealer blackjack before extra split or double wagers are made."
+                }
+              ],
+              "source_ids": [
+                "mass",
+                "basics",
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Atlantic City Blackjack",
+                  "en": "Atlantic City Blackjack"
+                },
+                {
+                  "sv-SE": "Det dokumenterade onlineexemplet använder åtta kortlekar, S17, kontroll av blackjack, dubbling på de två första korten och efter split, högst tre händer samt late surrender.",
+                  "en": "The documented online example uses eight decks, S17, an early blackjack check, doubling on the first two cards and after splitting, a three-hand limit and late surrender."
+                },
+                {
+                  "sv-SE": "Naturlig blackjack 3:2 i exemplet. Det faktiska bordets åtkomst till surrender och split avgör insatsrisk och möjliga beslut. New Jerseys regler innehåller flera blackjackformat.",
+                  "en": "Naturals pay 3:2 in this example. The actual table’s surrender and split rules determine exposure and available actions. New Jersey’s regulations cover several blackjack formats."
+                }
+              ],
+              "source_ids": [
+                "nj",
+                "atlantic"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Vegas Strip Blackjack",
+                  "en": "Vegas Strip Blackjack"
+                },
+                {
+                  "sv-SE": "Det dokumenterade demobordet använder fyra kortlekar, S17, tidig kontroll och dubbling efter split. Det saknar surrender. Bally Bets version med fyra kortlekar beskriver surrender och anger annan hantering av dealerblackjack efter dubbla eller delade händer.",
+                  "en": "The documented demo uses four decks, S17, an early check and doubling after a split. It has no surrender. Bally Bet’s four-deck version describes surrender and specifies different treatment of dealer blackjack after doubles or splits."
+                },
+                {
+                  "sv-SE": "Båda publicerar 3:2 för en vinnande naturlig blackjack. Bally Bet anger att hela insatsen inklusive eventuella tillägg förloras om dealern därefter får blackjack. Regeln är specifik för det exemplet.",
+                  "en": "Both publish 3:2 for a winning natural. Bally Bet says the entire wager, including any additions, is lost if the dealer subsequently has blackjack. This is specific to its example."
+                }
+              ],
+              "source_ids": [
+                "strip_demo",
+                "strip_bally"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Single Deck Blackjack",
+                  "en": "Single Deck Blackjack"
+                },
+                {
+                  "sv-SE": "En standardkortlek med 52 kort. Det finns dokumenterade H17- och S17-modeller med olika möjligheter till dubbling och split.",
+                  "en": "One standard 52-card deck. Documented H17 and S17 models differ in their doubling and splitting options."
+                },
+                {
+                  "sv-SE": "Kontrollera 3:2, 6:5 eller annan tariff separat. Ett mindre kortantal ger ingen bestämd husfördel. Perfect Pairs med två identiska kort kan inte inträffa i en enda standardkortlek.",
+                  "en": "Check 3:2, 6:5 or another rate separately. The smaller deck count gives no fixed house edge. A Perfect Pairs result with two identical cards is impossible in a single standard deck."
+                }
+              ],
+              "source_ids": [
+                "single_h17",
+                "single_s17",
+                "rule_deltas"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Blackjack Switch",
+                  "en": "Blackjack Switch"
+                },
+                {
+                  "sv-SE": "Två lika stora huvudinsatser krävs. Spelaren kan byta andra kortet mellan de två händerna. I Massachusetts godkända exempel ger dealer 22 normalt push mot kvarvarande händer, med undantag för spelarens naturliga blackjack utan byte. I det separata Las Vegas-exemplet räknas en blackjack som skapats genom bytet som vanlig 21.",
+                  "en": "Two equal main wagers are required. The player can swap the second card of each hand. In Massachusetts’ approved example dealer 22 normally pushes live hands, with an exception for an unswitched natural. In the separate Las Vegas example a natural created by switching is treated as an ordinary 21."
+                },
+                {
+                  "sv-SE": "Vinnande blackjack betalar 1:1 i det godkända exemplet. Båda huvudinsatserna är i risk. Ett separat Las Vegas-räkneexempel med sex lekar, H17 och optimala val anger 0,58 % husfördel. Värdet gäller den modellen.",
+                  "en": "A winning blackjack pays 1:1 in the approved example. Both main wagers are at risk. A separate Las Vegas calculation with six decks, H17 and optimal decisions reports a 0.58% house edge for that model."
+                }
+              ],
+              "source_ids": [
+                "switch",
+                "switch_math"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Infinite Blackjack",
+                  "en": "Infinite Blackjack"
+                },
+                {
+                  "sv-SE": "Evolution beskriver åtta kortlekar, S17 och samma två startkort för ett obegränsat antal virtuella platser. Därefter kan spelarnas händer skilja sig. Sex kort med högst 21 är Six Card Charlie. Det citerade regelbladet ger även fortsatt chans till Charlie vid dealerblackjack när spelarens startvärde är under 18.",
+                  "en": "Evolution describes eight decks, S17 and the same two starting cards for unlimited virtual seats. Players’ hands can then diverge. Six cards totalling 21 or less form a Six Card Charlie. The cited rules also allow a continued chance at Charlie against dealer blackjack when the player starts below 18."
+                },
+                {
+                  "sv-SE": "Naturlig blackjack 3:2, vanlig vinst och Charlie 1:1. Evolutions faktablad anger 99,47 % optimal teoretisk RTP för huvudinsatsen på skons första hand. Det motsvarar 0,53 % på samma bas. Sidospelen har egna utbetalningar och risk.",
+                  "en": "Naturals pay 3:2. Ordinary wins and Charlie pay 1:1. Evolution’s factsheet gives 99.47% optimal theoretical RTP for the main wager on the first hand of the shoe. That corresponds to 0.53% on the same basis. Side bets have separate payouts and risk."
+                }
+              ],
+              "source_ids": [
+                "evo_infinite",
+                "evo_sheet",
+                "infinite_operator"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Live Blackjack",
+                  "en": "Live Blackjack"
+                },
+                {
+                  "sv-SE": "Samlingsnamn för direktsända bord. Individuella fysiska platser, delad starthand, digital tilldelning i vissa varianter och olika beslutstider förekommer.",
+                  "en": "An umbrella label for streamed tables. Individual physical positions, shared starting hands, digital allocation in some formats and different decision timers are possible."
+                },
+                {
+                  "sv-SE": "Exempelvis 3:2 i den beskrivna Evolution-versionen. Någon gemensam live-RTP finns inte. Ett sidospel, flera händer eller en särskild regel kan ändra vilken risk som faktiskt tas.",
+                  "en": "The Evolution example described here pays 3:2. There is no single live RTP. A side bet, multiple hands or a special rule can change the risk actually taken."
+                }
+              ],
+              "source_ids": [
+                "evo_live",
+                "evo_infinite",
+                "evo_sheet"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "För en korrekt jämförelse behövs bordets värden för kortantal, blandning, S17/H17, naturlig blackjack, dealercheck, hantering av extra insatser, split, dubbling, surrender och sidospel. Samma namn kan beskriva olika regelpaket. De återgivna utländska reglerna gäller sina egna exempel och beskriver ingen svensk standard för spelets utformning.",
+            "en": "A valid comparison needs the table’s deck count, shuffle procedure, S17/H17 rule, natural payout, dealer check, treatment of extra wagers, split and double options, surrender and side bets. Identical names may describe different rule packages. The foreign rules cited here apply to their own examples and do not establish a Swedish design standard."
+          },
+          "source_ids": [
+            "mass",
+            "nj",
+            "calculator",
+            "classic",
+            "strip_demo",
+            "strip_bally",
+            "evo_live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side-bets",
+      "title": {
+        "sv-SE": "Sidospel",
+        "en": "Side bets"
+      },
+      "description": {
+        "sv-SE": "Sidospel är separata insatser med egna utfallsregler och egen matematisk fördel för huset.",
+        "en": "Side bets are separate wagers with their own outcomes and mathematical house edge."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Perfect Pairs bedömer spelarens två ursprungliga kort. De måste ha samma valör för att ge vinst. Ett perfekt par matchar även kortfärg, exempelvis två hjärtertior. Ett enfärgat par har två olika kortfärger i samma röda eller svarta färggrupp. Ett blandat par har en röd och en svart kortfärg. Vinst eller förlust i huvudspelet påverkar inte avräkningen av paret.",
+            "en": "Perfect Pairs evaluates the player’s original two cards. A win requires the same rank. A perfect pair also matches suits, for example two tens of hearts. A coloured pair has different suits of the same red or black colour. A mixed pair has one red suit and one black suit. The main-hand result does not determine the pair settlement."
+          },
+          "source_ids": [
+            "pairs",
+            "ezugi"
+          ]
+        },
+        {
+          "type": "table",
+          "id": "perfect-pairs",
+          "heading": {
+            "sv-SE": "Perfect Pairs, exempel med åtta kortlekar",
+            "en": "Perfect Pairs, eight-deck example"
+          },
+          "columns": [
+            {
+              "sv-SE": "Utfall",
+              "en": "Outcome"
+            },
+            {
+              "sv-SE": "Nettoutbetalning",
+              "en": "Net payout"
+            },
+            {
+              "sv-SE": "Sannolikhet",
+              "en": "Probability"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Perfekt par",
+                  "en": "Perfect pair"
+                },
+                {
+                  "sv-SE": "25:1",
+                  "en": "25:1"
+                },
+                {
+                  "sv-SE": "7/415 ≈ 1,69 %",
+                  "en": "7/415 ≈ 1.69%"
+                }
+              ],
+              "source_ids": [
+                "pairs",
+                "ezugi"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Par i samma färggrupp",
+                  "en": "Same-colour pair"
+                },
+                {
+                  "sv-SE": "12:1",
+                  "en": "12:1"
+                },
+                {
+                  "sv-SE": "8/415 ≈ 1,93 %",
+                  "en": "8/415 ≈ 1.93%"
+                }
+              ],
+              "source_ids": [
+                "pairs",
+                "ezugi"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Par med blandad färg",
+                  "en": "Mixed-colour pair"
+                },
+                {
+                  "sv-SE": "6:1",
+                  "en": "6:1"
+                },
+                {
+                  "sv-SE": "16/415 ≈ 3,86 %",
+                  "en": "16/415 ≈ 3.86%"
+                }
+              ],
+              "source_ids": [
+                "pairs",
+                "ezugi"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Inget par",
+                  "en": "No pair"
+                },
+                {
+                  "sv-SE": "Förlust",
+                  "en": "Loss"
+                },
+                {
+                  "sv-SE": "384/415 ≈ 92,53 %",
+                  "en": "384/415 ≈ 92.53%"
+                }
+              ],
+              "source_ids": [
+                "pairs",
+                "ezugi"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Efter första kortet finns 415 okända kort i en ny sko med åtta lekar. Nettot blir (25 × 7 + 12 × 8 + 6 × 16 − 384)/415 = −17/415. Husets fördel är cirka 4,10 % och RTP cirka 95,90 %. Det är beräknat för just 25–12–6. Evolutions Any Pair i det citerade Infinite-bladet har i stället två rader, 25:1 för exakt match och 8:1 för övriga par. Ett snarlikt namn kan därför dölja en annan uppdelning av utfallen.",
+            "en": "After the first card, 415 cards remain unknown in a fresh eight-deck shoe. Expected net is (25 × 7 + 12 × 8 + 6 × 16 − 384)/415 = −17/415. The house edge is about 4.10% and RTP about 95.90%. This is specific to 25–12–6. Evolution’s Any Pair in the cited Infinite factsheet instead lists two tiers, 25:1 for an exact match and 8:1 for any other pair. A similar name can therefore conceal a different breakdown of outcomes."
+          },
+          "source_ids": [
+            "pairs",
+            "ezugi",
+            "evo_sheet"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "21+3 bedömer spelarens två startkort tillsammans med dealerns synliga kort som en trekortshand av pokerkaraktär. Vid den här avräkningen kan ess ingå i A–2–3 eller D–K–A, utan att sekvensen går runt från kung till två. Det högsta tillämpliga utfallet avgör. En färgad triss betyder tre identiska kort från flera kortlekar. Huvudspelets handtotal och senare kort ändrar inte trekortshandens avräkning.",
+            "en": "21+3 evaluates the player’s two starting cards together with the dealer’s upcard as a three-card poker-style hand. In this calculation, an ace can be part of A–2–3 or Q–K–A, with no wraparound from king to two. The highest applicable outcome determines payment. Suited trips means three exact copies of a card from multiple decks. The main-game total and later cards do not change this three-card settlement."
+          },
+          "source_ids": [
+            "plus3",
+            "evo_sheet",
+            "ezugi"
+          ]
+        },
+        {
+          "type": "table",
+          "id": "twenty-one-plus-three",
+          "heading": {
+            "sv-SE": "21+3, två verifierade utbetalningstabeller",
+            "en": "21+3, two verified pay tables"
+          },
+          "columns": [
+            {
+              "sv-SE": "Vinnande utfall",
+              "en": "Winning result"
+            },
+            {
+              "sv-SE": "Evolution Infinite",
+              "en": "Evolution Infinite"
+            },
+            {
+              "sv-SE": "Ezugi Video Blackjack",
+              "en": "Ezugi Video Blackjack"
+            },
+            {
+              "sv-SE": "Kombinationer med åtta kortlekar",
+              "en": "Combinations with eight decks"
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "sv-SE": "Färgad triss",
+                  "en": "Suited trips"
+                },
+                {
+                  "sv-SE": "100:1",
+                  "en": "100:1"
+                },
+                {
+                  "sv-SE": "100:1",
+                  "en": "100:1"
+                },
+                {
+                  "sv-SE": "2 912",
+                  "en": "2 912"
+                }
+              ],
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Färgstege",
+                  "en": "Straight flush"
+                },
+                {
+                  "sv-SE": "40:1",
+                  "en": "40:1"
+                },
+                {
+                  "sv-SE": "40:1",
+                  "en": "40:1"
+                },
+                {
+                  "sv-SE": "24 576",
+                  "en": "24 576"
+                }
+              ],
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Övrig triss",
+                  "en": "Other three of a kind"
+                },
+                {
+                  "sv-SE": "30:1",
+                  "en": "30:1"
+                },
+                {
+                  "sv-SE": "25:1",
+                  "en": "25:1"
+                },
+                {
+                  "sv-SE": "61 568",
+                  "en": "61 568"
+                }
+              ],
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Stege utan färg",
+                  "en": "Non-flush straight"
+                },
+                {
+                  "sv-SE": "10:1",
+                  "en": "10:1"
+                },
+                {
+                  "sv-SE": "10:1",
+                  "en": "10:1"
+                },
+                {
+                  "sv-SE": "368 640",
+                  "en": "368 640"
+                }
+              ],
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Färg utan stege",
+                  "en": "Non-straight flush"
+                },
+                {
+                  "sv-SE": "5:1",
+                  "en": "5:1"
+                },
+                {
+                  "sv-SE": "5:1",
+                  "en": "5:1"
+                },
+                {
+                  "sv-SE": "700 928",
+                  "en": "700 928"
+                }
+              ],
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "sv-SE": "Övriga utfall",
+                  "en": "All other results"
+                },
+                {
+                  "sv-SE": "Förlust",
+                  "en": "Loss"
+                },
+                {
+                  "sv-SE": "Förlust",
+                  "en": "Loss"
+                },
+                {
+                  "sv-SE": "10 753 536",
+                  "en": "10 753 536"
+                }
+              ],
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            }
+          ],
+          "source_ids": []
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Oberoende kontroll räknar alla 11 912 160 oordnade tregrupper av fysiska kort i åtta kortlekar, C(416, 3). Varje grupp tilldelas en enda kategori och alla bortfall räknas som minus en insatsenhet. Husets fördel blir 3,70 % för 100–40–30–10–5 och 6,29 % för 100–40–25–10–5. Motsvarande RTP är 96,30 % respektive 93,71 %. Samma kortantal och vinstkombinationer kan alltså ge olika kostnad beroende på hur triss betalas.",
+            "en": "An independent check counts all 11,912,160 unordered triples of physical cards in eight decks, C(416, 3). Every triple is assigned one category and every loss is scored as minus one unit. The house edge is 3.70% for 100–40–30–10–5 and 6.29% for 100–40–25–10–5. Corresponding RTPs are 96.30% and 93.71%. Identical deck counts and win categories can therefore have different costs depending on the trips payout."
+          },
+          "source_ids": [
+            "plus3",
+            "evo_sheet",
+            "ezugi"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Källanmärkning. Wizard of Odds redovisar 3,70 % i kombinationstabellen för åtta kortlekar för 100–40–30–10–5. Brödtexten under tabellen anger samma siffra för sex kortlekar. Vår separata enumerering ger 4,62 % för sex och 3,70 % för åtta. Värdet för åtta kortlekar stöds också av källans utfallstabell. Värdet för sex kortlekar här är en egen beräkning under samma antaganden.",
+            "en": "Source discrepancy. The Wizard of Odds table gives 3.70% for eight decks at 100–40–30–10–5. Text below it attributes the same number to six decks. Our separate enumeration gives 4.62% for six and 3.70% for eight. The eight-deck value is also supported by the source’s outcome table. The six-deck value here is independently calculated under the same assumptions."
+          },
+          "source_ids": [
+            "plus3"
+          ],
+          "evidence_status": "source_conflict_recalculated"
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "title": {
+        "sv-SE": "Ordlista",
+        "en": "Glossary"
+      },
+      "description": {
+        "sv-SE": "Svenska termer med engelska motsvarigheter. Flera engelska termer används även i svenska spelgränssnitt.",
+        "en": "Swedish terms with English equivalents. Several English terms also appear in Swedish interfaces."
+      },
+      "blocks": [
+        {
+          "type": "glossary",
+          "entries": [
+            {
+              "id": "ace",
+              "term": {
+                "sv-SE": "Ess",
+                "en": "Ace"
+              },
+              "definition": {
+                "sv-SE": "Kort som räknas som 1 eller 11.",
+                "en": "A card counted as 1 or 11."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "natural",
+              "term": {
+                "sv-SE": "Naturlig blackjack",
+                "en": "Natural blackjack"
+              },
+              "definition": {
+                "sv-SE": "Ess och tiovärt kort i de två ursprungliga korten. Kan ha högre utbetalning än vanlig 21.",
+                "en": "An ace and a ten-value card in the original two-card hand. May pay more than an ordinary 21."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "twenty-one",
+              "term": {
+                "sv-SE": "Vanlig 21",
+                "en": "Ordinary 21"
+              },
+              "definition": {
+                "sv-SE": "Totalsumma 21 utan naturlig blackjack, exempelvis 7–7–7.",
+                "en": "A total of 21 without a natural, for example 7–7–7."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "dealer",
+              "term": {
+                "sv-SE": "Dealer eller givare",
+                "en": "Dealer"
+              },
+              "definition": {
+                "sv-SE": "Den som delar korten och spelar husets hand efter fastställda regler.",
+                "en": "The person who deals the cards and plays the house hand using fixed rules."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "house-banked",
+              "term": {
+                "sv-SE": "Spel mot huset",
+                "en": "House-banked game"
+              },
+              "definition": {
+                "sv-SE": "Huset står som motpart till huvudinsatsen. En annan spelare vid bordet är normalt ingen motpart.",
+                "en": "The house is the counterparty to the main wager. Other players are normally not the counterparty."
+              },
+              "source_ids": [
+                "mass",
+                "baldwin"
+              ]
+            },
+            {
+              "id": "upcard",
+              "term": {
+                "sv-SE": "Uppkort eller öppet kort",
+                "en": "Upcard"
+              },
+              "definition": {
+                "sv-SE": "Dealerns synliga startkort.",
+                "en": "The dealer’s exposed starting card."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "hole-card",
+              "term": {
+                "sv-SE": "Dolt dealerkort",
+                "en": "Hole card"
+              },
+              "definition": {
+                "sv-SE": "Dealerns andra kort, om det delas med baksidan upp i startgiven.",
+                "en": "The dealer’s second card when dealt face down in the opening deal."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "peek",
+              "term": {
+                "sv-SE": "Blackjackkontroll",
+                "en": "Peek"
+              },
+              "definition": {
+                "sv-SE": "Tidig kontroll av det dolda dealerkortet när uppkortet kan bilda en blackjack med det.",
+                "en": "An early check of the hidden dealer card when the upcard can form a natural with it."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "no-hole-card",
+              "term": {
+                "sv-SE": "Giv utan dolt startkort",
+                "en": "No-hole-card / ENHC"
+              },
+              "definition": {
+                "sv-SE": "Dealerns andra kort delas senare. ENHC används om europeiskt upplägg, ofta med full tilläggsförlust i matematiska modeller.",
+                "en": "The second dealer card is drawn later. ENHC refers to the European format, often modelled with all added wagers at risk."
+              },
+              "source_ids": [
+                "enhc",
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "obo",
+              "term": {
+                "sv-SE": "Endast ursprunglig insats",
+                "en": "Original Bets Only / OBO"
+              },
+              "definition": {
+                "sv-SE": "Uttryck för regler där senare dealerblackjack i huvudsak tas ut mot ursprungsinsatsen. Särregler kan gälla redan förlorade splitthänder.",
+                "en": "A settlement rule under which a later dealer natural is charged against the original wager. Separate treatment can apply to split hands that already busted."
+              },
+              "source_ids": [
+                "calculator",
+                "classic",
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "hard",
+              "term": {
+                "sv-SE": "Hård hand",
+                "en": "Hard hand"
+              },
+              "definition": {
+                "sv-SE": "Hand som saknar ett ess räknat som 11.",
+                "en": "A hand with no ace counted as 11."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "soft",
+              "term": {
+                "sv-SE": "Mjuk hand",
+                "en": "Soft hand"
+              },
+              "definition": {
+                "sv-SE": "Hand där ett ess för tillfället räknas som 11.",
+                "en": "A hand in which an ace currently counts as 11."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "s17",
+              "term": {
+                "sv-SE": "Stanna på mjuka 17",
+                "en": "Stand on soft 17 / S17"
+              },
+              "definition": {
+                "sv-SE": "Dealern tar inget kort på mjuka 17.",
+                "en": "The dealer takes no card on soft 17."
+              },
+              "source_ids": [
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "h17",
+              "term": {
+                "sv-SE": "Dra på mjuka 17",
+                "en": "Hit soft 17 / H17"
+              },
+              "definition": {
+                "sv-SE": "Dealern måste ta kort på mjuka 17.",
+                "en": "The dealer must draw on soft 17."
+              },
+              "source_ids": [
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "bust",
+              "term": {
+                "sv-SE": "Bli tjock eller gå över 21",
+                "en": "Bust"
+              },
+              "definition": {
+                "sv-SE": "Handen passerar 21 och förlorar normalt.",
+                "en": "A hand exceeds 21 and normally loses."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "push",
+              "term": {
+                "sv-SE": "Oavgjort eller återbetald insats",
+                "en": "Push"
+              },
+              "definition": {
+                "sv-SE": "Spelets avräkning returnerar insatsen utan nettovinst.",
+                "en": "The wager is returned with no net win."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "hit",
+              "term": {
+                "sv-SE": "Ta kort",
+                "en": "Hit"
+              },
+              "definition": {
+                "sv-SE": "Begära ytterligare ett kort.",
+                "en": "Request one more card."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "stand",
+              "term": {
+                "sv-SE": "Stanna",
+                "en": "Stand"
+              },
+              "definition": {
+                "sv-SE": "Avsluta besluten för handen med nuvarande kort.",
+                "en": "Stop taking cards on the current hand."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "double",
+              "term": {
+                "sv-SE": "Dubbla",
+                "en": "Double down"
+              },
+              "definition": {
+                "sv-SE": "Lägga en tilläggsinsats och få ett sista kort enligt bordets regler.",
+                "en": "Add a wager and receive one final card under the table rules."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "double-less",
+              "term": {
+                "sv-SE": "Dubbla med lägre tillägg",
+                "en": "Double for less"
+              },
+              "definition": {
+                "sv-SE": "Tillåten dubbling med ett tillägg mindre än ursprungsinsatsen.",
+                "en": "An allowed double with an addition smaller than the original wager."
+              },
+              "source_ids": [
+                "mass",
+                "switch"
+              ]
+            },
+            {
+              "id": "split",
+              "term": {
+                "sv-SE": "Dela ett par",
+                "en": "Split"
+              },
+              "definition": {
+                "sv-SE": "Göra två händer av startkorten med ytterligare insats enligt vanliga regler.",
+                "en": "Make two hands from the starting cards, normally with an additional wager."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "resplit",
+              "term": {
+                "sv-SE": "Dela igen",
+                "en": "Resplit"
+              },
+              "definition": {
+                "sv-SE": "Dela en hand som redan uppstått genom split när den bildar ett nytt tillåtet par.",
+                "en": "Split a hand that was itself created by a split when it forms another eligible pair."
+              },
+              "source_ids": [
+                "mass",
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "das",
+              "term": {
+                "sv-SE": "Dubbling efter split",
+                "en": "Double after split / DAS"
+              },
+              "definition": {
+                "sv-SE": "Dubbling är tillåten på en delad hand enligt regelbladets villkor.",
+                "en": "Doubling is allowed on a split hand under the stated restrictions."
+              },
+              "source_ids": [
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "split-aces",
+              "term": {
+                "sv-SE": "Delade ess",
+                "en": "Split aces"
+              },
+              "definition": {
+                "sv-SE": "Händer efter att två ess delats. Ofta får varje hand bara ett kort till.",
+                "en": "Hands created by splitting aces. Each often receives just one more card."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "surrender",
+              "term": {
+                "sv-SE": "Ge upp handen",
+                "en": "Surrender"
+              },
+              "definition": {
+                "sv-SE": "Avsluta handen och normalt förlora halva insatsen där det tillåts.",
+                "en": "End the hand and normally forfeit half the wager where available."
+              },
+              "source_ids": [
+                "mass",
+                "nj"
+              ]
+            },
+            {
+              "id": "early-surrender",
+              "term": {
+                "sv-SE": "Tidig surrender",
+                "en": "Early surrender"
+              },
+              "definition": {
+                "sv-SE": "Surrender som gäller innan eller oberoende av dealerblackjack enligt regelbladet.",
+                "en": "Surrender that takes effect before or independently of dealer blackjack under the stated rule."
+              },
+              "source_ids": [
+                "basics",
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "late-surrender",
+              "term": {
+                "sv-SE": "Sen surrender",
+                "en": "Late surrender"
+              },
+              "definition": {
+                "sv-SE": "Surrender som gäller först sedan dealerblackjack uteslutits.",
+                "en": "Surrender that takes effect only after dealer blackjack has been ruled out."
+              },
+              "source_ids": [
+                "basics",
+                "nj"
+              ]
+            },
+            {
+              "id": "insurance",
+              "term": {
+                "sv-SE": "Försäkring",
+                "en": "Insurance"
+              },
+              "definition": {
+                "sv-SE": "Separat insats på dealerblackjack när dealern visar ess.",
+                "en": "Separate wager on dealer blackjack when the dealer shows an ace."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "even-money",
+              "term": {
+                "sv-SE": "Jämna pengar",
+                "en": "Even money"
+              },
+              "definition": {
+                "sv-SE": "Utbetalning 1:1 som vissa bord erbjuder vid spelarblackjack mot dealeress.",
+                "en": "A 1:1 settlement some tables offer for a player natural against a dealer ace."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "main-bet",
+              "term": {
+                "sv-SE": "Huvudinsats",
+                "en": "Main wager"
+              },
+              "definition": {
+                "sv-SE": "Insatsen på själva blackjackhanden. Kan följas av separat extra insats.",
+                "en": "The wager on the blackjack hand itself. Separate additional wagers may follow."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "side-bet",
+              "term": {
+                "sv-SE": "Sidospel eller sidoinsats",
+                "en": "Side bet"
+              },
+              "definition": {
+                "sv-SE": "Ett separat insatsutfall, exempelvis Perfect Pairs eller 21+3.",
+                "en": "A separate wagering outcome, such as Perfect Pairs or 21+3."
+              },
+              "source_ids": [
+                "evo_sheet",
+                "ezugi"
+              ]
+            },
+            {
+              "id": "perfect-pairs",
+              "term": {
+                "sv-SE": "Perfekta par",
+                "en": "Perfect Pairs"
+              },
+              "definition": {
+                "sv-SE": "Sidospel som bedömer valören och färgen på spelarens två startkort.",
+                "en": "Side bet based on the ranks and suits of the player’s two starting cards."
+              },
+              "source_ids": [
+                "pairs",
+                "ezugi"
+              ]
+            },
+            {
+              "id": "plus-three",
+              "term": {
+                "sv-SE": "21+3",
+                "en": "21+3"
+              },
+              "definition": {
+                "sv-SE": "Sidospel som bedömer de två startkorten och dealerns uppkort som en trekortskombination.",
+                "en": "Side bet that scores the two starting cards and the dealer upcard as a three-card combination."
+              },
+              "source_ids": [
+                "plus3",
+                "evo_sheet"
+              ]
+            },
+            {
+              "id": "charlie",
+              "term": {
+                "sv-SE": "Sexkorts-Charlie",
+                "en": "Six Card Charlie"
+              },
+              "definition": {
+                "sv-SE": "Specialregel där en hand med sex kort och högst 21 vinner enligt spelets villkor.",
+                "en": "Special rule under which a six-card hand totalling 21 or less wins under the game rules."
+              },
+              "source_ids": [
+                "evo_infinite",
+                "evo_sheet"
+              ]
+            },
+            {
+              "id": "dealer-22",
+              "term": {
+                "sv-SE": "Oavgjort vid dealer 22",
+                "en": "Dealer pushes on 22"
+              },
+              "definition": {
+                "sv-SE": "Variantregel där kvarvarande händer kan få insatsen tillbaka vid dealer 22, med bordsbundna undantag.",
+                "en": "Variant rule that can return wagers on remaining hands when the dealer reaches 22, subject to table exceptions."
+              },
+              "source_ids": [
+                "switch"
+              ]
+            },
+            {
+              "id": "shoe",
+              "term": {
+                "sv-SE": "Kortsko",
+                "en": "Shoe"
+              },
+              "definition": {
+                "sv-SE": "Behållare eller virtuell samling som korten delas ur.",
+                "en": "Physical holder or virtual collection from which cards are dealt."
+              },
+              "source_ids": [
+                "mass",
+                "pragmatic"
+              ]
+            },
+            {
+              "id": "cut-card",
+              "term": {
+                "sv-SE": "Stoppkort",
+                "en": "Cut card"
+              },
+              "definition": {
+                "sv-SE": "Markerar gränsen för när spel från den aktuella skon avslutas inför omblandning enligt proceduren.",
+                "en": "Marks when dealing from the current shoe is due to stop for a shuffle under the stated procedure."
+              },
+              "source_ids": [
+                "mass",
+                "calculator"
+              ]
+            },
+            {
+              "id": "penetration",
+              "term": {
+                "sv-SE": "Utdelad andel av skon",
+                "en": "Deck penetration"
+              },
+              "definition": {
+                "sv-SE": "Andel av kortskon som delas innan den blandas om.",
+                "en": "Fraction of the shoe dealt before a reshuffle."
+              },
+              "source_ids": [
+                "calculator",
+                "thorp"
+              ]
+            },
+            {
+              "id": "csm",
+              "term": {
+                "sv-SE": "Kontinuerlig kortblandare",
+                "en": "Continuous shuffling machine / CSM"
+              },
+              "definition": {
+                "sv-SE": "Blandare som tar tillbaka utdelade kort löpande enligt bordets procedur.",
+                "en": "A shuffler that takes dealt cards back continuously under the table procedure."
+              },
+              "source_ids": [
+                "calculator",
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "rng",
+              "term": {
+                "sv-SE": "Slumptalsgenerator",
+                "en": "Random number generator / RNG"
+              },
+              "definition": {
+                "sv-SE": "Programfunktion som används för att generera slumpmässiga resultat i digitala spel.",
+                "en": "A software function used to generate random outcomes in digital games."
+              },
+              "source_ids": [
+                "demo_uk",
+                "pragmatic"
+              ]
+            },
+            {
+              "id": "rank",
+              "term": {
+                "sv-SE": "Valör",
+                "en": "Rank"
+              },
+              "definition": {
+                "sv-SE": "Kortets beteckning, exempelvis knekt eller tia. De kan ha samma poängvärde trots olika valör.",
+                "en": "A card’s denomination, such as jack or ten. Different ranks can have the same point value."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "suit",
+              "term": {
+                "sv-SE": "Kortfärg",
+                "en": "Suit"
+              },
+              "definition": {
+                "sv-SE": "Hjärter, ruter, klöver eller spader. Två olika kortfärger kan båda vara röda eller svarta.",
+                "en": "Hearts, diamonds, clubs or spades. Two different suits can both be red or both be black."
+              },
+              "source_ids": [
+                "pairs",
+                "ezugi"
+              ]
+            },
+            {
+              "id": "card-value",
+              "term": {
+                "sv-SE": "Poängvärde",
+                "en": "Card value"
+              },
+              "definition": {
+                "sv-SE": "Kortets bidrag till handens totalsumma. Kung och tia har båda poängvärdet 10.",
+                "en": "The card’s contribution to the hand total. King and ten both have a value of 10."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "paytable",
+              "term": {
+                "sv-SE": "Utbetalningstabell",
+                "en": "Pay table"
+              },
+              "definition": {
+                "sv-SE": "Visar vilka utfall som betalas och med vilken tariff.",
+                "en": "Lists paying outcomes and their payout rates."
+              },
+              "source_ids": [
+                "evo_sheet",
+                "ezugi"
+              ]
+            },
+            {
+              "id": "bankroll",
+              "term": {
+                "sv-SE": "Spelkassa",
+                "en": "Bankroll"
+              },
+              "definition": {
+                "sv-SE": "Det belopp som avsatts eller används för spel.",
+                "en": "Funds allocated to or available for gambling."
+              },
+              "source_ids": [
+                "probability"
+              ]
+            },
+            {
+              "id": "table-limits",
+              "term": {
+                "sv-SE": "Bordsgränser",
+                "en": "Table limits"
+              },
+              "definition": {
+                "sv-SE": "Lägsta och högsta tillåtna insats för ett bord eller insatsslag.",
+                "en": "The lowest and highest permitted wagers for a table or wager type."
+              },
+              "source_ids": [
+                "mass"
+              ]
+            },
+            {
+              "id": "expected-value",
+              "term": {
+                "sv-SE": "Förväntat värde",
+                "en": "Expected value / EV"
+              },
+              "definition": {
+                "sv-SE": "Sannolikhetsvägt genomsnitt av möjliga nettoutfall.",
+                "en": "Probability-weighted average of the possible net results."
+              },
+              "source_ids": [
+                "probability",
+                "baldwin"
+              ]
+            },
+            {
+              "id": "house-edge",
+              "term": {
+                "sv-SE": "Husets fördel",
+                "en": "House edge"
+              },
+              "definition": {
+                "sv-SE": "Modellens förväntade spelarförlust som andel av den definierade insatsbasen.",
+                "en": "Expected player loss in the model as a share of the specified wager base."
+              },
+              "source_ids": [
+                "calculator",
+                "rtp_monitor"
+              ]
+            },
+            {
+              "id": "rtp",
+              "term": {
+                "sv-SE": "Teoretisk återbetalning",
+                "en": "Return to player / RTP"
+              },
+              "definition": {
+                "sv-SE": "Förväntad andel av modellens insatsbas som återbetalas till spelaren, inklusive återförd insats.",
+                "en": "Expected share of the model’s wager base returned to the player, including returned stakes."
+              },
+              "source_ids": [
+                "rtp_monitor",
+                "evo_sheet"
+              ]
+            },
+            {
+              "id": "variance",
+              "term": {
+                "sv-SE": "Varians",
+                "en": "Variance"
+              },
+              "definition": {
+                "sv-SE": "Statistiskt mått på hur mycket nettoutfallen sprids kring sitt förväntade värde.",
+                "en": "Statistical measure of dispersion in net outcomes around their expected value."
+              },
+              "source_ids": [
+                "probability",
+                "rtp_monitor"
+              ]
+            },
+            {
+              "id": "basic-strategy",
+              "term": {
+                "sv-SE": "Grundstrategi",
+                "en": "Basic strategy"
+              },
+              "definition": {
+                "sv-SE": "Matematisk beslutsmodell för den information och de regler som modellen använder.",
+                "en": "A mathematical decision model for the information and rules it assumes."
+              },
+              "source_ids": [
+                "baldwin",
+                "calculator"
+              ]
+            },
+            {
+              "id": "counting",
+              "term": {
+                "sv-SE": "Korträkning",
+                "en": "Card counting"
+              },
+              "definition": {
+                "sv-SE": "Uppskattning av hur tidigare dragna kort har ändrat sammansättningen i en pågående sko.",
+                "en": "Estimating how previously dealt cards changed the composition of a shoe in play."
+              },
+              "source_ids": [
+                "thorp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": {
+        "sv-SE": "Vanliga frågor och missuppfattningar",
+        "en": "Frequently asked questions and misconceptions"
+      },
+      "description": {
+        "sv-SE": "Korta svar som kan användas som fristående innehåll på guidesidan.",
+        "en": "Short answers that can be used as standalone content on the guide page."
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "entries": [
+            {
+              "id": "need-21",
+              "question": {
+                "sv-SE": "Måste jag få exakt 21 för att vinna?",
+                "en": "Do I have to reach exactly 21 to win?"
+              },
+              "answer": {
+                "sv-SE": "Nej. I standardreglerna kan en hand under 21 slå dealerns lägre total eller vinna om dealern går över 21.",
+                "en": "No. Under conventional rules a hand below 21 can beat a lower dealer total or win when the dealer busts."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "all-21",
+              "question": {
+                "sv-SE": "Är alla händer med 21 blackjack?",
+                "en": "Is every 21 a blackjack?"
+              },
+              "answer": {
+                "sv-SE": "Nej. Normalt krävs ess och tiovärt kort i den ursprungliga tvåkortshanden. En delning följd av ess plus tiovärt kort ger normalt vanlig 21.",
+                "en": "No. A natural normally requires an ace and a ten-value card in the original two-card hand. An ace and ten-value card after splitting normally make ordinary 21."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "both-bust",
+              "question": {
+                "sv-SE": "Vad händer om både spelaren och dealern blir tjocka?",
+                "en": "What happens if both player and dealer bust?"
+              },
+              "answer": {
+                "sv-SE": "Spelarens hand avgörs normalt som förlust så snart den går över 21. Dealerns senare resultat öppnar inte den avgjorda handen igen.",
+                "en": "The player’s hand is normally settled as a loss as soon as it exceeds 21. A later dealer bust does not reopen the settled hand."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "draw-always",
+              "question": {
+                "sv-SE": "Måste dealern alltid stanna på 17?",
+                "en": "Must the dealer always stand on 17?"
+              },
+              "answer": {
+                "sv-SE": "Vid vanlig blackjack stannar dealern på hårda 17. På mjuka 17 avgör bordets S17- eller H17-regel om dealern stannar eller drar.",
+                "en": "In conventional blackjack the dealer stands on hard 17. On soft 17 the table’s S17 or H17 rule determines whether the dealer stands or draws."
+              },
+              "source_ids": [
+                "mass",
+                "rule_deltas"
+              ]
+            },
+            {
+              "id": "insurance",
+              "question": {
+                "sv-SE": "Är insurance ett skydd mot varje förlust?",
+                "en": "Does insurance protect against every loss?"
+              },
+              "answer": {
+                "sv-SE": "Försäkringen gäller bara dealerblackjack. Om dealern saknar blackjack går försäkringsinsatsen förlorad. Huvudinsatsen kan samtidigt vinna, förlora eller bli push.",
+                "en": "Insurance applies only to dealer blackjack. If the dealer has no natural, the insurance wager loses. The main wager can still win, lose or push."
+              },
+              "source_ids": [
+                "mass",
+                "basics"
+              ]
+            },
+            {
+              "id": "rtp",
+              "question": {
+                "sv-SE": "Betyder 99 % RTP att nästan alla händer vinns?",
+                "en": "Does 99% RTP mean almost every hand wins?"
+              },
+              "answer": {
+                "sv-SE": "Nej. RTP är återbetalat belopp i förhållande till modellens insatsbas över många utfall. Vinstfrekvens räknar hur ofta ett utfall är vinst, oavsett belopp.",
+                "en": "No. RTP is the amount returned relative to the model’s wager base over many outcomes. Win frequency counts how often a result wins, regardless of amount."
+              },
+              "source_ids": [
+                "rtp_monitor",
+                "calculator"
+              ]
+            },
+            {
+              "id": "due",
+              "question": {
+                "sv-SE": "Gör en förlustsvit att vinst blir mer sannolik?",
+                "en": "Does a losing streak make a win more likely?"
+              },
+              "answer": {
+                "sv-SE": "En förlustsvit i sig gör ingen vinst skyldig. I en ändlig sko kan observerade kort ändra sannolikheterna genom att vissa kort har försvunnit. Vinst- och förlustetiketter ger ingen sådan garanti.",
+                "en": "A losing streak does not make a win due. In a finite shoe, observed cards can change probabilities because specific cards have been removed. The win and loss labels give no such guarantee."
+              },
+              "source_ids": [
+                "probability",
+                "thorp"
+              ]
+            },
+            {
+              "id": "other-players",
+              "question": {
+                "sv-SE": "Kan en annan spelare förstöra mitt resultat genom att ta ett kort?",
+                "en": "Can another player ruin my result by taking a card?"
+              },
+              "answer": {
+                "sv-SE": "I en delad sko kan beslut ändra vilket kort som går till vilken hand. För en given kan det slå åt båda håll. Det visar ingen tillförlitlig försämring för en viss spelare, och reglerna för korttilldelning kan skilja sig i delade liveformat.",
+                "en": "In a shared shoe, decisions can change which card goes to which hand. That can help or hurt on a particular deal. It does not show a reliable disadvantage to a specific player, and shared-hand live formats can allocate cards differently."
+              },
+              "source_ids": [
+                "thorp",
+                "basics",
+                "evo_sheet"
+              ]
+            },
+            {
+              "id": "decks",
+              "question": {
+                "sv-SE": "Är en enda kortlek alltid bättre för spelaren?",
+                "en": "Is a single deck always better for the player?"
+              },
+              "answer": {
+                "sv-SE": "Husets fördel beror på hela regelpaketet. En ändrad blackjackutbetalning, H17 eller snävare dubblingsregler kan väga tyngre än antalet lekar.",
+                "en": "House edge depends on the entire ruleset. A different natural payout, H17 or tighter doubling rules can outweigh the effect of deck count."
+              },
+              "source_ids": [
+                "rule_deltas",
+                "calculator"
+              ]
+            },
+            {
+              "id": "demo",
+              "question": {
+                "sv-SE": "Kan en lyckad demosession förutsäga spel med pengar?",
+                "en": "Can a successful demo session predict real-money results?"
+              },
+              "answer": {
+                "sv-SE": "Nej. En kort serie är otillräcklig även när demot använder samma regler och odds. Demopoäng har inget kontantvärde och självständiga demoversioner kan ha andra spelinställningar.",
+                "en": "No. A short series is insufficient even when the demo uses the same rules and odds. Demo credits have no cash value, and standalone demos may use different settings."
+              },
+              "source_ids": [
+                "probability",
+                "rtp_monitor",
+                "demo_uk"
+              ]
+            },
+            {
+              "id": "same-paytable",
+              "question": {
+                "sv-SE": "Har samma sidospel alltid samma odds och utbetalning?",
+                "en": "Does a named side bet always have the same odds and payouts?"
+              },
+              "answer": {
+                "sv-SE": "Kontrollera både antalet kortlekar och varje rad i utbetalningstabellen. I de granskade 21+3-exemplen betalas övrig triss 30:1 hos Evolution Infinite och 25:1 hos Ezugi Video Blackjack.",
+                "en": "Check the number of decks and every pay-table row. In the 21+3 examples reviewed, other three of a kind pays 30:1 in Evolution Infinite and 25:1 in Ezugi Video Blackjack."
+              },
+              "source_ids": [
+                "evo_sheet",
+                "ezugi",
+                "plus3"
+              ]
+            },
+            {
+              "id": "progression",
+              "question": {
+                "sv-SE": "Kan ett insatssystem göra ett negativt spel lönsamt?",
+                "en": "Can a progression make a negative-expectation game profitable?"
+              },
+              "answer": {
+                "sv-SE": "Att ändra belopp efter tidigare utfall ändrar inte utbetalningarna eller sannolikheten när det villkorade värdet per enhet är oförändrat. En förlustföljd kan ändå medföra att mycket mer står på spel.",
+                "en": "Changing stake size in response to prior outcomes changes neither payouts nor probabilities when conditional value per unit remains the same. A losing sequence can nevertheless put much more at risk."
+              },
+              "source_ids": [
+                "probability"
+              ]
+            },
+            {
+              "id": "live-odds",
+              "question": {
+                "sv-SE": "Har live blackjack alltid annan husfördel än digital blackjack?",
+                "en": "Does live blackjack always have a different house edge from digital blackjack?"
+              },
+              "answer": {
+                "sv-SE": "Sändningsformatet bestämmer ingen husfördel. Titta på avräkning, regler, kortmodell och vilken insats ett eventuellt RTP-tal räknas på.",
+                "en": "The streaming format does not determine the house edge. Look at settlement, rules, the card model and the wager base used for any RTP figure."
+              },
+              "source_ids": [
+                "classic",
+                "evo_sheet",
+                "calculator"
+              ]
+            },
+            {
+              "id": "help",
+              "question": {
+                "sv-SE": "Var kan jag få hjälp i Sverige?",
+                "en": "Where can I get help in Sweden?"
+              },
+              "answer": {
+                "sv-SE": "Stödlinjen ger kostnadsfritt och anonymt stöd per telefon 020-81 91 00 och via chatt. Spelpaus gäller registrerat spel hos bolag med svensk spellicens.",
+                "en": "Stödlinjen provides free, anonymous support by phone at 020-81 91 00 and via chat. Spelpaus covers registered gambling with Swedish-licensed operators."
+              },
+              "source_ids": [
+                "support",
+                "support_about",
+                "self_exclusion"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consumer-protection",
+      "title": {
+        "sv-SE": "Risker och spelansvar",
+        "en": "Risks and safer gambling"
+      },
+      "description": {
+        "sv-SE": "Blackjack om pengar kan vara beroendeframkallande. Det går att förlora hela det belopp som står på spel.",
+        "en": "Real-money blackjack can be addictive. It is possible to lose the full amount at risk."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Ett litet teoretiskt procenttal kan ändå innebära stora förluster under en enskild session. Dubbling och split kan öka hur mycket som står på spel per omgång. Sidospel kan ge sällsynta höga vinster men har egen, ofta högre, husfördel. Fler spelade händer innebär fler tillfällen att vinna eller förlora, och större ekonomisk exponering vid oförändrat belopp per hand. Att jaga tillbaka förluster är ett risktecken.",
+            "en": "A small theoretical percentage can still be accompanied by large losses in a single session. Doubling and splitting can increase the amount exposed per round. Side bets may offer rare large prizes but have a separate, often higher, house edge. Playing more hands creates more chances for gains and losses and increases financial exposure at an unchanged amount per hand. Chasing losses is a warning sign."
+          },
+          "source_ids": [
+            "authority_online",
+            "support",
+            "probability",
+            "pairs",
+            "plus3"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "En ren demo använder virtuella marker utan insättning eller kontantuttag. Vid spel om riktiga pengar påverkas saldot och vinster kan omfattas av avräknings- och uttagsvillkor. Kontrollera om demot har samma kortantal, blandning, utbetalning och specialregler som den produkt som beskrivs. Den brittiska tillsynsmyndighetens standard RTS 6 kräver likvärdig sannolikhet för motsvarande gratis- och pengaversioner i sitt tillämpningsområde. Den enskilda demoversionens egenskaper behöver bedömas separat, och RTS 6 gäller på den brittiska marknaden.",
+            "en": "A pure demo uses virtual chips without deposits or cash withdrawals. Real-money play affects the balance and wins may be subject to settlement and withdrawal conditions. Check whether a demo uses the same deck count, shuffling, payout and special rules as the product being described. The British regulator’s RTS 6 requires equivalent probabilities for corresponding free and money games within its own scope. An individual demo still needs to be assessed on its own merits, and RTS 6 applies in the British market."
+          },
+          "source_ids": [
+            "demo_uk",
+            "authority_online",
+            "classic",
+            "pragmatic"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Svensk licens och ålder. Kommersiellt onlinespel om pengar omfattas av det svenska licenssystemet. Kontrollera webbplatsens adress och licenshavare i Spelinspektionens register. Licenspliktigt spel har 18-årsgräns. Svenska licenshavare ska ha registrering och identitetskontroll där spelkonto krävs samt hålla relevanta regler och vinstmöjligheter lättillgängliga.",
+            "en": "Swedish licensing and age. Commercial online gambling for money is covered by Sweden’s licensing system. Check the website address and licensee in the Swedish Gambling Authority’s register. Licensed gambling has a minimum age of 18. Swedish licensees must register and verify identity where a player account is required, and keep relevant rules and chances of winning easy to access."
+          },
+          "source_ids": [
+            "law",
+            "authority_online",
+            "register"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Spelgränser och omsorgsplikt. Vid onlinespel ska insättningsgränser anges för dag, vecka och månad. En sänkning gäller omedelbart och en höjning får börja gälla tidigast efter 72 timmar. Operatören ska följa spelbeteendet och motverka överdrivet spelande. Självtest och självavstängning ska finnas. Onlinekasino ska även erbjuda omedelbar avstängning i 24 timmar hos licenshavaren.",
+            "en": "Limits and duty of care. Online gambling requires daily, weekly and monthly deposit limits. A decrease applies immediately and an increase may take effect no sooner than 72 hours later. The operator must monitor gambling behaviour and act to counter excessive gambling. Self-assessment and self-exclusion must be available. Online casinos must also offer immediate 24-hour exclusion with the licensee."
+          },
+          "source_ids": [
+            "law",
+            "authority_online",
+            "deposit_limits",
+            "operator_exclusion"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Spelpaus gäller spel som kräver registrering hos innehavare av svensk licens. Tillgängliga tider är 10 dagar, 1, 3 eller 6 månader eller tills vidare. En avstängning tills vidare kan avslutas tidigast efter 12 månader. Stödlinjen ger kostnadsfritt och anonymt stöd till spelare och anhöriga via chatt eller telefon 020-81 91 00.",
+            "en": "Spelpaus covers gambling that requires registration with a Swedish licensee. Available periods are 10 days, 1, 3 or 6 months, or indefinitely. An indefinite exclusion can be ended no sooner than after 12 months. Stödlinjen offers free and anonymous support for people who gamble and those close to them, via chat or on 020-81 91 00."
+          },
+          "source_ids": [
+            "self_exclusion",
+            "operator_exclusion",
+            "support",
+            "support_about"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "sv-SE": "Vid en tvist om exempelvis avräkning, kontakta operatören och dokumentera det aktuella bordets regelblad, tidpunkt och spelhistorik. En individuell tvist kan under vissa förutsättningar prövas av ARN. Spelinspektionen granskar licenshavarnas regelefterlevnad. För kommersiella spelmeddelanden gäller krav om bland annat måttfullhet, tydlig åldersinformation och kontaktuppgift till stödorganisation enligt spellagen och Konsumentverkets information.",
+            "en": "For a dispute about settlement, contact the operator and document the table rules, timing and game history. Sweden’s National Board for Consumer Disputes can hear individual disputes if its conditions are met. The Swedish Gambling Authority oversees licence compliance. Commercial gambling communications are subject to moderation, clear age information and details of a support organisation under the Gambling Act and Swedish Consumer Agency guidance."
+          },
+          "source_ids": [
+            "complaints",
+            "law",
+            "marketing"
+          ]
+        }
+      ]
+    }
+  ],
+  "mathematical_references": [
+    {
+      "id": "natural-1",
+      "value": 4.826546,
+      "metric": "probability_percent",
+      "assumptions": {
+        "decks": 1,
+        "fresh_shoe": true,
+        "sample_size_cards": 2
+      },
+      "basis": "unconditional_player_natural",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "mass",
+        "basics"
+      ]
+    },
+    {
+      "id": "natural-8",
+      "value": 4.74513438,
+      "metric": "probability_percent",
+      "assumptions": {
+        "decks": 8,
+        "fresh_shoe": true,
+        "sample_size_cards": 2
+      },
+      "basis": "unconditional_player_natural",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "mass",
+        "basics"
+      ]
+    },
+    {
+      "id": "insurance-hit-8",
+      "value": 30.84337349,
+      "metric": "probability_percent",
+      "assumptions": {
+        "decks": 8,
+        "known_cards": [
+          "dealer_ace"
+        ],
+        "unknown_cards": 415,
+        "ten_value_cards_unknown": 128
+      },
+      "basis": "dealer_has_natural_given_only_ace_up",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "mass",
+        "basics"
+      ]
+    },
+    {
+      "id": "insurance-breakeven",
+      "value": 33.33333333,
+      "metric": "probability_percent",
+      "assumptions": {
+        "net_payout_to_one": 2
+      },
+      "basis": "insurance_break_even",
+      "verification": "exact_arithmetic",
+      "source_ids": [
+        "mass",
+        "basics",
+        "probability"
+      ]
+    },
+    {
+      "id": "insurance-edge-8",
+      "value": 7.46987952,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "decks": 8,
+        "known_cards": [
+          "dealer_ace"
+        ],
+        "net_payout_to_one": 2
+      },
+      "basis": "insurance_wager",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "mass",
+        "basics",
+        "probability"
+      ]
+    },
+    {
+      "id": "pp-8",
+      "value": 4.09638554,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "decks": 8,
+        "net_payouts_to_one": {
+          "perfect_pair": 25,
+          "same_colour_pair": 12,
+          "mixed_colour_pair": 6
+        },
+        "conditional_outcomes_after_first_card": {
+          "perfect_pair": 7,
+          "same_colour_pair": 8,
+          "mixed_colour_pair": 16,
+          "loss": 384
+        }
+      },
+      "basis": "side_wager",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "pairs",
+        "ezugi"
+      ]
+    },
+    {
+      "id": "plus3-evo-8",
+      "value": 3.70391264,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "decks": 8,
+        "net_payouts_to_one": {
+          "suited_trips": 100,
+          "straight_flush": 40,
+          "trips": 30,
+          "straight": 10,
+          "flush": 5
+        },
+        "combination_counts": {
+          "suited_trips": 2912,
+          "trips": 61568,
+          "flush": 700928,
+          "loss": 10753536,
+          "straight_flush": 24576,
+          "straight": 368640
+        },
+        "total_combinations": 11912160
+      },
+      "basis": "side_wager",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "evo_sheet",
+        "plus3"
+      ]
+    },
+    {
+      "id": "plus3-ezugi-8",
+      "value": 6.28816268,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "decks": 8,
+        "net_payouts_to_one": {
+          "suited_trips": 100,
+          "straight_flush": 40,
+          "trips": 25,
+          "straight": 10,
+          "flush": 5
+        },
+        "combination_counts": {
+          "suited_trips": 2912,
+          "trips": 61568,
+          "flush": 700928,
+          "loss": 10753536,
+          "straight_flush": 24576,
+          "straight": 368640
+        },
+        "total_combinations": 11912160
+      },
+      "basis": "side_wager",
+      "verification": "exact_combinatorial",
+      "source_ids": [
+        "ezugi",
+        "plus3"
+      ]
+    },
+    {
+      "id": "plus3-evo-6",
+      "value": 4.62096974,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "decks": 6,
+        "net_payouts_to_one": {
+          "suited_trips": 100,
+          "straight_flush": 40,
+          "trips": 30,
+          "straight": 10,
+          "flush": 5
+        },
+        "combination_counts": {
+          "suited_trips": 1040,
+          "trips": 25272,
+          "flush": 292896,
+          "loss": 4528224,
+          "straight_flush": 10368,
+          "straight": 155520
+        },
+        "total_combinations": 5013320
+      },
+      "basis": "side_wager",
+      "verification": "exact_combinatorial_resolves_source_conflict",
+      "source_ids": [
+        "evo_sheet",
+        "plus3"
+      ]
+    },
+    {
+      "id": "switch-lv-edge",
+      "value": 0.58,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "decks": 6,
+        "soft_17": "hit",
+        "switched_21_is_natural": false,
+        "decision_model": "optimal"
+      },
+      "basis": "main_wager_as_reported",
+      "verification": "source_model",
+      "source_ids": [
+        "switch_math"
+      ]
+    },
+    {
+      "id": "infinite-main-rtp",
+      "value": 99.47,
+      "metric": "rtp_percent",
+      "assumptions": {
+        "decks": 8,
+        "sample_point": "first_hand_in_shoe",
+        "decision_model": "optimal"
+      },
+      "basis": "main_wager_as_reported",
+      "verification": "source_model",
+      "source_ids": [
+        "evo_sheet",
+        "infinite_operator"
+      ]
+    },
+    {
+      "id": "infinite-main-edge",
+      "value": 0.53,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "corresponding_rtp_id": "infinite-main-rtp"
+      },
+      "basis": "same_base_as_reported_rtp",
+      "verification": "exact_complement",
+      "source_ids": [
+        "evo_sheet",
+        "infinite_operator"
+      ]
+    },
+    {
+      "id": "payout-6-to-5",
+      "value": 1.39,
+      "metric": "house_edge_change_percentage_points",
+      "assumptions": {
+        "baseline": {
+          "decks": 8,
+          "soft_17": "stand",
+          "double_any_initial_two": true,
+          "double_after_split": true,
+          "max_split_hands": 4
+        },
+        "change": {
+          "natural_payout_to_one": 1.2
+        },
+        "basic_strategy_adjusted": true
+      },
+      "basis": "comparison_model",
+      "verification": "source_model",
+      "source_ids": [
+        "rule_deltas"
+      ]
+    },
+    {
+      "id": "h17",
+      "value": 0.22,
+      "metric": "house_edge_change_percentage_points",
+      "assumptions": {
+        "baseline": {
+          "decks": 8,
+          "soft_17": "stand",
+          "double_any_initial_two": true,
+          "double_after_split": true,
+          "max_split_hands": 4
+        },
+        "change": {
+          "soft_17": "hit"
+        },
+        "basic_strategy_adjusted": true
+      },
+      "basis": "comparison_model",
+      "verification": "source_model",
+      "source_ids": [
+        "rule_deltas"
+      ]
+    },
+    {
+      "id": "no-das",
+      "value": 0.14,
+      "metric": "house_edge_change_percentage_points",
+      "assumptions": {
+        "baseline": {
+          "decks": 8,
+          "soft_17": "stand",
+          "double_any_initial_two": true,
+          "double_after_split": true,
+          "max_split_hands": 4
+        },
+        "change": {
+          "double_after_split": false
+        },
+        "basic_strategy_adjusted": true
+      },
+      "basis": "comparison_model",
+      "verification": "source_model",
+      "source_ids": [
+        "rule_deltas"
+      ]
+    },
+    {
+      "id": "four-decks",
+      "value": -0.06,
+      "metric": "house_edge_change_percentage_points",
+      "assumptions": {
+        "baseline": {
+          "decks": 8,
+          "soft_17": "stand",
+          "double_any_initial_two": true,
+          "double_after_split": true,
+          "max_split_hands": 4
+        },
+        "change": {
+          "decks": 4
+        },
+        "basic_strategy_adjusted": true
+      },
+      "basis": "comparison_model",
+      "verification": "source_model",
+      "source_ids": [
+        "rule_deltas"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cervantes",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "title": "Rinconete, y Cortadillo. Edición de 1613",
+      "url": "https://www.cervantesvirtual.com/obra/rinconete-y-cortadillo--1/",
+      "type": "primary_historical",
+      "scope": "1613 edition and bibliographic record",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "parlett",
+      "publisher": "David Parlett",
+      "title": "Blackjack",
+      "url": "https://parlettgames.uk/histocs/blackjack.html",
+      "type": "specialist_history",
+      "scope": "Historical relationships, early literary references and uncertain name origin",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "baldwin",
+      "publisher": "Journal of the American Statistical Association",
+      "title": "Baldwin, Cantey, Maisel & McDermott (1956), The Optimum Strategy in Blackjack",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1956.10501334",
+      "type": "peer_reviewed",
+      "scope": "Original basic strategy paper, DOI 10.1080/01621459.1956.10501334",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "baldwin_archive",
+      "publisher": "University of California, Irvine Libraries",
+      "title": "The Optimum Strategy in Blackjack (archive copy)",
+      "url": "https://exhibits.lib.uci.edu/sites/exhibits/files/thorp/images/013.pdf",
+      "type": "academic_archive",
+      "scope": "Archived opening page of the original paper",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "thorp",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "title": "Thorp (1961), A Favorable Strategy for Twenty-One",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC285252/",
+      "type": "peer_reviewed",
+      "scope": "Card removal and conditional expectations, DOI 10.1073/pnas.47.1.110",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "mass",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Blackjack rules, 9 April 2026",
+      "url": "https://massgaming.com/wp-content/uploads/RULES-Blackjack-4-9-26.pdf",
+      "type": "regulator_rules",
+      "scope": "Conventional blackjack, wager settlement, options and dealer procedures",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nj",
+      "publisher": "New Jersey Division of Gaming Enforcement",
+      "title": "Chapter 69F, Rules of the Games",
+      "url": "https://www.nj.gov/oag/ge/docs/Regulations/CHAPTER69F.pdf",
+      "type": "regulator_rules",
+      "scope": "See blackjack sections on drawing rules, payouts, options and surrender. Not a current inventory of specific casino tables",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "switch",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Blackjack Switch rules, 8 October 2020",
+      "url": "https://massgaming.com/wp-content/uploads/Rules-Blackjack-Switch-10-08-2020.pdf",
+      "type": "regulator_rules",
+      "scope": "Sections 5, 7 and 9–12 for the approved example",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "switch_math",
+      "publisher": "Wizard of Odds",
+      "title": "Blackjack Switch",
+      "url": "https://wizardofodds.com/games/blackjack/switch/",
+      "type": "specialist_mathematics",
+      "scope": "Six-deck H17 Las Vegas model, switched 21 treated as ordinary 21",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "basics",
+      "publisher": "Wizard of Odds",
+      "title": "How to Play Blackjack",
+      "url": "https://wizardofodds.com/games/blackjack/basics/",
+      "type": "specialist_rules",
+      "scope": "General rules, hole card, hit/stand, surrender, split and insurance",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "rule_deltas",
+      "publisher": "Wizard of Odds",
+      "title": "Blackjack Rule Variations",
+      "url": "https://wizardofodds.com/games/blackjack/rule-variations/",
+      "type": "specialist_mathematics",
+      "scope": "Baseline and marginal effects on expected player return",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "calculator",
+      "publisher": "Wizard of Odds",
+      "title": "Blackjack House Edge Calculator",
+      "url": "https://wizardofodds.com/games/blackjack/calculator/",
+      "type": "specialist_mathematics",
+      "scope": "Different shuffle and decision models and variable rules",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "enhc",
+      "publisher": "Wizard of Odds",
+      "title": "Blackjack Appendix 9, eight decks, S17, no hole card",
+      "url": "https://wizardofodds.com/games/blackjack/appendix/9/euro-8ds17r4/",
+      "type": "specialist_mathematics",
+      "scope": "One explicitly defined European no-hole-card model",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "classic",
+      "publisher": "PokerStars Casino",
+      "title": "How to Play Classic Blackjack",
+      "url": "https://www.pokerstars.com/casino/how-to-play/blackjack/classic/",
+      "type": "operator_rules",
+      "scope": "Named eight-deck Classic Blackjack example and original-bet protection on surviving hands",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "atlantic",
+      "publisher": "BlackjackInfo",
+      "title": "Atlantic City Blackjack",
+      "url": "https://www.blackjackinfo.com/blackjack_variation/blackjack-atlantic-city/",
+      "type": "documented_ruleset",
+      "scope": "Published rules for this simulator, used as an illustration of the name",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "strip_demo",
+      "publisher": "OnlineBlackjack",
+      "title": "Vegas Strip Blackjack rules",
+      "url": "https://www.onlineblackjack.com/vegas-strip-blackjack/",
+      "type": "documented_ruleset",
+      "scope": "Four-deck S17 example with peek and no surrender",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "strip_bally",
+      "publisher": "Bally Bet Casino",
+      "title": "Vegas Strip Blackjack",
+      "url": "https://www.ballycasino.com/table-games/vegas-strip-blackjack",
+      "type": "operator_rules",
+      "scope": "Four-deck example with different surrender and dealer-blackjack wording",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "evo_live",
+      "publisher": "Evolution",
+      "title": "Live Blackjack",
+      "url": "https://games.evolution.com/live-casino/live-blackjack/",
+      "type": "provider_rules",
+      "scope": "Live catalog and differences among formats and products",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "evo_infinite",
+      "publisher": "Evolution",
+      "title": "Infinite Blackjack",
+      "url": "https://games.evolution.com/live-casino/live-blackjack/infinite-blackjack/",
+      "type": "provider_rules",
+      "scope": "Unlimited seats, Six Card Charlie, four named side bets",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "evo_sheet",
+      "publisher": "Evolution, copy hosted by BetConstruct",
+      "title": "Infinite Blackjack factsheet",
+      "url": "https://clientzone.betconstruct.com/media/download/q51ycq/infinite_blackjack_factsheet_2021_03_eng.pdf",
+      "type": "provider_rules",
+      "scope": "Evolution-branded document, eight decks, shared starting hand, special settlements, payouts and first-hand optimal main-bet RTP",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "infinite_operator",
+      "publisher": "theScore Bet",
+      "title": "Infinite Blackjack",
+      "url": "https://thescorebethelp.zendesk.com/hc/en-us/articles/13873580294285-Infinite-Blackjack",
+      "type": "operator_rules",
+      "scope": "Example operator rules and displayed RTP",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "pragmatic",
+      "publisher": "Pragmatic Play",
+      "title": "Blackjack X",
+      "url": "https://www.pragmaticplay.com/en/live-casino/blackjack-x/",
+      "type": "provider_rules",
+      "scope": "Digital game with a persistent eight-deck shoe until cut-card point",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "netent",
+      "publisher": "NetEnt",
+      "title": "BlackJack",
+      "url": "https://netent.com/games/blackjack",
+      "type": "provider_rules",
+      "scope": "Named six-deck digital game, up to three hands",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ezugi",
+      "publisher": "Ezugi / Evolution",
+      "title": "Video Blackjack factsheet",
+      "url": "https://clientarea.evolution.com/ezugi/wp-content/nfs-uploads/uploads/cdn/091d889ac5c99b5fbe620b1ec10f7ff9/video_blackjack_factsheet_2022_12.pdf",
+      "type": "provider_rules",
+      "scope": "Payout tables for Perfect Pairs and 21+3, including 25:1 for unsuited trips",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "pairs",
+      "publisher": "Wizard of Odds",
+      "title": "Perfect Pairs",
+      "url": "https://wizardofodds.com/games/blackjack/side-bets/perfect-pairs/",
+      "type": "specialist_mathematics",
+      "scope": "Version 1 table A (25–12–6) and alternative versions",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "plus3",
+      "publisher": "Wizard of Odds",
+      "title": "21+3 Blackjack Side Bet",
+      "url": "https://wizardofodds.com/games/blackjack/side-bets/21plus3/",
+      "type": "specialist_mathematics",
+      "scope": "Versions 5 and 7. The version 7 prose immediately below the eight-deck table mislabels a deck-count result",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "probability",
+      "publisher": "Dartmouth College",
+      "title": "Grinstead & Snell, Introduction to Probability",
+      "url": "https://math.dartmouth.edu/~prob/prob/OLD/prob.pdf",
+      "type": "mathematics_textbook",
+      "scope": "Expected value, gambling progressions and gambler’s ruin",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "progressions",
+      "publisher": "Dimitrov & Shafer, Judgment and Decision Making",
+      "title": "The martingale index: A measure of self-deception in betting and finance",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E7681FC6795B454F83EA76EEA4F53D73/S1930297525000129a.pdf/the-martingale-index-a-measure-of-self-deception-in-betting-and-finance.pdf",
+      "type": "peer_reviewed",
+      "scope": "Martingale, d’Alembert, and the difference between frequent gains and net outcomes",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "progressions_atcm",
+      "publisher": "Asian Technology Conference in Mathematics",
+      "title": "Analysis of Progressive Casino Game Betting Systems",
+      "url": "https://www.atcm.mathandtech.org/EP2023/invited/22022.pdf",
+      "type": "conference_paper",
+      "scope": "Descriptions of Martingale, Paroli and Fibonacci",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "rtp_monitor",
+      "publisher": "UK Gambling Commission",
+      "title": "Live return to player performance monitoring of games of chance",
+      "url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/live-return-to-player-performance-monitoring-of-games-of-chance",
+      "type": "foreign_regulator",
+      "scope": "Theoretical and observed RTP, variance and sample sizes",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "demo_uk",
+      "publisher": "UK Gambling Commission",
+      "title": "RTS 6 – Result determination for play-for-free games",
+      "url": "https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games",
+      "type": "foreign_regulator",
+      "scope": "British technical standard. Scope limited to relevant licensees and corresponding products",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "law",
+      "publisher": "Sveriges riksdag",
+      "title": "Spellag (2018:1138)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/",
+      "type": "swedish_law",
+      "scope": "Chapters 7, 12–15, especially 14:1, 3, 4, 7, 10–12 and 15:1–3",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "authority_online",
+      "publisher": "Spelinspektionen",
+      "title": "Onlinekasino",
+      "url": "https://www.spelinspektionen.se/spelare/spelform/onlinekasino",
+      "type": "swedish_regulator",
+      "scope": "Online registration, account tools, limits, complaints and information about rules",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "deposit_limits",
+      "publisher": "Spelinspektionen",
+      "title": "Höjning av insättningsgräns",
+      "url": "https://www.spelinspektionen.se/lagar-regler/rattsliga-stallningstaganden/hojning-av-insattningsgrans/",
+      "type": "swedish_regulator",
+      "scope": "Time rules for deposit limit changes, including 72-hour minimum",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "register",
+      "publisher": "Spelinspektionen",
+      "title": "Licensregister",
+      "url": "https://www.spelinspektionen.se/licens-o-tillstand/licensregister/",
+      "type": "swedish_regulator",
+      "scope": "Licence holders and web addresses",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "self_exclusion",
+      "publisher": "Spelpaus / Spelinspektionen",
+      "title": "Så här fungerar det",
+      "url": "https://www.spelpaus.se/sa-har-fungerar-det/",
+      "type": "swedish_regulator",
+      "scope": "Coverage and periods of national self-exclusion",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "operator_exclusion",
+      "publisher": "Spelinspektionen",
+      "title": "Avstängning",
+      "url": "https://www.spelinspektionen.se/spelare/avstangning/",
+      "type": "swedish_regulator",
+      "scope": "Operator-level and national self-exclusion",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "support",
+      "publisher": "Stödlinjen",
+      "title": "Stödlinjen för spelare och anhöriga",
+      "url": "https://stodlinjen.se/",
+      "type": "support_service",
+      "scope": "Contact details, anonymous help and chat",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "support_about",
+      "publisher": "Stödlinjen",
+      "title": "Om Stödlinjen",
+      "url": "https://stodlinjen.se/om-oss",
+      "type": "support_service",
+      "scope": "Free help for people who gamble and those close to them",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "complaints",
+      "publisher": "Spelinspektionen",
+      "title": "Har du problem med en spelaktör?",
+      "url": "https://www.spelinspektionen.se/spelare/vart-ska-jag-anmala/",
+      "type": "swedish_regulator",
+      "scope": "Dispute routes and regulatory reports",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "marketing",
+      "publisher": "Konsumentverket",
+      "title": "Spel om pengar – regler för företag",
+      "url": "https://www.konsumentverket.se/marknadsratt-foretag/spel-om-pengar-regler-for-foretag/",
+      "type": "swedish_consumer_authority",
+      "scope": "Marketing moderation and disclosures",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "se_history",
+      "publisher": "Spelinspektionen",
+      "title": "Ändringar i spellagen från den 1 januari 2026",
+      "url": "https://www.spelinspektionen.se/nyhetsarkiv/andringar-i-spellagen-fran-den-1-januari-2026/",
+      "type": "swedish_regulator",
+      "scope": "End of the state casino framework",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "se_annual",
+      "publisher": "Spelinspektionen",
+      "title": "Spelinspektionens årsredovisning 2025",
+      "url": "https://www.spelinspektionen.se/globalassets/dokument/spelinspektionens-overgripande/spelinspektionens-arsredovisning-2025.pdf#page=8",
+      "type": "swedish_regulator",
+      "scope": "Stockholm Casino Cosmopol closed in April 2025",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "se_casino",
+      "publisher": "Spelinspektionen",
+      "title": "Kasinospel",
+      "url": "https://www.spelinspektionen.se/spelare/spelform/kasinospel/",
+      "type": "swedish_regulator",
+      "scope": "Licensed land-based restaurant casino gambling",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "single_h17",
+      "publisher": "Wizard of Odds",
+      "title": "Blackjack Appendix 9, one deck and dealer hits on soft 17",
+      "url": "https://wizardofodds.com/games/blackjack/appendix/9/1dh17r4/",
+      "type": "specialist_mathematics",
+      "scope": "One-deck H17 rules model",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "single_s17",
+      "publisher": "Wizard of Odds",
+      "title": "Blackjack Appendix 9, one deck and dealer stands on soft 17",
+      "url": "https://wizardofodds.com/games/blackjack/appendix/9/1ds17r4/",
+      "type": "specialist_mathematics",
+      "scope": "One-deck S17 rules model",
+      "checked_on": "2026-12-11"
+    }
+  ]
+}

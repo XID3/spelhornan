@@ -1,0 +1,2 @@
+0.8.6 — SH-GUIDE-002
+Four bilingual guides imported from Work's complete JSON files, with original JSON and QA report retained in utveckling. Blackjack unchanged. Casino category image now slides every three seconds, pauses on hover/focus and respects reduced motion; no pause button. Syntax and static navigation/count checks completed. Browser interaction and independent source verification not completed.

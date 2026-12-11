@@ -1,0 +1,4 @@
+Spelhörnan 0.6.2 – designprototyp
+Genomfört: runda språkflaggor med aktiv markering, sökfält i header, förfinad typografi, ny introduktion och ämnesöversikt istället för redaktionellt flöde, direktlänk till bonusvillkor, jämförelseformulär för egna kontrollerade uppgifter, utökad footer, dolda tomma annonsytor. Befintliga bilder, guider och spelbibliotek bevarade. Svenska och engelska.
+Begränsningar: inga verifierade operatörsdata, aktiva bonuserbjudanden, affiliatelänkar eller demospel. Jämförelsefält är manuella och sparas inte vid omladdning. Undermenyer och registerbaserade filter, individuella operatörssidor, juridiska sidor och full SEO återstår. Prototypen behåller noindex.
+Kontroll: JavaScript syntax godkänd med Node. Chromium blockerade både file:// och localhost (ERR_BLOCKED_BY_ADMINISTRATOR); funktionell och visuell webbläsarverifiering återstår.

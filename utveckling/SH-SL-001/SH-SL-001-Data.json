@@ -1,0 +1,2228 @@
+{
+  "schema_version": "1.0.0",
+  "research_id": "SH-SL-001",
+  "project": "Spelhörnan",
+  "checked_on": "2026-12-11",
+  "timezone": "Europe/Stockholm",
+  "locales": [
+    "sv-SE",
+    "en"
+  ],
+  "title": {
+    "sv-SE": "Spelautomater",
+    "en": "Slots"
+  },
+  "summary": {
+    "sv-SE": "Spelmekanik, RTP, volatilitet och produktvillkor för moderna spelautomater.",
+    "en": "Game mechanics, RTP, volatility and product terms for modern slots."
+  },
+  "method_notes": [
+    {
+      "id": "sl-note-history",
+      "text": {
+        "sv-SE": "Olika dateringar av Liberty Bell redovisas som osäkerhet. Nätspelens första enskilda titel styrks inte av använda källor.",
+        "en": "Differing dates for the Liberty Bell are treated as uncertain. The sources do not substantiate which individual online title was first."
+      }
+    },
+    {
+      "id": "sl-note-buy",
+      "text": {
+        "sv-SE": "Ingen myndighetskälla i granskningen belägger ett generellt Bonus Buy-besked för alla svenska spel. Operatörens svenska sida visar hur en aktör beskriver funktionen.",
+        "en": "No regulator source reviewed establishes a blanket Bonus Buy position across all Swedish games. The Swedish operator page shows how one operator describes the feature."
+      }
+    },
+    {
+      "id": "sl-note-dist",
+      "text": {
+        "sv-SE": "Brittiska tekniska källor används för matematiska definitioner och som jämförelsematerial. Svenska krav anges med svensk lag eller myndighetskälla.",
+        "en": "British technical sources are used for mathematical definitions and comparison. Swedish requirements are supported by Swedish legislation or regulator materials."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "sl-overview",
+      "title": {
+        "sv-SE": "Vad är en spelautomat?",
+        "en": "What is a slot?"
+      },
+      "description": {
+        "sv-SE": "Vinster avgörs av en spelmodell som kopplar utfall till en utbetalningstabell.",
+        "en": "Wins are determined by a game model linking outcomes to a paytable."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "sl-definition",
+          "text": {
+            "sv-SE": "En spelautomat tar en insats och visar ett utfall från ett hjul, ett symbolrutnät eller en motsvarande funktion. Traditionella mekaniska modeller använder fysiska hjul och mekaniska stopp och utbetalningsmekanismer. Elektroniska automater kan ha synliga fysiska hjul som styrs elektroniskt. I ett videospel visar en skärm hjulen, medan en modern nätspelsmotor vanligtvis avgör utfallet med slumptal enligt den aktiva spelmodellen.",
+            "en": "A slot takes a stake and displays an outcome from reels, a symbol grid or an equivalent feature. Traditional mechanical models use physical reels, mechanical stops and payout mechanisms. Electronic machines may have electronically controlled visible reels. Video games show reels on a screen, while a modern online game engine typically determines outcomes using random numbers under the active game model."
+          },
+          "source_ids": [
+            "sl-fey",
+            "sl-bally",
+            "sl-sifs",
+            "sl-rng"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-rng-model",
+          "text": {
+            "sv-SE": "Ett RNG-värde kan kopplas till exempelvis en virtuell hjulposition, en symbolkombination eller en funktion. Symboler och positioner behöver inte ha lika sannolikhet. Hjulanimationen presenterar spelets resultat. Vissa funktioner gör flera slumpdragningar inom en betald omgång och kan föra med sig ett dokumenterat speltillstånd mellan omgångar.",
+            "en": "An RNG value can be mapped to a virtual reel stop, a symbol combination or a feature, for example. Symbols and stops need not be equally probable. The reel animation presents the game result. Some features make several random draws within one paid round and may carry documented game state between rounds."
+          },
+          "source_ids": [
+            "sl-sifs",
+            "sl-rng",
+            "sl-hold"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-history-section",
+      "title": {
+        "sv-SE": "Spelautomatens historia",
+        "en": "The history of slots"
+      },
+      "description": {
+        "sv-SE": "Från mekaniska myntautomater till programvara och nätspel.",
+        "en": "From mechanical coin-operated machines to software and online games."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "sl-history-table",
+          "heading": {
+            "sv-SE": "Dokumenterade hållpunkter",
+            "en": "Documented milestones"
+          },
+          "columns": [
+            {
+              "sv-SE": "Period",
+              "en": "Period"
+            },
+            {
+              "sv-SE": "Utveckling",
+              "en": "Development"
+            }
+          ],
+          "rows": [
+            {
+              "id": "sl-history-table-early",
+              "cells": [
+                {
+                  "sv-SE": "Sent 1800-tal",
+                  "en": "Late 19th century"
+                },
+                {
+                  "sv-SE": "Myntautomater med mekaniska hjul och andra slumpanordningar fanns i flera utföranden. Charles Feys trehjuliga Liberty Bell i San Francisco blev förebild för en typ av automatisk utbetalningsmaskin.",
+                  "en": "Coin-operated machines with reels and other chance mechanisms appeared in several designs. Charles Fey’s three-reel Liberty Bell in San Francisco became a model for a type of automatic payout machine."
+                }
+              ],
+              "source_ids": [
+                "sl-fey",
+                "sl-fey-state"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-history-table-electro",
+              "cells": [
+                {
+                  "sv-SE": "1960-talet",
+                  "en": "1960s"
+                },
+                {
+                  "sv-SE": "Elektromekaniska modeller kombinerade fysiska delar med elektrisk styrning. Ballys Money Honey är ett dokumenterat exempel.",
+                  "en": "Electromechanical models combined physical components with electrical control. Bally’s Money Honey is a documented example."
+                }
+              ],
+              "source_ids": [
+                "sl-bally",
+                "sl-video"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-history-table-video",
+              "cells": [
+                {
+                  "sv-SE": "1970-talet",
+                  "en": "1970s"
+                },
+                {
+                  "sv-SE": "Videomodeller använde en skärm för att visa hjul. Fortune Coin är ett tidigt exempel från årtiondet.",
+                  "en": "Video models used a screen to display reels. Fortune Coin is an early example from the decade."
+                }
+              ],
+              "source_ids": [
+                "sl-video"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-history-table-online",
+              "cells": [
+                {
+                  "sv-SE": "1990-talet och framåt",
+                  "en": "1990s onward"
+                },
+                {
+                  "sv-SE": "Internet tog casinospel till datorer. Nätbaserade spelautomater utvecklades från enkla hjulspel till digitala titlar med olika vinstmodeller, funktioner och jackpottar.",
+                  "en": "The internet brought casino games to computers. Online slots developed from simple reel games into software titles with different win models, features and jackpots."
+                }
+              ],
+              "source_ids": [
+                "sl-online",
+                "sl-jackpot"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-fey",
+            "sl-bally",
+            "sl-video",
+            "sl-online"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-dating",
+          "text": {
+            "sv-SE": "Historiska källor daterar Liberty Bell olika kring 1900. Vilken apparat som kallas den första beror också på om man menar myntspel, hjulautomat, automatisk utbetalning eller en viss konstruktion. Det finns inte tillräckligt underlag för att utse en enda första nätbaserad spelautomat.",
+            "en": "Historical sources give different dates for the Liberty Bell around 1900. Which machine counts as the first also depends on whether the category is coin-operated games, reel slots, automatic payouts or a specific design. The evidence is insufficient to identify a single first online slot."
+          },
+          "source_ids": [
+            "sl-fey",
+            "sl-fey-state",
+            "sl-video",
+            "sl-online"
+          ],
+          "evidence_status": "uncertain"
+        }
+      ]
+    },
+    {
+      "id": "sl-mechanics",
+      "title": {
+        "sv-SE": "Hjul, symboler och utbetalningstabeller",
+        "en": "Reels, symbols and paytables"
+      },
+      "description": {
+        "sv-SE": "Hur spelet avgör om en symbolbild ger en utbetalning.",
+        "en": "How the game decides whether a symbol pattern produces a payout."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "sl-mechanics-table",
+          "heading": {
+            "sv-SE": "Tre vanliga vinstmodeller",
+            "en": "Three common win models"
+          },
+          "columns": [
+            {
+              "sv-SE": "Modell",
+              "en": "Model"
+            },
+            {
+              "sv-SE": "Hur utfall räknas",
+              "en": "How outcomes are counted"
+            }
+          ],
+          "rows": [
+            {
+              "id": "sl-mechanics-table-paylines",
+              "cells": [
+                {
+                  "sv-SE": "Vinstlinjer · paylines",
+                  "en": "Paylines"
+                },
+                {
+                  "sv-SE": "En viss bana genom hjulen. Spelets regler anger aktiva linjer, riktning, antal symboler och eventuell summering av flera träffar.",
+                  "en": "A defined path through the reels. The rules specify active lines, direction, number of symbols and how multiple wins may be combined."
+                }
+              ],
+              "source_ids": [
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-mechanics-table-ways",
+              "cells": [
+                {
+                  "sv-SE": "Ways to Win · vinstvägar",
+                  "en": "Ways to Win"
+                },
+                {
+                  "sv-SE": "Matchande symboler räknas på vissa på varandra följande hjul. Flera matchande positioner kan ge flera vägar. Reglerna anger starthjul, riktning och minsta antal hjul.",
+                  "en": "Matching symbols are counted on specified consecutive reels. Several matching positions can create multiple ways. Rules specify the starting reel, direction and minimum number of reels."
+                }
+              ],
+              "source_ids": [
+                "sl-ways"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-mechanics-table-cluster",
+              "cells": [
+                {
+                  "sv-SE": "Cluster Pays · klustervinster",
+                  "en": "Cluster Pays"
+                },
+                {
+                  "sv-SE": "Ett kluster av likadana symboler kan ge utdelning när antal och grannskap uppfyller spelets villkor. Definitionen av angränsande symboler kan variera.",
+                  "en": "A group of matching symbols can pay when it meets the game’s size and adjacency rules. What counts as adjacent can vary."
+                }
+              ],
+              "source_ids": [
+                "sl-cluster"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-lines",
+            "sl-ways",
+            "sl-cluster"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-paytable",
+          "text": {
+            "sv-SE": "Utbetalningstabellen visar normalt värden för symboler eller kombinationer samt hur särskilda funktioner aktiveras. Den kan ange multiplikatorer av total insats eller andra enheter enligt spelet. Antalet rader, positioner eller vinstvägar visar hur spelet utvärderar en bild. För att få sannolikheter krävs även symbolernas viktning och reglerna för alla funktioner.",
+            "en": "The paytable normally sets values for symbols or combinations and explains how special features trigger. It may show multiples of the total bet or other game-specific units. The number of rows, positions or ways explains how a display is evaluated. Calculating probabilities also requires symbol weights and the rules of all features."
+          },
+          "source_ids": [
+            "sl-lines",
+            "sl-ways",
+            "sl-sifs"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-rtp-section",
+      "title": {
+        "sv-SE": "RTP, träfffrekvens och volatilitet",
+        "en": "RTP, hit frequency and volatility"
+      },
+      "description": {
+        "sv-SE": "Måtten beskriver olika egenskaper hos samma spelmodell.",
+        "en": "These measures describe different characteristics of the same game model."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "sl-metrics-table",
+          "heading": {
+            "sv-SE": "Tre mått och vad de säger",
+            "en": "Three metrics and what they measure"
+          },
+          "columns": [
+            {
+              "sv-SE": "Mått",
+              "en": "Measure"
+            },
+            {
+              "sv-SE": "Innebörd",
+              "en": "Meaning"
+            },
+            {
+              "sv-SE": "Omfattning och begränsning",
+              "en": "Scope and limitation"
+            }
+          ],
+          "rows": [
+            {
+              "id": "sl-metrics-table-rtp",
+              "cells": [
+                {
+                  "sv-SE": "RTP · teoretisk återbetalning",
+                  "en": "RTP · theoretical return to player"
+                },
+                {
+                  "sv-SE": "Förväntad bruttoutbetalning per satsad enhet i en angiven version och ett angivet spelläge.",
+                  "en": "Expected gross payout per unit staked in a specified version and mode."
+                },
+                {
+                  "sv-SE": "96 % RTP ger 96 enheter i förväntad bruttoutbetalning per 100 satsade. Med samma nämnare och komponenter är husets fördel 4 %.",
+                  "en": "96% RTP implies 96 units of expected gross payout per 100 staked. With matching denominators and components, the house edge is 4%."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-metrics-table-volatility",
+              "cells": [
+                {
+                  "sv-SE": "Volatilitet · volatility",
+                  "en": "Volatility"
+                },
+                {
+                  "sv-SE": "Spridningen i utbetalningsutfall, exempelvis mätt med standardavvikelse.",
+                  "en": "Spread of payout results, for example as measured by standard deviation."
+                },
+                {
+                  "sv-SE": "Låg, medelhög och hög är relativa etiketter. Exakta gränser och beräkningsunderlag kan skilja sig mellan studior.",
+                  "en": "Low, medium and high are relative labels. Thresholds and underlying calculations can differ between studios."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp",
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-metrics-table-frequency",
+              "cells": [
+                {
+                  "sv-SE": "Träfffrekvens · hit frequency",
+                  "en": "Hit frequency"
+                },
+                {
+                  "sv-SE": "I en tydligt angiven modell kan det vara andelen betalda omgångar med bruttoutbetalning större än noll.",
+                  "en": "In a stated model it can mean the share of paid rounds with a positive gross payout."
+                },
+                {
+                  "sv-SE": "En träff under insatsen är en nettoförlust. Frekvensen beror även på om spelhjälpen räknar funktionstriggers, alla delvinster eller en gång per spelomgång.",
+                  "en": "A return below the stake is a net loss. The figure also depends on whether game help counts feature triggers, separate wins or one event per round."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp",
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-rtp",
+            "sl-lines"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-variance",
+          "text": {
+            "sv-SE": "Låg volatilitet brukar användas för en jämnare utbetalningsprofil, hög för större spridning, medan medelhög anger ett mellanläge i studions egen skala. Två modeller kan ha 96 % RTP och träff i 50 % av omgångarna och ändå ha olika spridning. I ett räkneexempel betalar modell A alltid 1,92 enheter vid träff. Modell B betalar 1,20 i 40 % av omgångarna och 4,80 i 10 %. Båda ger inget tillbaka i övriga 50 %, men modell B har den större spridningen.",
+            "en": "Low volatility usually denotes a steadier payout profile, high volatility a wider spread, and medium a point between them on a studio’s scale. Two models can both have 96% RTP and a 50% hit rate while differing in spread. In an illustration, model A always pays 1.92 units on a hit. Model B pays 1.20 in 40% of rounds and 4.80 in 10%. Both return nothing in the other 50%, but model B has the wider spread."
+          },
+          "source_ids": [
+            "sl-rtp"
+          ],
+          "evidence_status": "recalculated"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-configurations",
+          "text": {
+            "sv-SE": "En titel kan levereras med flera matematikkonfigurationer. Ett operatörspublicerat exempel för Gates of Olympus på en marknad utanför Sverige anger 94,50 % som teoretisk RTP och listar 96,50 % som en alternativ konfiguration. Skillnaden kan ligga i exempelvis symbolfrekvenser, funktionssannolikheter eller utbetalningar, även när grafiken ser likadan ut. Ett spelläge inom samma titel kan också ha egen RTP. Läs spelhjälpen för den aktiva versionen och kontrollera om angiven RTP omfattar jackpotten eller en viss funktion. Det publicerade RTP-värdet gäller ett statistiskt genomsnitt, inte ett återbetalningslöfte per spelare, insättning eller session.",
+            "en": "A title can ship with multiple mathematical configurations. Operator-published game help for Gates of Olympus in a market outside Sweden gives 94.50% as the theoretical RTP and lists 96.50% as an alternative configuration. Symbol frequencies, feature probabilities or payouts can vary even when the artwork looks the same. A mode within one title can also have its own RTP. Check the game help for the active version and whether that figure includes a jackpot or particular feature. Published RTP describes a statistical average and does not promise repayment to a player or within a deposit or session."
+          },
+          "source_ids": [
+            "sl-config",
+            "sl-rtp",
+            "sl-ways"
+          ],
+          "evidence_status": "scope_limited"
+        }
+      ]
+    },
+    {
+      "id": "sl-types",
+      "title": {
+        "sv-SE": "Speltyper och spelmotorer",
+        "en": "Slot types and game engines"
+      },
+      "description": {
+        "sv-SE": "Benämningar beskriver olika egenskaper och kan kombineras inom samma spel.",
+        "en": "These labels describe different properties and can coexist within the same game."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "sl-types-table",
+          "heading": {
+            "sv-SE": "Vanliga typer och mekaniker",
+            "en": "Common types and mechanics"
+          },
+          "columns": [
+            {
+              "sv-SE": "Typ",
+              "en": "Type"
+            },
+            {
+              "sv-SE": "Kännetecken",
+              "en": "Characteristics"
+            }
+          ],
+          "rows": [
+            {
+              "id": "sl-types-table-classic",
+              "cells": [
+                {
+                  "sv-SE": "Classic Slots · klassiska automater",
+                  "en": "Classic slots"
+                },
+                {
+                  "sv-SE": "Traditionell stil, ofta få hjul eller linjer och klassiska symboler. Digitala spel kan efterlikna stilen.",
+                  "en": "Traditional styling, often with few reels or lines and familiar symbols. Digital titles may use this style."
+                }
+              ],
+              "source_ids": [
+                "sl-fey",
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-types-table-video",
+              "cells": [
+                {
+                  "sv-SE": "Video Slots · videoautomater",
+                  "en": "Video slots"
+                },
+                {
+                  "sv-SE": "Videovisning av hjul eller rutnät. Kan ha linjer, vinstvägar, kluster och funktioner.",
+                  "en": "Video display of reels or a grid. May use lines, ways, clusters and features."
+                }
+              ],
+              "source_ids": [
+                "sl-lines",
+                "sl-cluster",
+                "sl-cascade"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-types-table-megaways",
+              "cells": [
+                {
+                  "sv-SE": "Megaways",
+                  "en": "Megaways"
+                },
+                {
+                  "sv-SE": "Big Time Gamings varumärkta modell med varierande antal symbolpositioner på hjulen. Christmas Bonanza anger upp till 117 649 vinstvägar med sex hjul. Siffran är ett maximalt kombinationsantal.",
+                  "en": "Big Time Gaming’s branded model with a varying number of reel positions. Christmas Bonanza lists up to 117,649 ways across six reels. The figure is a maximum combination count."
+                }
+              ],
+              "source_ids": [
+                "sl-ways"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-types-table-cluster",
+              "cells": [
+                {
+                  "sv-SE": "Cluster Pays",
+                  "en": "Cluster Pays"
+                },
+                {
+                  "sv-SE": "Vinstmodellen räknar grupper efter spelets klusterregler. Kan kombineras med att symboler ersätts.",
+                  "en": "The win model counts groups under the game’s cluster rules. It can be combined with symbol replacement."
+                }
+              ],
+              "source_ids": [
+                "sl-cluster"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-types-table-cascade",
+              "cells": [
+                {
+                  "sv-SE": "Cascading Reels · kaskader",
+                  "en": "Cascading reels"
+                },
+                {
+                  "sv-SE": "Vinstsymboler kan försvinna och ersättas inom samma omgång så att ett nytt utfall utvärderas. NetEnt använder namnet Avalanche i Gonzo’s Quest.",
+                  "en": "Winning symbols can disappear and be replaced within the same round so a new result is evaluated. NetEnt uses the name Avalanche in Gonzo’s Quest."
+                }
+              ],
+              "source_ids": [
+                "sl-cascade"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-types-table-progressive",
+              "cells": [
+                {
+                  "sv-SE": "Progressive Jackpot Slots · progressiva jackpotspel",
+                  "en": "Progressive jackpot slots"
+                },
+                {
+                  "sv-SE": "Har minst en pott som växer enligt jackpottreglerna och återställs enligt en angiven mekanism när den delas ut.",
+                  "en": "Includes at least one prize pool that grows under jackpot rules and resets under a stated mechanism when awarded."
+                }
+              ],
+              "source_ids": [
+                "sl-jackpot",
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-types-table-holdwin",
+              "cells": [
+                {
+                  "sv-SE": "Hold and Win · Hold & Spin",
+                  "en": "Hold and Win · Hold & Spin"
+                },
+                {
+                  "sv-SE": "Utlösta funktioner håller vanligtvis vissa symboler på plats under återspinn. I en dokumenterad Pragmatic Play-variant återställs återspinnsräknaren när en ny pengasymbol landar.",
+                  "en": "Triggered features typically hold selected symbols in place during respins. In a documented Pragmatic Play variant, a new cash symbol resets the respin counter."
+                }
+              ],
+              "source_ids": [
+                "sl-hold"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-fey",
+            "sl-ways",
+            "sl-cluster",
+            "sl-cascade",
+            "sl-hold",
+            "sl-jackpot"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-features",
+      "title": {
+        "sv-SE": "Spelfunktioner och bonusköp",
+        "en": "Game features and feature buys"
+      },
+      "description": {
+        "sv-SE": "Funktionernas utlösning, varaktighet och avräkning bestäms av spelets tabell.",
+        "en": "The game rules determine how features trigger, how long they last and how they settle."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "sl-feature-table",
+          "heading": {
+            "sv-SE": "Vanliga funktioner",
+            "en": "Common features"
+          },
+          "columns": [
+            {
+              "sv-SE": "Funktion",
+              "en": "Feature"
+            },
+            {
+              "sv-SE": "Typisk innebörd",
+              "en": "Typical meaning"
+            }
+          ],
+          "rows": [
+            {
+              "id": "sl-feature-table-wild",
+              "cells": [
+                {
+                  "sv-SE": "Wild · vildsymbol",
+                  "en": "Wild"
+                },
+                {
+                  "sv-SE": "Ersätter vissa symboler enligt reglerna. Scatter, jackpott och andra specialsymboler kan vara undantagna.",
+                  "en": "Substitutes for specified symbols under game rules. Scatters, jackpot and other special symbols may be excluded."
+                }
+              ],
+              "source_ids": [
+                "sl-lines",
+                "sl-jackpot"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-scatter",
+              "cells": [
+                {
+                  "sv-SE": "Scatter · spridningssymbol",
+                  "en": "Scatter"
+                },
+                {
+                  "sv-SE": "Kan ge utbetalning utanför en vinstlinje, utlösa en funktion eller göra båda enligt tabellen.",
+                  "en": "May pay outside a payline, trigger a feature, or both, as stated in the paytable."
+                }
+              ],
+              "source_ids": [
+                "sl-jackpot",
+                "sl-wilds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-free",
+              "cells": [
+                {
+                  "sv-SE": "Free Spins · gratissnurr",
+                  "en": "Free spins"
+                },
+                {
+                  "sv-SE": "Spinn inom funktionen med en särskild regelmodell och normalt utan separat insats för varje funktionsspinn. Funktionen kan ha aktiverats genom ett betalt snurr eller köp.",
+                  "en": "Spins within a feature with its own rules, normally without a separate stake per feature spin. The feature may have been triggered by a paid spin or feature buy."
+                }
+              ],
+              "source_ids": [
+                "sl-jackpot",
+                "sl-wilds",
+                "sl-ways"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-multiplier",
+              "cells": [
+                {
+                  "sv-SE": "Multiplier · multiplikator",
+                  "en": "Multiplier"
+                },
+                {
+                  "sv-SE": "Multiplicerar en viss vinst eller del av en utbetalning enligt reglerna.",
+                  "en": "Multiplies a designated win or component of a payout under the rules."
+                }
+              ],
+              "source_ids": [
+                "sl-cascade"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-expanding",
+              "cells": [
+                {
+                  "sv-SE": "Expanding Wild · expanderande wild",
+                  "en": "Expanding wild"
+                },
+                {
+                  "sv-SE": "Utökas till fler positioner, exempelvis ett helt hjul, när regelvillkoret uppfylls.",
+                  "en": "Expands to additional positions, such as a whole reel, when its condition is met."
+                }
+              ],
+              "source_ids": [
+                "sl-expand"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-sticky",
+              "cells": [
+                {
+                  "sv-SE": "Sticky Wild · fast wild",
+                  "en": "Sticky wild"
+                },
+                {
+                  "sv-SE": "Ligger kvar under en angiven del av en omgång eller funktion.",
+                  "en": "Remains in place for a specified part of a round or feature."
+                }
+              ],
+              "source_ids": [
+                "sl-wilds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-walking",
+              "cells": [
+                {
+                  "sv-SE": "Walking Wild · vandrande wild",
+                  "en": "Walking wild"
+                },
+                {
+                  "sv-SE": "Flyttar till en ny position mellan spinn eller steg i den aktuella funktionen.",
+                  "en": "Moves to another position between spins or feature steps."
+                }
+              ],
+              "source_ids": [
+                "sl-wilds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-respin",
+              "cells": [
+                {
+                  "sv-SE": "Respin · återspinn",
+                  "en": "Respin"
+                },
+                {
+                  "sv-SE": "Spelet snurrar om valda hjul eller positioner enligt funktionen. Andra positioner kan hållas.",
+                  "en": "The game spins selected reels or positions again under a feature. Other positions may be held."
+                }
+              ],
+              "source_ids": [
+                "sl-hold"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-bonus",
+              "cells": [
+                {
+                  "sv-SE": "Bonusfunktion · bonus feature",
+                  "en": "Bonus feature"
+                },
+                {
+                  "sv-SE": "Ett eget spelläge, till exempel Free Spins, Hold & Spin eller en jackpottfunktion.",
+                  "en": "A distinct mode, for example Free Spins, Hold & Spin or a jackpot feature."
+                }
+              ],
+              "source_ids": [
+                "sl-wilds",
+                "sl-hold",
+                "sl-jackpot"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-feature-table-buy",
+              "cells": [
+                {
+                  "sv-SE": "Bonus Buy · Feature Buy · bonusköp",
+                  "en": "Bonus Buy · Feature Buy"
+                },
+                {
+                  "sv-SE": "Betald aktivering av en angiven funktion. Kostnaden och funktionsvillkoren kan ha en annan beräkningsgrund än ett vanligt spinn.",
+                  "en": "Paid activation of a specified feature. Its cost and conditions can have a different basis from a standard spin."
+                }
+              ],
+              "source_ids": [
+                "sl-ways",
+                "sl-buy-se"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-lines",
+            "sl-wilds",
+            "sl-hold",
+            "sl-cascade",
+            "sl-ways"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-buy-sweden",
+          "text": {
+            "sv-SE": "Bonus Buy kan förekomma i en internationell spelversion och saknas i den version en svensk aktör visar. En svensk operatör beskriver funktionen offentligt. Underlaget verifierar varken tillgänglighet för ett visst svenskt spel eller ett generellt svenskt godkännande eller förbud för funktionen. Spellagens bonusregel gäller ekonomiska incitament med direkt koppling till spelet. En benämning i spelets gränssnitt avgör inte hur villkoret bedöms rättsligt. En betald funktion måste bedömas utifrån sitt faktiska upplägg och de svenska regler som gäller för den licensierade produkten.",
+            "en": "An international game version can offer Bonus Buy while the version shown by a Swedish operator omits it. One Swedish operator describes the feature publicly. The evidence establishes neither availability for a particular Swedish game nor a blanket Swedish approval or ban. The Swedish Gambling Act’s bonus rule concerns financial incentives directly connected with gambling. A label in the game interface does not determine the legal classification. A paid feature must be assessed on its actual terms and the Swedish rules governing the licensed product."
+          },
+          "source_ids": [
+            "sl-buy-se",
+            "sl-ways",
+            "sl-sifs",
+            "se-act",
+            "sl-bonus-law"
+          ],
+          "evidence_status": "scope_limited"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-buy-risk",
+          "text": {
+            "sv-SE": "Ett bonusköp kan kosta väsentligt mer än ett basspinn. Möjligheten att starta bonusläget säger inget om storleken på dess slutliga utbetalning. En utbetalning i funktionen kan understiga köpesumman.",
+            "en": "A feature buy can cost substantially more than a base spin. Access to the bonus mode says nothing about the size of its final payout. A feature return can be smaller than its purchase price."
+          },
+          "source_ids": [
+            "sl-ways",
+            "sl-buy-se"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-jackpots",
+      "title": {
+        "sv-SE": "Jackpottar och villkor",
+        "en": "Jackpots and conditions"
+      },
+      "description": {
+        "sv-SE": "Två separata egenskaper är hur potten finansieras och hur många spelinstanser som delar den.",
+        "en": "How a prize pool is funded and how widely it is shared are separate properties."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "sl-jackpot-table",
+          "heading": {
+            "sv-SE": "Fast eller växande, lokal eller delad",
+            "en": "Fixed or growing, local or shared"
+          },
+          "columns": [
+            {
+              "sv-SE": "Typ",
+              "en": "Type"
+            },
+            {
+              "sv-SE": "Funktion och risk",
+              "en": "Function and risk"
+            }
+          ],
+          "rows": [
+            {
+              "id": "sl-jackpot-table-fixed",
+              "cells": [
+                {
+                  "sv-SE": "Fast jackpott · fixed jackpot",
+                  "en": "Fixed jackpot"
+                },
+                {
+                  "sv-SE": "Angivet belopp eller en fast multipel enligt tabellen. Den växer inte med spelaktiviteten inom den aktuella modellen.",
+                  "en": "A stated amount or fixed multiple in the paytable. It does not grow with activity under that model."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp",
+                "sl-jackpot",
+                "sl-jackpot-rules"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-jackpot-table-progressive",
+              "cells": [
+                {
+                  "sv-SE": "Progressiv jackpott · progressive jackpot",
+                  "en": "Progressive jackpot"
+                },
+                {
+                  "sv-SE": "Växer normalt genom bidrag enligt pottsystemet och återställs efter vinst enligt reglerna. Nivån kan ändra den förväntade jackpottdelen beroende på modell.",
+                  "en": "Normally grows through contributions under the pool rules and resets after a win under those rules. The level may affect the expected jackpot component, depending on the model."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp",
+                "sl-jackpot",
+                "sl-jackpot-rules"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-jackpot-table-local",
+              "cells": [
+                {
+                  "sv-SE": "Lokal jackpott · local jackpot",
+                  "en": "Local jackpot"
+                },
+                {
+                  "sv-SE": "Begränsad till ett spel, ett casino eller en annan specificerad grupp av instanser.",
+                  "en": "Restricted to one game, casino or other specified set of instances."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp",
+                "sl-jackpot",
+                "sl-jackpot-rules"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-jackpot-table-network",
+              "cells": [
+                {
+                  "sv-SE": "Nätverksjackpott · network jackpot",
+                  "en": "Network jackpot"
+                },
+                {
+                  "sv-SE": "Delas mellan anslutna spelinstanser, ibland hos flera operatörer. Nivå och räckvidd bestäms av nätverkets regler.",
+                  "en": "Shared by connected game instances, sometimes across operators. The pool level and coverage follow the network rules."
+                }
+              ],
+              "source_ids": [
+                "sl-rtp",
+                "sl-jackpot",
+                "sl-jackpot-rules"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-rtp",
+            "sl-jackpot",
+            "sl-jackpot-rules"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-jackpot-custom",
+          "text": {
+            "sv-SE": "En jackpott kan vara lokal och progressiv. En synlig pott visar ett belopp. Sannolikhet, kvalificerande spelläge eller insats, regler för delning och eventuell garanterad tröskel behöver läsas separat. Jackpotutfall kan vara ovanliga och påverka spridningen kraftigt.",
+            "en": "A jackpot can be both local and progressive. Its display shows an amount. Probability, qualifying mode or stake, sharing rules and any guaranteed trigger threshold need separate verification. Jackpot wins may be rare and can materially increase payout dispersion."
+          },
+          "source_ids": [
+            "sl-rtp",
+            "sl-jackpot"
+          ],
+          "evidence_status": "variable"
+        }
+      ]
+    },
+    {
+      "id": "sl-myths",
+      "title": {
+        "sv-SE": "Vanliga spelmyter",
+        "en": "Common slot myths"
+      },
+      "description": {
+        "sv-SE": "Tidigare spel och visuell presentation kan lätt förväxlas med information om nästa utfall.",
+        "en": "Past play and visible presentation can be mistaken for information about the next outcome."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "sl-hot-cold",
+          "text": {
+            "sv-SE": "Termerna varm och kall kan beskriva en kort historik. För oberoende omgångar i samma slumpmodell gör en förlustsvit nästa träff varken mer eller mindre sannolik. Dokumenterade funktioner med samlad progression, förändrad jackpott eller sparade symboler kan ha ett speltillstånd som påverkar utfallet eller beloppet på ett beskrivet sätt. En sådan regel kan kontrolleras i spelhjälpen.",
+            "en": "Hot and cold can describe a short history. With independent rounds under the same random model, a losing streak makes the next hit neither more nor less likely. Documented progression features, changing jackpots or retained symbols can carry state that affects outcomes or amounts in a stated way. Such a rule can be checked in game help."
+          },
+          "source_ids": [
+            "sl-rng",
+            "sl-sifs",
+            "sl-jackpot",
+            "sl-hold"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-predetermined",
+          "text": {
+            "sv-SE": "Ett program kan ha bestämt utfallet för den aktuella omgången innan animationen har spelats färdigt. Det ger inget stöd för påståendet att spelet måste betala ut till en viss spelare efter tidigare förluster. Träff nära en önskad symbolposition och en positiv bruttoutbetalning under insatsen bör tolkas utifrån omgångens faktiska nettoutfall.",
+            "en": "Software may have determined the result of the current round before the animation finishes. That gives no support to the claim that a game must pay an individual player after earlier losses. A near miss or a positive gross return below the stake should be interpreted using the round’s actual net result."
+          },
+          "source_ids": [
+            "sl-sifs",
+            "sl-rng",
+            "sl-rtp"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-terms",
+      "title": {
+        "sv-SE": "Ordlista",
+        "en": "Glossary"
+      },
+      "description": {
+        "sv-SE": "Vanliga engelska speltermer och deras svenska motsvarigheter.",
+        "en": "Common English game terms and their Swedish equivalents."
+      },
+      "blocks": [
+        {
+          "type": "glossary",
+          "id": "sl-glossary",
+          "entries": [
+            {
+              "id": "sl-glossary-base",
+              "term": {
+                "sv-SE": "Basspel · base game",
+                "en": "Base game"
+              },
+              "definition": {
+                "sv-SE": "Ordinarie spelläge till skillnad från utlösta eller köpta funktioner.",
+                "en": "Ordinary mode, distinct from triggered or bought features."
+              },
+              "source_ids": [
+                "sl-lines",
+                "sl-ways"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-bonus-buy",
+              "term": {
+                "sv-SE": "Bonusköp · feature buy",
+                "en": "Feature buy"
+              },
+              "definition": {
+                "sv-SE": "En insats som direkt aktiverar en viss funktion.",
+                "en": "A paid entry directly activating a specified feature."
+              },
+              "source_ids": [
+                "sl-ways",
+                "sl-buy-se"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-cascade",
+              "term": {
+                "sv-SE": "Kaskad · cascade",
+                "en": "Cascade"
+              },
+              "definition": {
+                "sv-SE": "Symboler försvinner och ersätts inom en omgång enligt reglerna.",
+                "en": "Symbols disappear and are replaced within a round under the rules."
+              },
+              "source_ids": [
+                "sl-cascade"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-cluster",
+              "term": {
+                "sv-SE": "Kluster · cluster",
+                "en": "Cluster"
+              },
+              "definition": {
+                "sv-SE": "Grupp av symboler som möter spelets grannskapskrav.",
+                "en": "Group of symbols meeting the game’s adjacency conditions."
+              },
+              "source_ids": [
+                "sl-cluster"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-config",
+              "term": {
+                "sv-SE": "Spelkonfiguration · game configuration",
+                "en": "Game configuration"
+              },
+              "definition": {
+                "sv-SE": "En viss version av matematik och funktionsvillkor.",
+                "en": "A particular mathematical setup and feature ruleset."
+              },
+              "source_ids": [
+                "sl-config"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-feature",
+              "term": {
+                "sv-SE": "Bonusfunktion · bonus feature",
+                "en": "Bonus feature"
+              },
+              "definition": {
+                "sv-SE": "Ett särskilt spelläge som kan ha egna utfallsregler.",
+                "en": "A distinct game mode with its own outcome rules."
+              },
+              "source_ids": [
+                "sl-ways",
+                "sl-hold"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-free",
+              "term": {
+                "sv-SE": "Gratissnurr · Free Spins",
+                "en": "Free spins"
+              },
+              "definition": {
+                "sv-SE": "Spinn inom en funktion utan ny separat insats för varje sådant spinn.",
+                "en": "Spins within a feature without an additional stake for each individual spin."
+              },
+              "source_ids": [
+                "sl-wilds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-gross",
+              "term": {
+                "sv-SE": "Bruttoutbetalning · gross payout",
+                "en": "Gross payout"
+              },
+              "definition": {
+                "sv-SE": "Belopp som spelomgången betalar tillbaka före avdrag för omgångens insats.",
+                "en": "Amount returned by the round before subtracting its stake."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-hit",
+              "term": {
+                "sv-SE": "Träfffrekvens · hit frequency",
+                "en": "Hit frequency"
+              },
+              "definition": {
+                "sv-SE": "Andel omgångar eller händelser som räknas som träff enligt den använda definitionen.",
+                "en": "Share of rounds or events counted as hits under the stated definition."
+              },
+              "source_ids": [
+                "sl-rtp",
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-hold",
+              "term": {
+                "sv-SE": "Hold & Spin",
+                "en": "Hold & Spin"
+              },
+              "definition": {
+                "sv-SE": "Funktion som håller valda positioner under återspinn.",
+                "en": "Feature that holds selected positions during respins."
+              },
+              "source_ids": [
+                "sl-hold"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-house-edge",
+              "term": {
+                "sv-SE": "Husets fördel · house edge",
+                "en": "House edge"
+              },
+              "definition": {
+                "sv-SE": "Förväntad nettoförlust som andel av satsningen.",
+                "en": "Expected net loss as a proportion of the stake."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-jackpot",
+              "term": {
+                "sv-SE": "Jackpott · jackpot",
+                "en": "Jackpot"
+              },
+              "definition": {
+                "sv-SE": "Särskild storvinst eller pott med egna villkor.",
+                "en": "Separate large prize or prize pool with its own terms."
+              },
+              "source_ids": [
+                "sl-jackpot"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-multiplier",
+              "term": {
+                "sv-SE": "Multiplikator · multiplier",
+                "en": "Multiplier"
+              },
+              "definition": {
+                "sv-SE": "Faktor som multiplicerar en angiven utbetalning.",
+                "en": "Factor multiplying a designated payout."
+              },
+              "source_ids": [
+                "sl-cascade"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-net",
+              "term": {
+                "sv-SE": "Nettoresultat · net result",
+                "en": "Net result"
+              },
+              "definition": {
+                "sv-SE": "Bruttoutbetalning minus insats i omgången.",
+                "en": "Gross payout less the round’s stake."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-payline",
+              "term": {
+                "sv-SE": "Vinstlinje · payline",
+                "en": "Payline"
+              },
+              "definition": {
+                "sv-SE": "Definierad bana genom hjulen för matchande symboler.",
+                "en": "Defined path across reels for matching symbols."
+              },
+              "source_ids": [
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-paytable",
+              "term": {
+                "sv-SE": "Utbetalningstabell · paytable",
+                "en": "Paytable"
+              },
+              "definition": {
+                "sv-SE": "Regler och betalningar för symboler, kombinationer och funktioner.",
+                "en": "Rules and payouts for symbols, combinations and features."
+              },
+              "source_ids": [
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-reel",
+              "term": {
+                "sv-SE": "Hjul · reel",
+                "en": "Reel"
+              },
+              "definition": {
+                "sv-SE": "Fysisk eller virtuell sekvens av symboler som visar vissa positioner.",
+                "en": "Physical or virtual sequence of symbols displaying selected positions."
+              },
+              "source_ids": [
+                "sl-fey",
+                "sl-lines"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-respin",
+              "term": {
+                "sv-SE": "Återspinn · respin",
+                "en": "Respin"
+              },
+              "definition": {
+                "sv-SE": "Ny slumpning av delar av spelbilden som en funktion.",
+                "en": "A repeat spin of selected parts of the display within a feature."
+              },
+              "source_ids": [
+                "sl-hold"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-rng",
+              "term": {
+                "sv-SE": "Slumptalsgenerator · RNG",
+                "en": "Random number generator · RNG"
+              },
+              "definition": {
+                "sv-SE": "Källa till slumpvärden som spelmotorn använder för att skapa utfall.",
+                "en": "Source of random values used by the game engine to generate outcomes."
+              },
+              "source_ids": [
+                "sl-sifs",
+                "sl-rng"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-rtp",
+              "term": {
+                "sv-SE": "Återbetalningsprocent · RTP",
+                "en": "Return to player · RTP"
+              },
+              "definition": {
+                "sv-SE": "Förväntad bruttoutbetalning som andel av satsad summa i modellen.",
+                "en": "Expected gross payout as a share of the amount staked under the model."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-scatter",
+              "term": {
+                "sv-SE": "Scatter · spridningssymbol",
+                "en": "Scatter"
+              },
+              "definition": {
+                "sv-SE": "Specialsymbol som kan betala eller utlösa funktion enligt egna villkor.",
+                "en": "Special symbol that may pay or trigger a feature under its own rules."
+              },
+              "source_ids": [
+                "sl-jackpot",
+                "sl-wilds"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-variance",
+              "term": {
+                "sv-SE": "Varians · variance",
+                "en": "Variance"
+              },
+              "definition": {
+                "sv-SE": "Genomsnittlig kvadrerad avvikelse från förväntat utfall.",
+                "en": "Mean squared deviation from the expected result."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-volatility",
+              "term": {
+                "sv-SE": "Volatilitet · volatility",
+                "en": "Volatility"
+              },
+              "definition": {
+                "sv-SE": "Mått eller etikett för hur mycket utfallet varierar.",
+                "en": "Measure or label indicating how dispersed outcomes are."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-ways",
+              "term": {
+                "sv-SE": "Vinstvägar · ways to win",
+                "en": "Ways to win"
+              },
+              "definition": {
+                "sv-SE": "Vinstlogik som utvärderar möjliga matchningar över flera hjul.",
+                "en": "Win logic evaluating possible matches across multiple reels."
+              },
+              "source_ids": [
+                "sl-ways"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-glossary-wild",
+              "term": {
+                "sv-SE": "Wild · vildsymbol",
+                "en": "Wild"
+              },
+              "definition": {
+                "sv-SE": "Kan ersätta specificerade andra symboler för att bilda vinster.",
+                "en": "Can substitute for specified other symbols to form wins."
+              },
+              "source_ids": [
+                "sl-lines",
+                "sl-jackpot"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-rtp",
+            "sl-lines"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-faq-section",
+      "title": {
+        "sv-SE": "Vanliga frågor om spelautomater",
+        "en": "Slot FAQs"
+      },
+      "description": {
+        "sv-SE": "Tillämpade svar om RTP, funktioner och demospel.",
+        "en": "Practical answers about RTP, features and demos."
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "id": "sl-faq",
+          "entries": [
+            {
+              "id": "sl-faq-rtp",
+              "question": {
+                "sv-SE": "Ger 96 % RTP tillbaka 96 kronor för varje hundralapp?",
+                "en": "Does 96% RTP return 96 for every 100 staked?"
+              },
+              "answer": {
+                "sv-SE": "Det är spelets teoretiska genomsnitt för angiven version och insatsbas. Det faktiska resultatet för en person kan vara betydligt lägre eller högre.",
+                "en": "That is the theoretical average for the specified version and wager basis. One person’s actual result can be substantially lower or higher."
+              },
+              "source_ids": [
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-faq-win",
+              "question": {
+                "sv-SE": "Kan en vinstanimation visas trots nettoförlust?",
+                "en": "Can a win animation accompany a net loss?"
+              },
+              "answer": {
+                "sv-SE": "En mekanik kan ge bruttoutbetalning som understiger den satsade summan. Spelomgångens nettotal är då negativt. Regler för vilka visuella effekter som får visas beror på marknad och spelversion.",
+                "en": "A mechanic can pay back less than the stake. The round’s net result is negative. Rules about permitted audiovisual effects depend on the market and game version."
+              },
+              "source_ids": [
+                "sl-sifs",
+                "sl-rtp",
+                "sl-rng"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-faq-versions",
+              "question": {
+                "sv-SE": "Kan två casinon visa olika RTP för samma speltitel?",
+                "en": "Can two casinos show different RTP for the same title?"
+              },
+              "answer": {
+                "sv-SE": "Ja, en leverantör kan ha flera konfigurationer. Den aktuella spelhjälpen är relevant vid konsumentjämförelsen.",
+                "en": "Yes, a supplier can offer multiple configurations. The current game help matters for consumer comparisons."
+              },
+              "source_ids": [
+                "sl-config",
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-faq-jackpot",
+              "question": {
+                "sv-SE": "Betyder en stor progressiv jackpott att den snart löser ut?",
+                "en": "Does a large progressive jackpot mean it will trigger soon?"
+              },
+              "answer": {
+                "sv-SE": "Beloppet ensamt visar inte träffchansen. Kvalificerande villkor och eventuella utlösningströsklar bestäms av den specifika produkten.",
+                "en": "The amount alone does not establish the hit probability. Qualifying conditions and any trigger threshold are product-specific."
+              },
+              "source_ids": [
+                "sl-jackpot",
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-faq-demo",
+              "question": {
+                "sv-SE": "Avslöjar ett demospel oddsen i den betalda versionen?",
+                "en": "Does a demo reveal the odds of the paid version?"
+              },
+              "answer": {
+                "sv-SE": "Ett fåtal demospinn kan inte visa teoretisk RTP eller tillförlitligt uppskatta sannolikheter. Vid en regeljämförelse behöver demots konfiguration identifieras.",
+                "en": "A few demo spins cannot reveal theoretical RTP or reliably establish probabilities. To compare rules, the demo configuration must be identified."
+              },
+              "source_ids": [
+                "uk-demo",
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-faq-bonus",
+              "question": {
+                "sv-SE": "Är Bonus Buy samma sak som ett välkomsterbjudande?",
+                "en": "Is Bonus Buy the same as a welcome offer?"
+              },
+              "answer": {
+                "sv-SE": "Bonus Buy beskriver en betald funktion i spelet. Välkomsterbjudanden är ett incitament från aktören och omfattas av svenska bonusregler där dessa gäller.",
+                "en": "Bonus Buy describes paid access to a game feature. Welcome offers are operator incentives subject to Swedish bonus rules where those apply."
+              },
+              "source_ids": [
+                "sl-buy-se",
+                "se-act",
+                "sl-bonus-law"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "sl-faq-reset",
+              "question": {
+                "sv-SE": "Måste spelet kompensera för mina tidigare förluster?",
+                "en": "Does the game have to compensate for past losses?"
+              },
+              "answer": {
+                "sv-SE": "En oberoende slumprunda saknar en regel som gör träff mer sannolik efter tidigare förluster. Läs dokumenterade villkor för eventuellt sparat funktionsläge eller jackpott.",
+                "en": "An independent random round has no rule making a hit more likely after past losses. Refer to documented conditions for any retained feature state or jackpot."
+              },
+              "source_ids": [
+                "sl-sifs",
+                "sl-rng",
+                "sl-rtp"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "sl-rtp",
+            "sl-sifs"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "sl-consumer",
+      "title": {
+        "sv-SE": "Risker och spelansvar",
+        "en": "Risks and safer gambling"
+      },
+      "description": {
+        "sv-SE": "Ekonomisk risk, svenska konsumentskydd och kontaktvägar för stöd.",
+        "en": "Financial risk, Swedish consumer safeguards and sources of support."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "sl-risk",
+          "text": {
+            "sv-SE": "Spelautomater kan ha högt tempo och varierande bruttoutbetalningar. Omgångar som ger några poäng eller en del av insatsen tillbaka kan ändå ge nettoförlust. Vid köpta funktioner kan pengarisken per aktivering bli betydligt större än för ett basspinn.",
+            "en": "Slots can run at a fast pace and produce widely varying gross payouts. Rounds that return some credits or part of a stake can still produce a net loss. Paid features can put substantially more money at risk per activation than a base spin."
+          },
+          "source_ids": [
+            "sl-rtp",
+            "sl-ways",
+            "sl-buy-se"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-demo",
+          "text": {
+            "sv-SE": "Demospel med virtuella poäng har ingen insats eller vinst i riktiga pengar. Ett demoresultat säger inget om nästa omgång. Vid jämförelse mellan lägen behöver regler, utbetalningstabell och, där det är relevant, spelkonfiguration stämma överens.",
+            "en": "A demo with virtual credits has no real-money stake or prize. A demo result tells you nothing about the next round. Comparisons between modes require matching rules, paytables and, where relevant, game configurations."
+          },
+          "source_ids": [
+            "uk-demo",
+            "sl-rtp",
+            "sl-ways",
+            "sl-buy-se"
+          ],
+          "evidence_status": "scope_limited"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-swe",
+          "text": {
+            "sv-SE": "Svensklicensierat onlinespel om pengar har 18-årsgräns. Licenshavaren ska registrera spelaren, erbjuda skydd som insättningsgränser och självavstängning samt vidta åtgärder vid tecken på överdrivet spelande. Insättningsgränser anges per dag, vecka och månad. En sänkning gäller omedelbart och en höjning får börja gälla tidigast efter 72 timmar. Spelregler och vinstmöjligheter ska vara lättillgängliga på svenska. Spelreklam ska vara måttfull och får inte riktas särskilt till personer under 18 år. Licens och webbadress kan kontrolleras i Spelinspektionens licensregister. Vid tvist kan konsumenten först klaga skriftligt hos spelbolaget och ta del av Konsumentverkets vägledning.",
+            "en": "Swedish-licensed real-money online gambling is restricted to people aged 18 or over. The licensee must register players, provide safeguards such as deposit limits and self-exclusion, and take action when signs of excessive gambling arise. Deposit limits are set by day, week and month. A decrease applies immediately and an increase can take effect only after at least 72 hours. Rules and opportunities to win must be readily available in Swedish. Gambling advertising must be moderate and cannot be directed specifically at people under 18. The Swedish Gambling Authority’s register lists licences and websites. In a dispute, consumers can first complain in writing to the operator and consult the Swedish Consumer Agency’s guidance."
+          },
+          "source_ids": [
+            "se-act",
+            "se-register",
+            "se-ordinance",
+            "se-responsibility",
+            "se-kov"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "sl-support",
+          "text": {
+            "sv-SE": "Spelpaus stänger av dig från spel som kräver registrering hos aktörer med svensk licens. Stödlinjen ger kostnadsfritt och anonymt stöd för spelare och närstående på 020‑81 91 00 och via chatt.",
+            "en": "Spelpaus lets you self-exclude from gambling that requires registration with Swedish-licensed operators. Stödlinjen offers free, anonymous support to players and people close to them via chat and by phone on 020‑81 91 00."
+          },
+          "source_ids": [
+            "se-spelpaus",
+            "se-support"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    }
+  ],
+  "mathematical_references": [
+    {
+      "id": "sl-rtp-model-model-a-rtp",
+      "value": 96.0,
+      "metric": "theoretical_rtp_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "model_a_rtp",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-rtp-model-model-a-hit-frequency",
+      "value": 50.0,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "model_a_hit_frequency",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-rtp-model-model-a-variance",
+      "value": 0.9216,
+      "metric": "variance_stake_units_squared",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "model_a_variance",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-rtp-model-model-b-rtp",
+      "value": 96.0,
+      "metric": "theoretical_rtp_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "model_b_rtp",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-rtp-model-model-b-hit-frequency",
+      "value": 50.0,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "model_b_hit_frequency",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-rtp-model-model-b-variance",
+      "value": 1.9584,
+      "metric": "variance_stake_units_squared",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "model_b_variance",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-rtp-model-house-edge",
+      "value": 4.0,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+          "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+        }
+      },
+      "basis": "house_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "model_id": "sl-rtp-model",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-ways-model-maximum-ways",
+      "value": 117649,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Dokumenterad Megaways-modell i Ted Megaways med sex hjul och upp till sju positioner per hjul.",
+          "en": "Documented Megaways model in Ted Megaways with six reels and up to seven positions per reel."
+        }
+      },
+      "basis": "maximum_ways",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "sl-ways-rules"
+      ],
+      "model_id": "sl-ways-model",
+      "evidence_status": "recalculated"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sl-fey",
+      "publisher": "SFO Museum",
+      "title": "Games of Chance: Gambling Devices of the Mechanical Age",
+      "url": "https://www.sfomuseum.org/exhibitions/games-chance-gambling-devices-mechanical-age/gallery",
+      "type": "museum",
+      "scope": {
+        "sv-SE": "Förhistoria, tidiga mekaniska apparater och Liberty Bell.",
+        "en": "Precursors, early mechanical devices and the Liberty Bell."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-fey-state",
+      "publisher": "California Office of Historic Preservation",
+      "title": "Site of Invention of the Three-Reel Bell Slot Machine",
+      "url": "https://ohp.parks.ca.gov/ListedResources/Detail/937",
+      "type": "history",
+      "scope": {
+        "sv-SE": "Feys konstruktion och platsen för arbetet.",
+        "en": "Fey’s invention and the site of his work."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-bally",
+      "publisher": "Museum of the Game",
+      "title": "Money Honey",
+      "url": "https://www.arcade-museum.com/Slot-Machine/money-honey",
+      "type": "museum",
+      "scope": {
+        "sv-SE": "Ballys spelautomat från 1960-talet.",
+        "en": "Bally’s 1960s slot machine."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-video",
+      "publisher": "Nevada Magazine / Travel Nevada",
+      "title": "The evolution of the slot machine",
+      "url": "https://travelnevada.com/wp-content/uploads/2025/04/Jan-Feb-2000.pdf#page=22",
+      "type": "industry_history",
+      "scope": {
+        "sv-SE": "Fortune Coin som tidigt videoexempel.",
+        "en": "Fortune Coin as an early video example."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-online",
+      "publisher": "Williams & Wood / University of Lethbridge",
+      "title": "Internet Gambling: A Comprehensive Review and Synthesis of the Literature",
+      "url": "https://opus.uleth.ca/bitstream/handle/10133/432/2007-InternetReview-OPGRC.pdf",
+      "type": "research",
+      "scope": {
+        "sv-SE": "Internetspelens utveckling under 1990-talet.",
+        "en": "Development of internet gambling in the 1990s."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-sifs",
+      "publisher": "Spelinspektionen",
+      "title": "SIFS 2022:3 – tekniska krav samt ackreditering",
+      "url": "https://www.spelinspektionen.se/lagar-regler/foreskrifter/sifs-20223/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Tekniska krav och vägledning om kontroll, certifiering och RNG.",
+        "en": "Technical requirements and guidance on testing, certification and RNGs."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-rng",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 7: Generation of random outcomes",
+      "url": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Slumpvärden, utfall och gränsdragning mot kompensationsstyrning. Brittiskt tillämpningsområde.",
+        "en": "Random values, outcomes and restrictions on compensation. British scope."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-rtp",
+      "publisher": "UK Gambling Commission",
+      "title": "Live return to player performance monitoring of games of chance",
+      "url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/live-return-to-player-performance-monitoring-of-games-of-chance",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Teoretisk och observerad RTP, volatilitet och separat jackpotuppföljning.",
+        "en": "Theoretical and observed RTP, volatility and separate jackpot monitoring."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-lines",
+      "publisher": "Pragmatic Play",
+      "title": "Fire Hot 20 – Game Rules",
+      "url": "https://cdn-sp.kertn.net/assets/cms/App_Data/20e8c524-e223-48de-9382-7401c87cd065/PDFs/GameRules/Pragmatic120/GameRulesEN/Game-overview-Fire-Hot-20.pdf",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Operatörspublicerad spelhjälp för fasta linjer och exempel på teoretisk RTP.",
+        "en": "Operator-hosted game help for fixed paylines and an example of theoretical RTP."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-config",
+      "publisher": "Pragmatic Play / PublicWin",
+      "title": "Gates of Olympus – reguli de joc",
+      "url": "https://publicwin.ro/file/casino/prGatesofOlympus_ro.pdf#page=2",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Samma speltitel dokumenterad med alternativa teoretiska RTP-värden. Exemplet är rumänskt.",
+        "en": "The same game title documented with alternate theoretical RTP values. This example is Romanian."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "index_or_reference_verified"
+    },
+    {
+      "id": "sl-ways",
+      "publisher": "Big Time Gaming",
+      "title": "Christmas Bonanza",
+      "url": "https://www.bigtimegaming.com/games/christmas-bonanza/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Megaways, antal symbolpositioner, Bonus Buy som studiomekanik.",
+        "en": "Megaways, symbol positions and Bonus Buy as a game mechanic."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-ways-rules",
+      "publisher": "White Hat Studios",
+      "title": "Ted Megaways – Game Rules",
+      "url": "https://pagamehelpfiles.whitehatstudios.com/Files/pdfs/WHS_TedMegaways.pdf#page=1",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Ett licensierat Megaways-exempel med sju positioner på vart och ett av sex hjul.",
+        "en": "A licensed Megaways example with seven positions on each of six reels."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "index_or_reference_verified"
+    },
+    {
+      "id": "sl-expand",
+      "publisher": "Pragmatic Play",
+      "title": "Excalibur Unleashed – Game Overview",
+      "url": "https://client.pragmaticplay.com/wp-content/uploads/2023/04/Excalibur-Unleashed.pdf#page=5",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Spelregler med ett dokumenterat exempel på Expanding Wild.",
+        "en": "Game rules with a documented example of an Expanding Wild."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "index_or_reference_verified"
+    },
+    {
+      "id": "sl-cluster",
+      "publisher": "NetEnt / Evolution",
+      "title": "Aloha! Cluster Pays",
+      "url": "https://games.evolution.com/slots/aloha-cluster-pays/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Dokumenterat exempel på klustervinster.",
+        "en": "Documented example of cluster wins."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-cascade",
+      "publisher": "NetEnt / Evolution",
+      "title": "Gonzo’s Quest",
+      "url": "https://games.evolution.com/slots/gonzos-quest/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Avalanche-funktion och multiplikatorer.",
+        "en": "Avalanche feature and multipliers."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-jackpot",
+      "publisher": "NetEnt / Evolution",
+      "title": "Mega Fortune",
+      "url": "https://games.evolution.com/slots/mega-fortune/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Jackpott, scatter och vilda symboler i en dokumenterad produkt.",
+        "en": "Jackpot, scatters and wilds in a documented product."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-jackpot-rules",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 9: Progressive jackpot systems",
+      "url": "https://www.gamblingcommission.gov.uk/strategy/remote-gambling-and-software-technical-standards/rts-9-progressive-jackpot-systems",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Separata jackpotvillkor, seed, kvalifikation och länkning. Brittiskt tillämpningsområde.",
+        "en": "Separate jackpot terms, seed, qualification and linking. British scope."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-hold",
+      "publisher": "Pragmatic Play",
+      "title": "Joker’s Jewels Hold & Spin",
+      "url": "https://www.pragmaticplay.com/en/news/pragmatic-play-pairs-money-symbols-and-respins-in-jokers-jewels-hold-spin/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Spelspecifikt exempel på låsta symboler, respins och omstart av räknare.",
+        "en": "Game-specific example of held symbols, respins and counter resets."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-wilds",
+      "publisher": "NetEnt / Evolution",
+      "title": "Golden Wheels of Egypt",
+      "url": "https://games.evolution.com/slots/golden-wheels-of-egypt/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Exempel på vilda symbolers specialfunktioner under Free Spins.",
+        "en": "An example of special wild behaviour during Free Spins."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-buy-se",
+      "publisher": "Vera&John",
+      "title": "Bonusköp på direkten",
+      "url": "https://verajohn.se/casino/feature-buy",
+      "type": "operator",
+      "scope": {
+        "sv-SE": "Svenskt exempel på att en operatör beskriver funktionen. Bekräftar inte ett visst spel eller ett myndighetsbeslut.",
+        "en": "Swedish example of an operator describing the feature. Does not verify a specific game or a regulatory decision."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "sl-bonus-law",
+      "publisher": "Spelinspektionen",
+      "title": "Frågor & svar för aktörer",
+      "url": "https://www.spelinspektionen.se/licens-o-tillstand/fragor-och-svar-for-aktorer/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Myndighetens vägledning om bonusbegreppet.",
+        "en": "Regulator’s guidance on the statutory concept of bonus."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-act",
+      "publisher": "Sveriges riksdag",
+      "title": "Spellag (2018:1138)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "Licens, registrering, åldersgräns, spelansvar och marknadsföring.",
+        "en": "Licensing, registration, age limits, gambling safeguards and marketing."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-register",
+      "publisher": "Spelinspektionen",
+      "title": "Licensregistret",
+      "url": "https://www2.spelinspektionen.se/licens-o-tillstand/licensregister/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Kontroll av svenska licenser och webbplatser.",
+        "en": "Checking Swedish licences and websites."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-ordinance",
+      "publisher": "Sveriges riksdag",
+      "title": "Spelförordning (2018:1475)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spelforordning-20181475_sfs-2018-1475/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "11 kap. 3 §, tidsperioder och ändring av insättningsgränser.",
+        "en": "Chapter 11, section 3: periods and changes for deposit limits."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-responsibility",
+      "publisher": "Spelinspektionen",
+      "title": "Spelansvar",
+      "url": "https://www.spelinspektionen.se/spelare/spelansvar/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Omsorgsplikt, gränser och konsumentskydd.",
+        "en": "Duty of care, limits and consumer protection."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-kov",
+      "publisher": "Konsumentverket",
+      "title": "Spel om pengar och problem med spelbolag",
+      "url": "https://www.konsumentverket.se/varor-och-tjanster/onlinespel-och-problem-med-spelbolag/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Måttfull marknadsföring och konsumentvägledning vid tvister.",
+        "en": "Moderate marketing and consumer guidance for disputes."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-spelpaus",
+      "publisher": "Spelinspektionen",
+      "title": "Så här fungerar Spelpaus",
+      "url": "https://www.spelpaus.se/sa-har-fungerar-det/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Nationell självavstängning och dess omfattning.",
+        "en": "National self-exclusion and its scope."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-support",
+      "publisher": "Stödlinjen",
+      "title": "Stödlinjen för spelare och anhöriga",
+      "url": "https://stodlinjen.se/",
+      "type": "support",
+      "scope": {
+        "sv-SE": "Kostnadsfritt och anonymt stöd via telefon och chatt.",
+        "en": "Free, anonymous support by phone and chat."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "uk-demo",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 6: Result determination for play-for-free games",
+      "url": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Brittisk teknisk referens för jämförbarhet inom föreskriftens tillämpningsområde.",
+        "en": "British technical reference on comparability within the scope of the standard."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    }
+  ],
+  "calculation_models": [
+    {
+      "id": "sl-rtp-model",
+      "title": {
+        "sv-SE": "RTP, träfffrekvens och exempel på varians",
+        "en": "RTP, hit frequency and an illustration of variance"
+      },
+      "model": {
+        "sv-SE": "Två hypotetiska modeller med insats 1 och bruttoutbetalning X i insatsenheter.",
+        "en": "Two hypothetical models with a unit stake and gross payout X in stake units."
+      },
+      "method": {
+        "sv-SE": "A: E[X] = 0,50 × 1,92 = 0,96. B: E[X] = 0,40 × 1,20 + 0,10 × 4,80 = 0,96. Träff definieras som X > 0. Varians beräknas som E[X²] − E[X]² och är densamma för brutto och netto när insatsen är konstant.",
+        "en": "A: E[X] = 0.50 × 1.92 = 0.96. B: E[X] = 0.40 × 1.20 + 0.10 × 4.80 = 0.96. A hit means X > 0. Variance is E[X²] − E[X]² and is the same for gross and net results when the stake is fixed."
+      },
+      "values": {
+        "model_a": {
+          "rtp": 0.96,
+          "hit_frequency": 0.5,
+          "variance": 0.9216
+        },
+        "model_b": {
+          "rtp": 0.96,
+          "hit_frequency": 0.5,
+          "variance": 1.9584
+        },
+        "house_edge": 0.04
+      },
+      "source_ids": [
+        "sl-rtp"
+      ],
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "sl-ways-model",
+      "title": {
+        "sv-SE": "Maximalt antal vinstvägar i exemplet",
+        "en": "Maximum ways in the example"
+      },
+      "model": {
+        "sv-SE": "Dokumenterad Megaways-modell i Ted Megaways med sex hjul och upp till sju positioner per hjul.",
+        "en": "Documented Megaways model in Ted Megaways with six reels and up to seven positions per reel."
+      },
+      "method": {
+        "sv-SE": "Vid sju positioner på vart och ett av sex hjul ger produkten 7⁶ = 117 649. Detta är ett antal positionskombinationer och används inte som en skattning av träfffrekvensen.",
+        "en": "With seven positions on each of six reels, the product is 7⁶ = 117,649. This is a count of position combinations and is not an estimate of hit frequency."
+      },
+      "values": {
+        "maximum_ways": 117649
+      },
+      "source_ids": [
+        "sl-ways-rules"
+      ],
+      "evidence_status": "recalculated"
+    }
+  ]
+}

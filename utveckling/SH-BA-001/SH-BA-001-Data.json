@@ -1,0 +1,2266 @@
+{
+  "schema_version": "1.0.0",
+  "research_id": "SH-BA-001",
+  "project": "Spelhörnan",
+  "checked_on": "2026-12-11",
+  "timezone": "Europe/Stockholm",
+  "locales": [
+    "sv-SE",
+    "en"
+  ],
+  "title": {
+    "sv-SE": "Baccarat",
+    "en": "Baccarat"
+  },
+  "summary": {
+    "sv-SE": "Regler, varianter och kontrollerade sannolikheter för baccarat med särskild tonvikt på Punto Banco.",
+    "en": "Rules, variants and checked probabilities for baccarat, with a focus on Punto Banco."
+  },
+  "method_notes": [
+    {
+      "id": "ba-note-rule",
+      "text": {
+        "sv-SE": "Siffrorna avser angivna, reproducerbara modeller. Provisionsavrundning, sko som redan delats ur och bordsundantag ingår inte.",
+        "en": "Figures cover the stated reproducible models. Commission rounding, a partially dealt shoe and individual table exceptions are outside the model."
+      }
+    },
+    {
+      "id": "ba-note-origins",
+      "text": {
+        "sv-SE": "Äldre ursprungsberättelser och exakta introduktionsår är osäkra.",
+        "en": "Early origin stories and exact introduction years are uncertain."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "ba-overview",
+      "title": {
+        "sv-SE": "Vad är baccarat?",
+        "en": "What is baccarat?"
+      },
+      "description": {
+        "sv-SE": "I den vanligaste kasinomodellen jämförs två automatiskt dragna händer.",
+        "en": "In the common casino model, two hands are drawn under automatic rules and compared."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ba-main",
+          "text": {
+            "sv-SE": "Baccarat är en familj av kortspel där en hand bedöms efter sin sista siffra och nio är högsta möjliga poäng. Vid Punto Banco kan deltagaren satsa på Player, Banker eller Tie. Player och Banker är namn på två händer. En person kan satsa på endera handen utan att själv spela ut den.",
+            "en": "Baccarat is a family of card games in which the units digit determines a hand’s score and nine is the highest total. In Punto Banco, participants can bet on Player, Banker or Tie. Player and Banker are the names of two hands. A participant can bet on either hand without playing the cards."
+          },
+          "source_ids": [
+            "ba-traditional",
+            "ba-reg",
+            "ba-help"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-digital-live",
+          "text": {
+            "sv-SE": "I digital baccarat skapar spelets programvara kortutfallen enligt den implementerade modellen. Vid ett livebord delas fysiska kort av en givare som sänds på video och insatser registreras digitalt. Bord kan skilja sig i kortlekar, kortbyte, avgifter, utbetalningar och sidospel.",
+            "en": "In digital baccarat, game software generates card outcomes under the implemented model. At a live table, a dealer draws physical cards on video and bets are registered electronically. Tables can differ in deck count, shoe changes, charges, payouts and side bets."
+          },
+          "source_ids": [
+            "ba-help",
+            "ba-speed",
+            "ba-reg"
+          ],
+          "evidence_status": "variable"
+        }
+      ]
+    },
+    {
+      "id": "ba-history-section",
+      "title": {
+        "sv-SE": "Baccarats historia",
+        "en": "The history of baccarat"
+      },
+      "description": {
+        "sv-SE": "Källorna skiljer på belagda spelformer och äldre berättelser om ursprunget.",
+        "en": "The sources distinguish documented forms of play from older origin stories."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ba-origins",
+          "text": {
+            "sv-SE": "Baccarat är dokumenterat i Frankrike under 1800-talet. Baccarat Banque och Chemin de Fer utvecklades som skilda modeller med deltagarbank och egna dragregler. Berättelser om medeltida upphov eller en namngiven italiensk uppfinnare saknar tillräckligt historiskt stöd. Källorna skiljer sig i bedömningen av äldre föregångare och exakt introduktion.",
+            "en": "Baccarat is documented in 19th-century France. Baccarat Banque and Chemin de Fer developed as distinct models with a participant acting as banker and their own drawing rules. Stories about medieval origins or a named Italian inventor lack sufficient historical support. Sources differ on earlier predecessors and the precise date of introduction."
+          },
+          "source_ids": [
+            "ba-history",
+            "ba-traditional"
+          ],
+          "evidence_status": "uncertain"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-modern",
+          "text": {
+            "sv-SE": "Punto Banco blev ett kasinospel där huset står för banken och fasta regler avgör dragningen. Modellen kom senare i olika bordsformat, däribland minibaccarat, och används i många digitala och streamade spel.",
+            "en": "Punto Banco became a casino game in which the house banks the game and fixed rules determine drawing. It later appeared in different table formats, including minibaccarat, and is used in many digital and streamed games."
+          },
+          "source_ids": [
+            "ba-history",
+            "ba-traditional",
+            "ba-help"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ba-rules",
+      "title": {
+        "sv-SE": "Spelregler i Punto Banco",
+        "en": "Punto Banco rules"
+      },
+      "description": {
+        "sv-SE": "Poäng, dragning och avräkning för en vanlig standardmodell.",
+        "en": "Scoring, drawing and settlement for a standard model."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ba-valuation",
+          "text": {
+            "sv-SE": "Ess är värt ett, korten 2–9 har sitt tryckta värde och 10, knekt, dam och kung är värda noll. Lägg ihop korten och behåll entalssiffran. En 7:a och en 8:a ger 15, alltså fem poäng. Båda händer får två kort. Om endera har åtta eller nio på två kort är det en natural och båda stannar direkt.",
+            "en": "An ace counts as one, cards 2–9 count at face value, and tens and face cards count as zero. Add the values and retain the units digit. A seven and an eight add to 15, giving a score of five. Each hand starts with two cards. If either initial hand has eight or nine, it is a natural and both hands immediately stand."
+          },
+          "source_ids": [
+            "ba-reg",
+            "ba-help",
+            "ba-traditional"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-player-draw",
+          "text": {
+            "sv-SE": "Utan natural drar Player vid 0–5 och stannar vid 6–7. Om Player stannar drar Banker vid 0–5 och stannar vid 6–7. Om Player drar styr Bankers första två kort och värdet på Players tredje kort. Tabellen avser det enskilda kortets värde.",
+            "en": "Without a natural, Player draws on 0–5 and stands on 6–7. If Player stands, Banker draws on 0–5 and stands on 6–7. If Player draws, Banker’s initial total and the value of Player’s third card determine what happens. The table uses the value of that individual card."
+          },
+          "source_ids": [
+            "ba-help",
+            "ba-reg"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "table",
+          "id": "ba-third-card",
+          "heading": {
+            "sv-SE": "Bankers regel om Player har dragit tredje kortet",
+            "en": "Banker’s rule when Player draws a third card"
+          },
+          "columns": [
+            {
+              "sv-SE": "Bankers tvåkortspoäng",
+              "en": "Banker two-card total"
+            },
+            {
+              "sv-SE": "Banker drar när Players tredje kort är",
+              "en": "Banker draws when Player’s third card is"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ba-third-card-b0-2",
+              "cells": [
+                {
+                  "sv-SE": "0–2",
+                  "en": "0–2"
+                },
+                {
+                  "sv-SE": "Alla värden 0–9.",
+                  "en": "Any value from 0 to 9."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-third-card-b3",
+              "cells": [
+                {
+                  "sv-SE": "3",
+                  "en": "3"
+                },
+                {
+                  "sv-SE": "Alla värden utom 8.",
+                  "en": "Any value except 8."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-third-card-b4",
+              "cells": [
+                {
+                  "sv-SE": "4",
+                  "en": "4"
+                },
+                {
+                  "sv-SE": "2–7.",
+                  "en": "2–7."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-third-card-b5",
+              "cells": [
+                {
+                  "sv-SE": "5",
+                  "en": "5"
+                },
+                {
+                  "sv-SE": "4–7.",
+                  "en": "4–7."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-third-card-b6",
+              "cells": [
+                {
+                  "sv-SE": "6",
+                  "en": "6"
+                },
+                {
+                  "sv-SE": "6–7.",
+                  "en": "6–7."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-third-card-b7",
+              "cells": [
+                {
+                  "sv-SE": "7",
+                  "en": "7"
+                },
+                {
+                  "sv-SE": "Banker stannar alltid.",
+                  "en": "Banker always stands."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ba-help",
+            "ba-reg"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-settlement",
+          "text": {
+            "sv-SE": "Högsta slutpoäng vinner. Lika poäng ger Tie och återbetalar normalt Player- och Banker-insatserna. I provisionsmodellen betalar Player 1:1, Banker normalt 0,95:1 efter 5 % provision, och Tie ofta 8:1. Varianter med 9:1 förekommer. Alla kvoter avser nettovinst. När en insats vinner får deltagaren även tillbaka insatsen.",
+            "en": "The higher final total wins. Equal scores produce a Tie, normally returning Player and Banker stakes. In the commission model, Player pays 1:1, Banker normally pays 0.95:1 after a 5% commission, and Tie often pays 8:1. Versions paying 9:1 also exist. All ratios are net profit. A winning bet also returns the stake."
+          },
+          "source_ids": [
+            "ba-help",
+            "ba-reg",
+            "ba-math"
+          ],
+          "evidence_status": "variable"
+        }
+      ]
+    },
+    {
+      "id": "ba-variants",
+      "title": {
+        "sv-SE": "Baccaratvarianter",
+        "en": "Baccarat variants"
+      },
+      "description": {
+        "sv-SE": "Jämför bankens roll, beslut om tredje kortet och hur avräkningen kan skilja sig.",
+        "en": "Compare who holds the bank, who makes drawing decisions, and how settlement can differ."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "ba-variant-table",
+          "heading": {
+            "sv-SE": "Regelmodeller och bordsformat",
+            "en": "Rulesets and table formats"
+          },
+          "columns": [
+            {
+              "sv-SE": "Variant",
+              "en": "Variant"
+            },
+            {
+              "sv-SE": "Kännetecken och avräkning",
+              "en": "Features and settlement"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ba-variant-table-punto",
+              "cells": [
+                {
+                  "sv-SE": "Punto Banco",
+                  "en": "Punto Banco"
+                },
+                {
+                  "sv-SE": "Huset håller banken. Player och Banker följer automatisk dragtabell. Huvudinsatserna avräknas enligt bordets utbetalningar.",
+                  "en": "The house banks the game. Player and Banker follow a fixed drawing table. Main bets settle under the table paytable."
+                }
+              ],
+              "source_ids": [
+                "ba-traditional",
+                "ba-reg",
+                "ba-help"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-variant-table-chemin",
+              "cells": [
+                {
+                  "sv-SE": "Chemin de Fer",
+                  "en": "Chemin de Fer"
+                },
+                {
+                  "sv-SE": "En deltagare bankar i omgångar och andra satsar mot banken. En aktiv deltagare och bankiren kan ha dragbeslut enligt varianten. Betalning sker mot banken och avgift kan tillkomma enligt bordet.",
+                  "en": "A participant holds the bank in turns and others bet against it. An active participant and the banker may make drawing decisions under the rules. Bets settle against the bank and table charges may apply."
+                }
+              ],
+              "source_ids": [
+                "ba-traditional",
+                "ba-history"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-variant-table-banque",
+              "cells": [
+                {
+                  "sv-SE": "Baccarat Banque",
+                  "en": "Baccarat Banque"
+                },
+                {
+                  "sv-SE": "En mer varaktig deltagarbank, vanligtvis mot två spelarhänder vid samma bord. Handhavande, dragbeslut och avgifter följer bordets regler.",
+                  "en": "A more persistent participant bank, usually facing two player hands at the same table. Dealing, drawing decisions and fees follow the table’s rules."
+                }
+              ],
+              "source_ids": [
+                "ba-traditional",
+                "ba-history"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-variant-table-mini",
+              "cells": [
+                {
+                  "sv-SE": "Mini Baccarat",
+                  "en": "Mini Baccarat"
+                },
+                {
+                  "sv-SE": "Punto Banco i mindre bordsformat. Givaren hanterar normalt korten. Samma poängprincip kan kombineras med provision eller andra regler.",
+                  "en": "Punto Banco on a smaller table. The dealer normally handles the cards. The same scoring can be paired with commission or alternative rules."
+                }
+              ],
+              "source_ids": [
+                "ba-reg",
+                "ba-help"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-variant-table-nocomm",
+              "cells": [
+                {
+                  "sv-SE": "No Commission Baccarat",
+                  "en": "No Commission Baccarat"
+                },
+                {
+                  "sv-SE": "Ofta 1:1 på Banker, med en särskild avräkning för vissa vinster. Exempel är halv vinst vid Banker-sexa eller push vid vinnande trekortssjua i EZ Baccarat.",
+                  "en": "Banker often pays 1:1, with modified settlement for specified wins. Examples are half-pay on a Banker six, and a push on a winning three-card seven in EZ Baccarat."
+                }
+              ],
+              "source_ids": [
+                "ba-nocomm",
+                "ba-help",
+                "ba-ez"
+              ],
+              "evidence_status": "variable"
+            },
+            {
+              "id": "ba-variant-table-speed",
+              "cells": [
+                {
+                  "sv-SE": "Speed Baccarat",
+                  "en": "Speed Baccarat"
+                },
+                {
+                  "sv-SE": "Tidsformat. Evolution dokumenterar cirka 27 sekunder per omgång för sin variant. Kortdragning och avräkning följer den valda spelmodellen.",
+                  "en": "A faster table format. Evolution documents about 27 seconds per round for its version. Drawing and settlement follow the selected ruleset."
+                }
+              ],
+              "source_ids": [
+                "ba-speed",
+                "ba-help"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-variant-table-live",
+              "cells": [
+                {
+                  "sv-SE": "Live Baccarat",
+                  "en": "Live Baccarat"
+                },
+                {
+                  "sv-SE": "Fysisk givare och digitalt gränssnitt. Ofta Punto Banco, med produktspecifika sidospel och villkor.",
+                  "en": "A physical dealer and a digital interface. Often Punto Banco, with product-specific optional wagers and terms."
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-speed"
+              ],
+              "evidence_status": "variable"
+            }
+          ],
+          "source_ids": [
+            "ba-traditional",
+            "ba-reg",
+            "ba-help"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ba-mathematics",
+      "title": {
+        "sv-SE": "Sannolikhet, provision och husets fördel",
+        "en": "Probability, commission and house edge"
+      },
+      "description": {
+        "sv-SE": "Siffrorna gäller en full sko med åtta lekar och de angivna utbetalningarna.",
+        "en": "Figures assume a full eight-deck shoe and the stated payouts."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ba-model",
+          "text": {
+            "sv-SE": "Med 416 kort före given och dragning utan återläggning ger modellen ungefär 45,86 % Banker-vinster, 44,62 % Player-vinster och 9,52 % oavgjorda. Beräkningen omfattar det första slumpmässiga spelet ur en full sko och tar med oavgjorda även när en insats då återgår. Husets fördel är förväntad nettoförlust per insatsenhet. Vid andra antal kortlekar, annan sammansättning eller andra utbetalningar kan värdena ändras.",
+            "en": "With 416 cards before the deal and drawing without replacement, the model gives about 45.86% Banker wins, 44.62% Player wins and 9.52% ties. The calculation covers the first random coup from a full shoe and includes ties even when a wager then pushes. House edge is expected net loss per unit wagered. Other deck counts, compositions or payouts can change the figures."
+          },
+          "source_ids": [
+            "ba-math",
+            "ba-help"
+          ],
+          "evidence_status": "recalculated"
+        },
+        {
+          "type": "table",
+          "id": "ba-edges",
+          "heading": {
+            "sv-SE": "Husets fördel per huvudinsats",
+            "en": "House edge by main wager"
+          },
+          "columns": [
+            {
+              "sv-SE": "Regelmodell",
+              "en": "Ruleset"
+            },
+            {
+              "sv-SE": "Nettovinst vid träff",
+              "en": "Net win when paid"
+            },
+            {
+              "sv-SE": "Husets fördel",
+              "en": "House edge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ba-edges-banker",
+              "cells": [
+                {
+                  "sv-SE": "Banker med 5 % provision",
+                  "en": "Banker with 5% commission"
+                },
+                {
+                  "sv-SE": "0,95:1",
+                  "en": "0.95:1"
+                },
+                {
+                  "sv-SE": "1,06 %",
+                  "en": "1.06%"
+                }
+              ],
+              "source_ids": [
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-edges-player",
+              "cells": [
+                {
+                  "sv-SE": "Player",
+                  "en": "Player"
+                },
+                {
+                  "sv-SE": "1:1",
+                  "en": "1:1"
+                },
+                {
+                  "sv-SE": "1,24 %",
+                  "en": "1.24%"
+                }
+              ],
+              "source_ids": [
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-edges-tie8",
+              "cells": [
+                {
+                  "sv-SE": "Tie",
+                  "en": "Tie"
+                },
+                {
+                  "sv-SE": "8:1",
+                  "en": "8:1"
+                },
+                {
+                  "sv-SE": "14,36 %",
+                  "en": "14.36%"
+                }
+              ],
+              "source_ids": [
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-edges-tie9",
+              "cells": [
+                {
+                  "sv-SE": "Tie, alternativ modell",
+                  "en": "Tie, alternate model"
+                },
+                {
+                  "sv-SE": "9:1",
+                  "en": "9:1"
+                },
+                {
+                  "sv-SE": "4,84 %",
+                  "en": "4.84%"
+                }
+              ],
+              "source_ids": [
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-edges-banker-six",
+              "cells": [
+                {
+                  "sv-SE": "Banker utan provision, halv vinst på sexa",
+                  "en": "No-commission Banker, half-pay on six"
+                },
+                {
+                  "sv-SE": "Normalt 1:1, 0,5:1 på vinnande sexa.",
+                  "en": "Normally 1:1, 0.5:1 on a winning six."
+                },
+                {
+                  "sv-SE": "1,46 %",
+                  "en": "1.46%"
+                }
+              ],
+              "source_ids": [
+                "ba-nocomm",
+                "ba-help",
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-edges-banker-ez",
+              "cells": [
+                {
+                  "sv-SE": "Banker i EZ Baccarat",
+                  "en": "Banker in EZ Baccarat"
+                },
+                {
+                  "sv-SE": "1:1, men push på vinnande trekortssjua.",
+                  "en": "1:1, with a push on a winning three-card seven."
+                },
+                {
+                  "sv-SE": "1,02 %",
+                  "en": "1.02%"
+                }
+              ],
+              "source_ids": [
+                "ba-ez"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ba-math",
+            "ba-ez"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-variance",
+          "text": {
+            "sv-SE": "Långtidsvärdet beskriver ett statistiskt genomsnitt under en regelmodell. En spelomgång har ett fåtal möjliga avräkningar och en kort spelperiod kan ge netto åt båda håll. Lägre utbetalning på vissa vinnande händer kan höja den förväntade kostnaden även när den ordinarie provisionen tas bort.",
+            "en": "The long-run figure describes a statistical average under a ruleset. An individual coup has a small set of possible settlements, and a short session can end positive or negative. Reduced payouts on selected winning hands can increase expected cost even when the ordinary commission is removed."
+          },
+          "source_ids": [
+            "ba-math",
+            "ba-ez",
+            "ba-nocomm"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ba-side-bets",
+      "title": {
+        "sv-SE": "Sidospel i baccarat",
+        "en": "Baccarat side bets"
+      },
+      "description": {
+        "sv-SE": "Sidospel har egna träffvillkor, utbetalningar och ekonomiska risker.",
+        "en": "Side bets have their own winning conditions, payouts and financial risks."
+      },
+      "blocks": [
+        {
+          "type": "table",
+          "id": "ba-side-table",
+          "heading": {
+            "sv-SE": "Exempel med åtta lekar",
+            "en": "Examples with eight decks"
+          },
+          "columns": [
+            {
+              "sv-SE": "Sidospel",
+              "en": "Side bet"
+            },
+            {
+              "sv-SE": "Träffvillkor i granskad modell",
+              "en": "Winning condition in the model reviewed"
+            },
+            {
+              "sv-SE": "Nettoutbetalning",
+              "en": "Net payout"
+            },
+            {
+              "sv-SE": "Husets fördel",
+              "en": "House edge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "ba-side-table-player-pair",
+              "cells": [
+                {
+                  "sv-SE": "Player Pair",
+                  "en": "Player Pair"
+                },
+                {
+                  "sv-SE": "Players två första kort har samma valör.",
+                  "en": "Player’s initial two cards share a rank."
+                },
+                {
+                  "sv-SE": "11:1",
+                  "en": "11:1"
+                },
+                {
+                  "sv-SE": "10,36 %",
+                  "en": "10.36%"
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-side-table-banker-pair",
+              "cells": [
+                {
+                  "sv-SE": "Banker Pair",
+                  "en": "Banker Pair"
+                },
+                {
+                  "sv-SE": "Bankers två första kort har samma valör.",
+                  "en": "Banker’s initial two cards share a rank."
+                },
+                {
+                  "sv-SE": "11:1",
+                  "en": "11:1"
+                },
+                {
+                  "sv-SE": "10,36 %",
+                  "en": "10.36%"
+                }
+              ],
+              "source_ids": [
+                "ba-help",
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-side-table-perfect",
+              "cells": [
+                {
+                  "sv-SE": "Perfect Pair",
+                  "en": "Perfect Pair"
+                },
+                {
+                  "sv-SE": "Minst en av de två händerna börjar med en exakt kopia i valör och färg. Den granskade tabellen betalar lika även om båda har en sådan träff.",
+                  "en": "At least one hand begins with two cards identical in rank and suit. The paytable reviewed pays the same when both hands qualify."
+                },
+                {
+                  "sv-SE": "25:1",
+                  "en": "25:1"
+                },
+                {
+                  "sv-SE": "13,03 %",
+                  "en": "13.03%"
+                }
+              ],
+              "source_ids": [
+                "ba-help"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-side-table-dragon-player",
+              "cells": [
+                {
+                  "sv-SE": "Dragon Bonus · Player",
+                  "en": "Dragon Bonus · Player"
+                },
+                {
+                  "sv-SE": "Player vinner med natural eller vinner en omgång utan natural med minst fyra poäng. En oavgjord natural ger push.",
+                  "en": "Player wins with a natural or wins a non-natural coup by at least four points. A natural tie pushes."
+                },
+                {
+                  "sv-SE": "Natural 1:1. Marginal 4–9 betalar 1:1, 2:1, 4:1, 6:1, 10:1, 30:1.",
+                  "en": "Natural 1:1. Margins 4–9 pay 1:1, 2:1, 4:1, 6:1, 10:1, 30:1."
+                },
+                {
+                  "sv-SE": "2,65 %",
+                  "en": "2.65%"
+                }
+              ],
+              "source_ids": [
+                "ba-sides"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-side-table-dragon-banker",
+              "cells": [
+                {
+                  "sv-SE": "Dragon Bonus · Banker",
+                  "en": "Dragon Bonus · Banker"
+                },
+                {
+                  "sv-SE": "Samma träffdefinition för Banker.",
+                  "en": "The equivalent winning condition for Banker."
+                },
+                {
+                  "sv-SE": "Samma betalningar som i Player-raden.",
+                  "en": "Same payouts as for Player above."
+                },
+                {
+                  "sv-SE": "9,37 %",
+                  "en": "9.37%"
+                }
+              ],
+              "source_ids": [
+                "ba-sides"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-side-table-dragon-7",
+              "cells": [
+                {
+                  "sv-SE": "Dragon 7",
+                  "en": "Dragon 7"
+                },
+                {
+                  "sv-SE": "Banker vinner med tre kort och sju poäng i EZ Baccarat.",
+                  "en": "Banker wins with three cards and a total of seven in EZ Baccarat."
+                },
+                {
+                  "sv-SE": "40:1",
+                  "en": "40:1"
+                },
+                {
+                  "sv-SE": "7,61 %",
+                  "en": "7.61%"
+                }
+              ],
+              "source_ids": [
+                "ba-ez"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-side-table-panda-8",
+              "cells": [
+                {
+                  "sv-SE": "Panda 8",
+                  "en": "Panda 8"
+                },
+                {
+                  "sv-SE": "Player vinner med tre kort och åtta poäng i EZ Baccarat.",
+                  "en": "Player wins with three cards and a total of eight in EZ Baccarat."
+                },
+                {
+                  "sv-SE": "25:1",
+                  "en": "25:1"
+                },
+                {
+                  "sv-SE": "10,19 %",
+                  "en": "10.19%"
+                }
+              ],
+              "source_ids": [
+                "ba-ez"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ba-sides",
+            "ba-help",
+            "ba-ez"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-side-scope",
+          "text": {
+            "sv-SE": "Perfect Pair och andra sidospel säljs med olika träffdefinitioner och tabeller. Siffrorna i tabellen gäller varje sidospel för sig och förutsätter en full sko. Ett vinnande sidospel kan sammanfalla med en förlust på huvudinsatsen.",
+            "en": "Perfect Pair and other side bets are offered with different winning conditions and paytables. The figures apply to each side bet separately and assume a full shoe. A winning side bet can coincide with a loss on the main bet."
+          },
+          "source_ids": [
+            "ba-sides",
+            "ba-help"
+          ],
+          "evidence_status": "variable"
+        }
+      ]
+    },
+    {
+      "id": "ba-myths",
+      "title": {
+        "sv-SE": "Resultathistorik, strategier och missuppfattningar",
+        "en": "Results history, systems and misconceptions"
+      },
+      "description": {
+        "sv-SE": "Skillnaden mellan en resultattavla, kortsammansättning och ekonomisk exponering.",
+        "en": "The difference between a results board, card composition and financial exposure."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ba-roads",
+          "text": {
+            "sv-SE": "Baccarat roads är visuella historiker. Bead Plate visar vanligen resultaten i ordning. Big Road grupperar följder av Player- och Banker-vinster och kan markera Tie. Big Eye Boy, Small Road och Cockroach Pig är härledda mönstervisningar som bygger på former i Big Road. Färger i de härledda vägarna beskriver mönstret, med en annan betydelse än Player eller Banker på huvudvägen.",
+            "en": "Baccarat roads are visual histories. Bead Plate typically lists results in order. Big Road groups sequences of Player and Banker wins and can mark ties. Big Eye Boy, Small Road and Cockroach Pig are derived displays of patterns in Big Road. Colours on the derived roads describe those patterns and have a different meaning from Player or Banker on the main road."
+          },
+          "source_ids": [
+            "ba-help",
+            "ba-road-rules"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-streaks",
+          "text": {
+            "sv-SE": "I en fysisk sko delas kort utan återläggning, så tidigare visade kort kan påverka de kvarvarande kortens sammansättning. En tavla över Banker, Player och Tie återger en sammanfattning av utfall. En lång Banker-svit gör inte Player till ett utfall som måste inträffa snart. Att höja insatsen efter vinst eller förlust, som i olika progressionssystem, ändrar exponeringen. Systemet i sig ändrar varken dragregeln eller tabellens avräkning.",
+            "en": "In a physical shoe, cards are dealt without replacement, so previously exposed cards can affect the composition of what remains. A Banker, Player and Tie board is a summary of outcomes. A long Banker streak does not make a Player win due. Raising stakes after wins or losses, as in progression systems, changes exposure. The system itself leaves both drawing rules and payout rules unchanged."
+          },
+          "source_ids": [
+            "ba-help",
+            "ba-math",
+            "ba-shoe"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ba-terms",
+      "title": {
+        "sv-SE": "Ordlista",
+        "en": "Glossary"
+      },
+      "description": {
+        "sv-SE": "Begrepp på svenska och engelska från baccaratbord och spelhjälp.",
+        "en": "Swedish and English terms used at baccarat tables and in game help."
+      },
+      "blocks": [
+        {
+          "type": "glossary",
+          "id": "ba-glossary",
+          "entries": [
+            {
+              "id": "ba-glossary-banker",
+              "term": {
+                "sv-SE": "Banker · banken",
+                "en": "Banker"
+              },
+              "definition": {
+                "sv-SE": "En av de två händerna i Punto Banco. I äldre varianter kan ordet också syfta på den deltagare som håller banken.",
+                "en": "One of two hands in Punto Banco. In older variants the word may also mean the participant who holds the bank."
+              },
+              "source_ids": [
+                "ba-traditional"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-bead",
+              "term": {
+                "sv-SE": "Bead Plate · resultatruta",
+                "en": "Bead Plate"
+              },
+              "definition": {
+                "sv-SE": "Visar enskilda spelresultat i tidsordning.",
+                "en": "Displays individual results in time order."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-big-road",
+              "term": {
+                "sv-SE": "Big Road · huvudvägen",
+                "en": "Big Road"
+              },
+              "definition": {
+                "sv-SE": "Visualiserar följder av vinster för Player och Banker.",
+                "en": "Visualises runs of Player and Banker wins."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-burn",
+              "term": {
+                "sv-SE": "Burn card · brännkort",
+                "en": "Burn card"
+              },
+              "definition": {
+                "sv-SE": "Kort som tas ur spel enligt bordets procedur.",
+                "en": "A card removed from play under table procedure."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-commission",
+              "term": {
+                "sv-SE": "Commission · provision",
+                "en": "Commission"
+              },
+              "definition": {
+                "sv-SE": "Avdrag på vissa vinster, vanligen Banker i standardmodellen.",
+                "en": "Deduction from specified wins, usually Banker in the standard model."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-coup",
+              "term": {
+                "sv-SE": "Coup · giv/omgång",
+                "en": "Coup · round"
+              },
+              "definition": {
+                "sv-SE": "En omgång med avräkning av de aktuella insatserna.",
+                "en": "A round in which the current wagers are settled."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-cut",
+              "term": {
+                "sv-SE": "Cut card · skär-/klippkort",
+                "en": "Cut card"
+              },
+              "definition": {
+                "sv-SE": "Markör som bland annat kan signalera när en fysisk sko närmar sig byte.",
+                "en": "Marker that may indicate an approaching physical shoe change."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-dragon",
+              "term": {
+                "sv-SE": "Dragon Bonus",
+                "en": "Dragon Bonus"
+              },
+              "definition": {
+                "sv-SE": "Sidospel på en vald hands natural eller vinstmarginal.",
+                "en": "A side bet on a chosen hand’s natural or winning margin."
+              },
+              "source_ids": [
+                "ba-sides"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-edge",
+              "term": {
+                "sv-SE": "Husets fördel · house edge",
+                "en": "House edge"
+              },
+              "definition": {
+                "sv-SE": "Förväntad nettoförlust per satsad enhet i en angiven modell.",
+                "en": "Expected net loss per unit staked under a specified model."
+              },
+              "source_ids": [
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-natural",
+              "term": {
+                "sv-SE": "Natural",
+                "en": "Natural"
+              },
+              "definition": {
+                "sv-SE": "Poäng 8 eller 9 på de två första korten.",
+                "en": "A total of eight or nine on the initial two cards."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-pair",
+              "term": {
+                "sv-SE": "Pair · par",
+                "en": "Pair"
+              },
+              "definition": {
+                "sv-SE": "Två kort av samma valör. Perfect Pair kräver också samma kortfärg.",
+                "en": "Two cards of the same rank. Perfect Pair also requires the same suit."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-player",
+              "term": {
+                "sv-SE": "Player · spelarhanden",
+                "en": "Player"
+              },
+              "definition": {
+                "sv-SE": "Den ena namngivna handen i Punto Banco.",
+                "en": "One of the named hands in Punto Banco."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-push",
+              "term": {
+                "sv-SE": "Push · insats tillbaka",
+                "en": "Push"
+              },
+              "definition": {
+                "sv-SE": "Avräkning utan vinst eller förlust av den insatsen.",
+                "en": "Settlement with no gain or loss on that stake."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-shoe",
+              "term": {
+                "sv-SE": "Shoe · kortsko",
+                "en": "Shoe"
+              },
+              "definition": {
+                "sv-SE": "Behållare för korten och, i speltermer, kortuppsättningen som delas ur.",
+                "en": "The dealing device and, in game terms, the stock of cards being dealt."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-side-bet",
+              "term": {
+                "sv-SE": "Side bet · sidospel",
+                "en": "Side bet"
+              },
+              "definition": {
+                "sv-SE": "Separat insats med egna villkor och utbetalningar.",
+                "en": "Separate wager with its own conditions and payouts."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-stand",
+              "term": {
+                "sv-SE": "Stand · stanna",
+                "en": "Stand"
+              },
+              "definition": {
+                "sv-SE": "Handen får inget ytterligare kort.",
+                "en": "The hand takes no further card."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-tie",
+              "term": {
+                "sv-SE": "Tie · oavgjort",
+                "en": "Tie"
+              },
+              "definition": {
+                "sv-SE": "Samma slutpoäng för båda händer.",
+                "en": "Equal final totals for both hands."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-glossary-third-card",
+              "term": {
+                "sv-SE": "Third card · tredje kortet",
+                "en": "Third card"
+              },
+              "definition": {
+                "sv-SE": "Det extra kort som kan ges enligt dragreglerna.",
+                "en": "The additional card that may be dealt under the drawing rules."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ba-help",
+            "ba-reg"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ba-faq-section",
+      "title": {
+        "sv-SE": "Vanliga frågor om baccarat",
+        "en": "Baccarat FAQs"
+      },
+      "description": {
+        "sv-SE": "Förtydliganden om de två händerna, provision och bordsformat.",
+        "en": "Clarifications about the two hands, commission and table formats."
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "id": "ba-faq",
+          "entries": [
+            {
+              "id": "ba-faq-player",
+              "question": {
+                "sv-SE": "Bestämmer deltagaren när ett tredje kort ska dras?",
+                "en": "Does the bettor decide whether a third card is drawn?"
+              },
+              "answer": {
+                "sv-SE": "Vid Punto Banco följer både Player och Banker automatiska regler. I Chemin de Fer kan deltagare ha dragbeslut.",
+                "en": "In Punto Banco, both Player and Banker follow automatic rules. Chemin de Fer may give participants drawing decisions."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-traditional"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-faq-tie",
+              "question": {
+                "sv-SE": "Vad händer med Banker och Player när det blir Tie?",
+                "en": "What happens to Banker and Player bets on a tie?"
+              },
+              "answer": {
+                "sv-SE": "De insatserna återbetalas normalt i standardmodellen. Tie och sidospel avräknas enligt sina egna villkor.",
+                "en": "Those stakes are usually returned in the standard model. Tie and side bets settle under their own rules."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-reg"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-faq-natural",
+              "question": {
+                "sv-SE": "Räknas en trekortsnia som natural?",
+                "en": "Is a three-card nine a natural?"
+              },
+              "answer": {
+                "sv-SE": "En natural måste vara åtta eller nio på de första två korten. En trekortsnia har nio poäng utan att vara en natural.",
+                "en": "A natural must score eight or nine on the initial two cards. A three-card nine scores nine but does not qualify as a natural."
+              },
+              "source_ids": [
+                "ba-help"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-faq-banker",
+              "question": {
+                "sv-SE": "Är No Commission samma regel överallt?",
+                "en": "Is No Commission the same rule everywhere?"
+              },
+              "answer": {
+                "sv-SE": "Nej. I en modell kan vinnande Banker-sexa betala hälften. Andra bord, som EZ, använder push på en särskild Banker-vinst.",
+                "en": "No. One model pays half on a Banker win with six. Other tables, such as EZ, apply a push to a specific Banker win."
+              },
+              "source_ids": [
+                "ba-help",
+                "ba-ez"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-faq-speed",
+              "question": {
+                "sv-SE": "Ändrar ett snabbare bord oddsen automatiskt?",
+                "en": "Does a faster table automatically change the odds?"
+              },
+              "answer": {
+                "sv-SE": "Omgångstiden i sig ingår inte i sannolikhetsmodellen. Bordets antal lekar, avräkningsregler och utbetalningar behöver jämföras separat.",
+                "en": "Round duration does not enter the probability model. The number of decks, settlement rules and payouts should be compared separately."
+              },
+              "source_ids": [
+                "ba-speed",
+                "ba-math"
+              ],
+              "evidence_status": "verified"
+            },
+            {
+              "id": "ba-faq-pairs",
+              "question": {
+                "sv-SE": "Varför kan Perfect Pair träffa trots att korten ser identiska ut?",
+                "en": "How can Perfect Pair hit with two identical-looking cards?"
+              },
+              "answer": {
+                "sv-SE": "I en sko med flera lekar finns flera kopior av samma valör och färg. I en vanlig enkel kortlek finns bara en av varje.",
+                "en": "A shoe containing several decks has multiple copies of a rank and suit. A standard single deck has only one of each."
+              },
+              "source_ids": [
+                "ba-help"
+              ],
+              "evidence_status": "verified"
+            }
+          ],
+          "source_ids": [
+            "ba-help"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ba-consumer",
+      "title": {
+        "sv-SE": "Risker och spelansvar",
+        "en": "Risks and safer gambling"
+      },
+      "description": {
+        "sv-SE": "Ekonomisk risk, svenska konsumentskydd och kontaktvägar för stöd.",
+        "en": "Financial risk, Swedish consumer safeguards and sources of support."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "id": "ba-risk",
+          "text": {
+            "sv-SE": "En session kan ge förlust trots insatser på båda händerna, eftersom provision, push och sidospel följer olika avräkningsregler. Fler omgångar på samma tid innebär fler tillfällen att riskera pengar.",
+            "en": "A session can produce a loss even when betting on both hands, because commission, pushes and side bets have different settlement rules. More rounds in the same time create more occasions to risk money."
+          },
+          "source_ids": [
+            "ba-help",
+            "ba-math",
+            "ba-speed"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-demo",
+          "text": {
+            "sv-SE": "Demospel med virtuella poäng har ingen insats eller vinst i riktiga pengar. Ett demoresultat säger inget om nästa omgång. Vid jämförelse mellan lägen behöver regler, utbetalningstabell och, där det är relevant, spelkonfiguration stämma överens.",
+            "en": "A demo with virtual credits has no real-money stake or prize. A demo result tells you nothing about the next round. Comparisons between modes require matching rules, paytables and, where relevant, game configurations."
+          },
+          "source_ids": [
+            "uk-demo",
+            "ba-help",
+            "ba-math",
+            "ba-speed"
+          ],
+          "evidence_status": "scope_limited"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-swe",
+          "text": {
+            "sv-SE": "Svensklicensierat onlinespel om pengar har 18-årsgräns. Licenshavaren ska registrera spelaren, erbjuda skydd som insättningsgränser och självavstängning samt vidta åtgärder vid tecken på överdrivet spelande. Insättningsgränser anges per dag, vecka och månad. En sänkning gäller omedelbart och en höjning får börja gälla tidigast efter 72 timmar. Spelregler och vinstmöjligheter ska vara lättillgängliga på svenska. Spelreklam ska vara måttfull och får inte riktas särskilt till personer under 18 år. Licens och webbadress kan kontrolleras i Spelinspektionens licensregister. Vid tvist kan konsumenten först klaga skriftligt hos spelbolaget och ta del av Konsumentverkets vägledning.",
+            "en": "Swedish-licensed real-money online gambling is restricted to people aged 18 or over. The licensee must register players, provide safeguards such as deposit limits and self-exclusion, and take action when signs of excessive gambling arise. Deposit limits are set by day, week and month. A decrease applies immediately and an increase can take effect only after at least 72 hours. Rules and opportunities to win must be readily available in Swedish. Gambling advertising must be moderate and cannot be directed specifically at people under 18. The Swedish Gambling Authority’s register lists licences and websites. In a dispute, consumers can first complain in writing to the operator and consult the Swedish Consumer Agency’s guidance."
+          },
+          "source_ids": [
+            "se-act",
+            "se-register",
+            "se-ordinance",
+            "se-responsibility",
+            "se-kov"
+          ],
+          "evidence_status": "verified"
+        },
+        {
+          "type": "paragraph",
+          "id": "ba-support",
+          "text": {
+            "sv-SE": "Spelpaus stänger av dig från spel som kräver registrering hos aktörer med svensk licens. Stödlinjen ger kostnadsfritt och anonymt stöd för spelare och närstående på 020‑81 91 00 och via chatt.",
+            "en": "Spelpaus lets you self-exclude from gambling that requires registration with Swedish-licensed operators. Stödlinjen offers free, anonymous support to players and people close to them via chat and by phone on 020‑81 91 00."
+          },
+          "source_ids": [
+            "se-spelpaus",
+            "se-support"
+          ],
+          "evidence_status": "verified"
+        }
+      ]
+    }
+  ],
+  "mathematical_references": [
+    {
+      "id": "ba-eight-deck-enumeration-ordered-six-card-prefixes",
+      "value": 4998398275503360,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "ordered_six_card_prefixes",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-counts-tie",
+      "value": 475627426473216,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "counts_tie",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-counts-banker",
+      "value": 2292252566437888,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "counts_banker",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-counts-banker-6",
+      "value": 269232304455680,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "counts_banker_6",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-counts-banker-3-7",
+      "value": 112633011329024,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "counts_banker_3_7",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-counts-player",
+      "value": 2230518282592256,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "counts_player",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-counts-player-3-8",
+      "value": 172660763262976,
+      "metric": "combination_count",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "counts_player_3_8",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-banker",
+      "value": 45.859742263,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_banker",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-player",
+      "value": 44.624660934,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_player",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-tie",
+      "value": 9.515596802,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_tie",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-banker-edge",
+      "value": 1.057905784,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_banker_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-player-edge",
+      "value": 1.235081329,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_player_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-tie8-edge",
+      "value": 14.359628779,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_tie8_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-tie9-edge",
+      "value": 4.844031976,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_tie9_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-super6-edge",
+      "value": 1.458104464,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_super6_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-ez-edge",
+      "value": 1.018300757,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_ez_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-dragon-player",
+      "value": 2.651674532,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_dragon_player",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-dragon-banker",
+      "value": 9.373074013,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_dragon_banker",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-dragon7-edge",
+      "value": 7.611334472,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_dragon7_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-eight-deck-enumeration-probabilities-panda8-edge",
+      "value": 10.187632169,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+          "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+        }
+      },
+      "basis": "probabilities_panda8_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "model_id": "ba-eight-deck-enumeration",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-pair-math-rank-pair",
+      "value": 7.469879518,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Åtta fulla lekar före given. Perfect Pair betalar 25:1 vid minst en exakt träff, också om båda träffar.",
+          "en": "Eight complete decks before the deal. Perfect Pair pays 25:1 for at least one exact match, including when both qualify."
+        }
+      },
+      "basis": "rank_pair",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math"
+      ],
+      "model_id": "ba-pair-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-pair-math-rank-pair-edge",
+      "value": 10.361445783,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Åtta fulla lekar före given. Perfect Pair betalar 25:1 vid minst en exakt träff, också om båda träffar.",
+          "en": "Eight complete decks before the deal. Perfect Pair pays 25:1 for at least one exact match, including when both qualify."
+        }
+      },
+      "basis": "rank_pair_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math"
+      ],
+      "model_id": "ba-pair-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-pair-math-perfect-any",
+      "value": 3.345023425,
+      "metric": "probability_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Åtta fulla lekar före given. Perfect Pair betalar 25:1 vid minst en exakt träff, också om båda träffar.",
+          "en": "Eight complete decks before the deal. Perfect Pair pays 25:1 for at least one exact match, including when both qualify."
+        }
+      },
+      "basis": "perfect_any",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math"
+      ],
+      "model_id": "ba-pair-math",
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-pair-math-perfect-edge",
+      "value": 13.029390961,
+      "metric": "house_edge_percent",
+      "assumptions": {
+        "model": {
+          "sv-SE": "Åtta fulla lekar före given. Perfect Pair betalar 25:1 vid minst en exakt träff, också om båda träffar.",
+          "en": "Eight complete decks before the deal. Perfect Pair pays 25:1 for at least one exact match, including when both qualify."
+        }
+      },
+      "basis": "perfect_edge",
+      "verification": "exact_calculation",
+      "source_ids": [
+        "ba-help",
+        "ba-math"
+      ],
+      "model_id": "ba-pair-math",
+      "evidence_status": "recalculated"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ba-history",
+      "publisher": "Theodore Whiting / UNLV",
+      "title": "The History of Baccarat",
+      "url": "https://oasis.library.unlv.edu/occ_papers/20/",
+      "type": "history",
+      "scope": {
+        "sv-SE": "Dokumenterade hållpunkter och problem med äldre upphovsberättelser.",
+        "en": "Documented milestones and problems with origin stories."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-traditional",
+      "publisher": "Pagat",
+      "title": "Baccarat",
+      "url": "https://www.pagat.com/banking/baccarat.html",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Chemin de Fer, Baccarat Banque och Punto Banco.",
+        "en": "Chemin de Fer, Baccarat Banque and Punto Banco."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-reg",
+      "publisher": "Massachusetts Gaming Commission",
+      "title": "Minibaccarat Rules",
+      "url": "https://massgaming.com/wp-content/uploads/RULES-Minibaccarat-9-16-2026.pdf",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Baccarat och minibaccarat som dokumenterade bordsexempel.",
+        "en": "Baccarat and minibaccarat as documented table examples."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-help",
+      "publisher": "Pragmatic Play",
+      "title": "Live Baccarat / No Commission Baccarat / Speed Baccarat Game Help",
+      "url": "https://cdn-sp.kertn.net/assets/cms/App_Data/20e8c524-e223-48de-9382-7401c87cd065/PDFs/GameRules/Pragmatic/GamerulesEN/Baccarat.pdf",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Studioregler återgivna av operatör. Huvudspelet, par, Perfect Pair och mått för livevarianter.",
+        "en": "Studio rules hosted by an operator. Main game, pairs, Perfect Pair and live variants."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-math",
+      "publisher": "Wizard of Odds",
+      "title": "Baccarat Basics",
+      "url": "https://wizardofodds.com/games/baccarat/basics/",
+      "type": "math_reference",
+      "scope": {
+        "sv-SE": "Sannolikheter och husfördel med angivet antal lekar.",
+        "en": "Probabilities and house edges for specified deck counts."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-sides",
+      "publisher": "Wizard of Odds",
+      "title": "Baccarat Side Bets",
+      "url": "https://wizardofodds.com/games/baccarat/side-bets/",
+      "type": "math_reference",
+      "scope": {
+        "sv-SE": "Utbetalningar och kombinatorik för bland annat Dragon Bonus.",
+        "en": "Payouts and combinatorics for Dragon Bonus and other side bets."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-ez",
+      "publisher": "Wizard of Odds",
+      "title": "EZ Baccarat",
+      "url": "https://wizardofodds.com/games/ez-baccarat/",
+      "type": "math_reference",
+      "scope": {
+        "sv-SE": "Push på Banker med trekortsju samt Dragon 7 och Panda 8.",
+        "en": "Banker push on three-card seven, Dragon 7 and Panda 8."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-speed",
+      "publisher": "Evolution",
+      "title": "Speed Baccarat",
+      "url": "https://games.evolution.com/live-casino/live-baccarat/speed-baccarat/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Ett dokumenterat livebord med kortare omgångstid.",
+        "en": "A documented live table with a shorter round duration."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-nocomm",
+      "publisher": "Evolution",
+      "title": "No Commission Baccarat",
+      "url": "https://games.evolution.com/live-casino/live-baccarat/no-commission-baccarat/",
+      "type": "studio",
+      "scope": {
+        "sv-SE": "Ett exempel på provisionsfritt livebord med ändrad avräkning.",
+        "en": "A no-commission live table with modified settlement."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-road-rules",
+      "publisher": "Pragmatic Play",
+      "title": "Super 8 Baccarat – game rules",
+      "url": "https://cdn-sp.kertn.net/assets/cms/App_Data/20e8c524-e223-48de-9382-7401c87cd065/PDFs/GameRules/Pragmatic/GamerulesEN/Super8Baccarat.pdf#page=17",
+      "type": "game_rules",
+      "scope": {
+        "sv-SE": "Dokumenterat exempel på huvudväg och härledda roads.",
+        "en": "Documented example of the main road and derived roads."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "ba-shoe",
+      "publisher": "Wizard of Odds",
+      "title": "Card Counting in Baccarat",
+      "url": "https://wizardofodds.com/games/baccarat/card-counting/",
+      "type": "math_reference",
+      "scope": {
+        "sv-SE": "Skillnad mellan faktisk kortsammansättning och en enkel resultathistorik.",
+        "en": "Difference between actual card composition and a simple results history."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-act",
+      "publisher": "Sveriges riksdag",
+      "title": "Spellag (2018:1138)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "Licens, registrering, åldersgräns, spelansvar och marknadsföring.",
+        "en": "Licensing, registration, age limits, gambling safeguards and marketing."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-register",
+      "publisher": "Spelinspektionen",
+      "title": "Licensregistret",
+      "url": "https://www2.spelinspektionen.se/licens-o-tillstand/licensregister/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Kontroll av svenska licenser och webbplatser.",
+        "en": "Checking Swedish licences and websites."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-ordinance",
+      "publisher": "Sveriges riksdag",
+      "title": "Spelförordning (2018:1475)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spelforordning-20181475_sfs-2018-1475/",
+      "type": "legislation",
+      "scope": {
+        "sv-SE": "11 kap. 3 §, tidsperioder och ändring av insättningsgränser.",
+        "en": "Chapter 11, section 3: periods and changes for deposit limits."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-responsibility",
+      "publisher": "Spelinspektionen",
+      "title": "Spelansvar",
+      "url": "https://www.spelinspektionen.se/spelare/spelansvar/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Omsorgsplikt, gränser och konsumentskydd.",
+        "en": "Duty of care, limits and consumer protection."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-kov",
+      "publisher": "Konsumentverket",
+      "title": "Spel om pengar och problem med spelbolag",
+      "url": "https://www.konsumentverket.se/varor-och-tjanster/onlinespel-och-problem-med-spelbolag/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Måttfull marknadsföring och konsumentvägledning vid tvister.",
+        "en": "Moderate marketing and consumer guidance for disputes."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-spelpaus",
+      "publisher": "Spelinspektionen",
+      "title": "Så här fungerar Spelpaus",
+      "url": "https://www.spelpaus.se/sa-har-fungerar-det/",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Nationell självavstängning och dess omfattning.",
+        "en": "National self-exclusion and its scope."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "se-support",
+      "publisher": "Stödlinjen",
+      "title": "Stödlinjen för spelare och anhöriga",
+      "url": "https://stodlinjen.se/",
+      "type": "support",
+      "scope": {
+        "sv-SE": "Kostnadsfritt och anonymt stöd via telefon och chatt.",
+        "en": "Free, anonymous support by phone and chat."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    },
+    {
+      "id": "uk-demo",
+      "publisher": "UK Gambling Commission",
+      "title": "Remote gambling and software technical standards – RTS 6: Result determination for play-for-free games",
+      "url": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games",
+      "type": "regulator",
+      "scope": {
+        "sv-SE": "Brittisk teknisk referens för jämförbarhet inom föreskriftens tillämpningsområde.",
+        "en": "British technical reference on comparability within the scope of the standard."
+      },
+      "checked_on": "2026-12-11",
+      "access_status": "directly_reviewed"
+    }
+  ],
+  "calculation_models": [
+    {
+      "id": "ba-eight-deck-enumeration",
+      "title": {
+        "sv-SE": "Exakt åttaleksmodell",
+        "en": "Exact eight-deck model"
+      },
+      "model": {
+        "sv-SE": "En full sko med 416 kort, utan återläggning, med Punto Bancos regler för natural och tredje kortet.",
+        "en": "A full 416-card shoe, without replacement, with Punto Banco natural and third-card rules."
+      },
+      "method": {
+        "sv-SE": "Gruppera korten efter poängvärde och vikta varje ordnad dragning med återstående antal kort av värdet. För avslut efter fyra eller fem kort kompletteras vikten med oanvända positioner till sex. Sexkortsprefixen kontrolleras mot publicerade Banker-, Player- och Tie-antal. Sidospelen Dragon Bonus, Dragon 7 och Panda 8 beräknas ur samma dragträd.",
+        "en": "Group cards by point value and weight each ordered draw by the remaining count at that value. For coups that end after four or five cards, extend each weight with unused positions up to six. Compare six-card prefixes with the published Banker, Player and Tie counts. Dragon Bonus, Dragon 7 and Panda 8 use the same draw tree."
+      },
+      "values": {
+        "ordered_six_card_prefixes": 4998398275503360,
+        "counts": {
+          "tie": 475627426473216,
+          "banker": 2292252566437888,
+          "banker_6": 269232304455680,
+          "banker_3_7": 112633011329024,
+          "player": 2230518282592256,
+          "player_3_8": 172660763262976
+        },
+        "probabilities": {
+          "banker": 0.458597422632763,
+          "player": 0.44624660934359683,
+          "tie": 0.0951559680236402,
+          "banker_edge": 0.010579057842472012,
+          "player_edge": 0.012350813289166138,
+          "tie8_edge": 0.14359628778723826,
+          "tie9_edge": 0.04844031976359808,
+          "super6_edge": 0.014581044639718807,
+          "ez_edge": 0.010183007571213657,
+          "dragon_player": 0.02651674532036616,
+          "dragon_banker": 0.09373074012531578,
+          "dragon7_edge": 0.07611334472442846,
+          "panda8_edge": 0.10187632169321352
+        }
+      },
+      "source_ids": [
+        "ba-help",
+        "ba-math",
+        "ba-ez",
+        "ba-sides"
+      ],
+      "evidence_status": "recalculated"
+    },
+    {
+      "id": "ba-pair-math",
+      "title": {
+        "sv-SE": "Kombinatorik för sidospel på par",
+        "en": "Pair-bet combinatorics"
+      },
+      "model": {
+        "sv-SE": "Åtta fulla lekar före given. Perfect Pair betalar 25:1 vid minst en exakt träff, också om båda träffar.",
+        "en": "Eight complete decks before the deal. Perfect Pair pays 25:1 for at least one exact match, including when both qualify."
+      },
+      "method": {
+        "sv-SE": "Valörpar har sannolikhet 31/415. Ett perfekt par på en viss hand har 7/415. Vid träff på första handen återstår 6 kopior av dess identitet och 8 av var och en av de övriga 51. Dra bort sannolikheten för träff på båda från summan av respektive hands träffchans. För netto b:1 och förlust i övrigt är husfördelen 1 − (b+1)p.",
+        "en": "A rank pair has probability 31/415. An exact pair on one hand has 7/415. Conditional on the first hand qualifying, there are six copies of its card identity and eight of each of the other 51. Subtract the probability that both qualify from the sum of the individual probabilities. For net b:1 and a loss otherwise, the house edge is 1 − (b+1)p."
+      },
+      "values": {
+        "rank_pair": 0.0746987951807229,
+        "rank_pair_edge": 0.10361445783132531,
+        "perfect_any": 0.03345023424575235,
+        "perfect_edge": 0.1302939096104388
+      },
+      "source_ids": [
+        "ba-help",
+        "ba-math"
+      ],
+      "evidence_status": "recalculated"
+    }
+  ]
+}

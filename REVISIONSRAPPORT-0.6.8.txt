@@ -1,0 +1,11 @@
+SPELHÖRNAN 0.6.8 — 2026-12-10
+Utvecklingsbas: 0.6.7.1, originalarkiv oförändrat.
+SH-UI-022: Fokusmarkering vid musklick borttagen i bibliotekets sökfält; tangentbordsfokus kvar.
+SH-UI-023: Startsiderubrik ändrad på svenska och engelska. Bibliotekets navigering oförändrad.
+SH-FUNC-001: URL-parametern language följer valt språk, currency=VC0 oförändrad. Aktiv iframe laddas om vid språkbyte.
+SH-FUNC-002: Direktladdning efter val av extern demotjänst. Första gången per sidladdning krävs tillåtelse; valet lagras enbart i sidans minne och kan återkallas. Tidgräns 20 s och försök igen vid utebliven iframe-load. En iframe-load är inte bevis för fungerande spel. Full cookiegranskning och samtyckeslösning före publicering återstår.
+SH-FUNC-003: Startsidan väljer upp till 20 spel växelvis från aktiva studior, 7/7/6 i denna version.
+SH-CONT-001/002: 40 ägarlevererade länkar och WebP-bilder, 20 NetEnt och 20 Red Tiger. Totalt 60 spel. Bildytor 4:3 cover; positioner anpassade, originalbilder bevarade. Bildbeskärning prioriterar speltitlar; viss beskärning av motiv/logotyper är ofrånkomlig.
+TEST: node --check app.js PASS. Chromium med direkt inläst HTML/CSS/JS (extern navigering/file:// blockerad i testmiljön): 60/60 svenska och 60/60 engelska iframe-URL:er, studiofilter 20/20/20/0/0, 60 alla, sökfält, global sökning, startsida 20 (7/7/6), tillåtelse/återkallelse, iframe tas bort vid sidbyte, 390 px utan horisontellt överflöde i biblioteket, inga JS-sidfel. 60/60 WebP-filer verifierade med Pillow. Visuell förhandsgranskning av nya 4:3-beskärningar utförd; slutlig kontroll hos produktägare återstår.
+Begränsningar: Ingen verklig PLAYIN-uppspelning verifierad, varken svenska eller engelska. Windows/file://, mobilspel, leverantörens cookie- och bildrättigheter ej verifierade. Inga nya casinoreklamlänkar. Ej avsedd för offentlig publicering.
+Status: AWAITING PRODUCT OWNER UAT.
