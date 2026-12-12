@@ -1,0 +1,10 @@
+SPELHÖRNAN 0.9.6 — revisionsrapport
+Versionsbas: 0.9.5
+Ändrade filer: index.html, style.css, app.js.
+- Om Spelhörnan: förenklad tvåspråkig verksamhetstext.
+- Kontakta oss: e-post, Instagram och TikTok med ikoner; TikTok även i footer.
+- Cookiebanner: godkänt koncept 02, två språk, sparar accept och reject, återöppning via Cookieinställningar. Ingen ny spårning. Valet är en lokal preferens, inte en komplett samtyckesplattform.
+- Åtta etiketter Designförhandsvisning borttagna; utvecklingsformuleringar ersatta i publika informationssidor. Reserverade annonsytor och interna revisionsrapporter bevarade.
+- noindex,nofollow kvar. Övriga sportavsnitt oförändrade vid DOM-jämförelse.
+- JavaScript-syntax, statiska HTML-ID:n, två TikTok-länkar och fyra simulerade samtyckesstartlägen med accept/reject/återöppning kontrollerade.
+Kvar inför lansering: verifiera verkligt cookie-/lagringsbeteende, tredjepartsramar, drift, personuppgiftsansvarig, rättsliga grunder, mottagare, lagringstider, överföringar och juridisk text. Befintligt lokalt file://-undantag för demospel kvarstår; det får inte användas som produktionskonfiguration. Webbplatsen är inte lanseringsgodkänd.

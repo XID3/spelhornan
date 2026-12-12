@@ -190,3 +190,36 @@ function renderOperatorPages082(){
 renderOperatorPages082();
 if(location.hash.startsWith('#casinon/bolag-'))route();
 document.querySelector('#language').addEventListener('click',()=>{renderOperatorPages082();if(location.hash.startsWith('#casinon/bolag-'))route();});
+
+// 0.9.3: compact-card pointer navigation. The existing anchor stays the sole keyboard link.
+(() => {
+  const selector = '.demo-card76, .catalogue-card731.review-card75';
+  const interactive = 'a, button, input, select, textarea, label, [role="button"], [contenteditable]';
+  let gesture = null;
+  const cardOf = e => e.target instanceof Element ? e.target.closest(selector) : null;
+  document.addEventListener('pointerdown', e => {
+    const card = cardOf(e);
+    gesture = card && e.isPrimary && e.button === 0 ? {card, id:e.pointerId, x:e.clientX, y:e.clientY, moved:false} : null;
+  }, {capture:true, passive:true});
+  document.addEventListener('pointermove', e => {
+    if (gesture && gesture.id === e.pointerId && Math.hypot(e.clientX-gesture.x,e.clientY-gesture.y)>10) gesture.moved=true;
+  }, {capture:true, passive:true});
+  document.addEventListener('pointercancel', e => {
+    if (gesture && gesture.id === e.pointerId) gesture.moved=true;
+  }, {capture:true, passive:true});
+  document.addEventListener('pointerup', e => {
+    if (gesture && gesture.id === e.pointerId && (cardOf(e)!==gesture.card || Math.hypot(e.clientX-gesture.x,e.clientY-gesture.y)>10)) gesture.moved=true;
+  }, {capture:true, passive:true});
+  document.addEventListener('click', e => {
+    const card=cardOf(e);
+    if (!card || e.detail===0 || e.button!==0) return;
+    const blocked=gesture && (gesture.moved || gesture.card!==card);
+    gesture=null;
+    if (blocked) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    if (e.target.closest(interactive) || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || window.getSelection()?.toString()) return;
+    const link=card.querySelector('.demo-info-link76[href], .source-link751[href]');
+    if (!link || !link.getAttribute('href')) return;
+    e.preventDefault();
+    link.click();
+  }, true);
+})();

@@ -1,0 +1,24 @@
+SPELHÖRNAN 0.9.5 – ändringsrapport 2026-12-12
+Bas: Spelhornan-0.9.4.zip. Ingen ändring av separat Codex-arbete.
+
+Basket: senaste SH-SPORT-006-BASKETBALL-DELIVERY(1).zip lästes och jämfördes mot de båda språkens HTML. Alla 23 block fanns redan representerade (22 ordagrant, stödblocket med länkar som separat HTML). Ingen dubblering. Två nya underrubriker och två förklarande stycken om kombinerad spelarstatistik, PRA, double/triple-double, usage och assist percentage. Sju kategorier och tidigare tabell bevarade. NBA:s ordlista användes som kompletterande referens. Inga nya lönsamhetslöften.
+
+Tre marknadssidor: Spellagen (3), Spelinspektionen (3), Dina rättigheter (4) kategorier. Fyra informationssidor: Integritetspolicy (3), Cookiepolicy (3), Användarvillkor (3), Cookieinställningar (1). Samma guidekomponent och tvåspråkig struktur. Två footer-länkar borttagna; provisionstext bevarad. Annonsförhandsvisning döljs på marknads- och informationssidor.
+Cookieinställningar: återkalla befintligt demotillstånd i sidminnet och rensa sh-language i localStorage. Ingen ny analysfunktion eller spårning. Befintlig file://-bypass för demo bevarad; detta är en lokal förhandsvisning, inte produktionsgodkännande.
+
+Källor kontrollerade 2026-12-12:
+https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/
+https://www.spelinspektionen.se/spelare/spelansvar/
+https://www.spelinspektionen.se/om-oss/
+https://www2.spelinspektionen.se/licens-o-tillstand/licensregister/
+https://www2.spelinspektionen.se/spelare/vart-ska-jag-anmala/
+https://www.spelinspektionen.se/lagar-regler/olagligt-spel/vad-ar-olaglig-spelverksamhet/
+https://www.konsumentverket.se/varor-och-tjanster/onlinespel-och-problem-med-spelbolag/
+https://www.konsumentverket.se/nyhet/spelbolag-kritiseras-av-konsumentverket/
+https://www.imy.se/vanliga-fragor-och-svar/vad-ska-en-integritetspolicy-innehalla/
+https://www.pts.se/internet-och-telefoni/kakor-cookies
+https://www.nba.com/stats/help/glossary
+
+Test: 27 kategorikopplingar på åtta berörda sidor, unika nya ID:n, båda språkens datafält, ett initialt synligt panelinnehåll per sida, footer-länkar, noindex,nofollow, JavaScript-syntax och oförändrade övriga sektioner kontrollerade statiskt. Webbläsartest försöktes med Chromium/Playwright men lokal HTTP-navigering blockerades av administratör (ERR_BLOCKED_BY_ADMINISTRATOR). Därför är faktisk navigation, visuell layout, mobil och samtyckesfunktion ej verifierade i webbläsare.
+
+Inför lansering: personuppgiftsansvarig, rättsliga grunder, driftleverantörer, lagringstider, faktiska tredjepartscookies och eventuell överföring måste fastställas; policyerna är preliminära och inte juridiskt slutgodkända. Fullständig källgranskning av befintligt basketunderlag ej upprepad. Ingen publicering. Inga ändringar i CSS, bilder eller övriga guider.
