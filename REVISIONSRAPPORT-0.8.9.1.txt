@@ -1,0 +1,6 @@
+0.8.9.1 — Svensk spellicens, sex tvåspråkiga avsnitt; startsidans två navigeringslänkar korrigerade. Övriga filer oförändrade. Interna granskningskällor 2026-12-12: spellag (2018:1138) kap 3–14, 16, 19; https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/spellag-20181138_sfs-2018-1138/
+https://www.spelinspektionen.se/licens-o-tillstand/sa-gar-ansokan-till/
+https://www.spelinspektionen.se/spelare/spela-sakert/riskfyllt-att-spela-olicensierat
+https://www.skatteverket.se/privat/skatter/arbeteochinkomst/inkomster/vinsterispelochtavlingar
+Juridiskt slutgodkännande återstår.
+Statisk kontroll: 6/6 knappar har paneler och språkfält; en aktiv panel; startsidelänkar, noindex,nofollow och CSS-parser godkända. Chromium file:// blockerades av administratörspolicy; visuella och interaktiva tester ej verifierade.

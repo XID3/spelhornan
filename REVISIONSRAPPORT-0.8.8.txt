@@ -1,0 +1,7 @@
+Spelhörnan 0.8.8 – lokal ishockeyguide
+Bas: 0.8.7, inte Codex tekniska gren.
+Ändrade filer: index.html (ishockeysektion och tillbaka-knappar i 16 sportguider), utveckling/SH-HOCKEY-001-Data.json (intern), denna rapport.
+17 flikar: separata regler och spelansvar, matematik och målvaktsstatistik. 17 redaktionella tabeller/124 rader, 65 ordlisteposter, 19 FAQ, båda språk. Alla redaktionella block från Work inkluderade. Stödvägar bevarade. NHL-regelversion 2026/27 behöver fortsatt kontroll före publicering.
+Statisk kontroll: flikar, tabeller, länkmål, språkfält, noindex och oförändrad HTML utanför sportguider.
+Integrera endast dessa ändringar i Codex senaste gren; ersätt inte hela repositoryt.
+Webbläsartest försöktes med Chromium via file:// och lokal HTTP, båda blockerades av miljön (ERR_BLOCKED_BY_ADMINISTRATOR). Visuell och interaktiv acceptans återstår.

@@ -1,0 +1,10 @@
+Spelhörnan 0.8.9 — lokal designuppdatering
+Bas: användarens Spelhornan-0.8.8(1).zip.
+Ändringar: endast tillägg i style.css, avgränsat till startsidan.
+- Alla guider och Visa alla spel använder befintlig kopparguldfärg och knappstandard.
+- Den svenska spelmarknaden: fyra befintliga informationsposter i enhetliga kort med ram och avstånd. Rubriker, texter och länkmål bevarade.
+- Spelansvar & stöd: enhetlig panel och tydliga stödknappar.
+- Responsiva regler; gemensam CSS för båda språk.
+Ingen ny undersida, ingen ändring av HTML, JavaScript, innehåll, footer eller lanseringsspärr.
+Codex tekniska gren ej berörd. Integrera CSS-tillägget separat vid framtida sammanfogning.
+Kontroll: ursprungliga filer jämförda byte för byte; endast style.css ändrad. CSS-syntax och berörda HTML-selektorer/länkmål samt noindex verifierade statiskt. Chromium kunde inte öppna lokal fil (ERR_BLOCKED_BY_ADMINISTRATOR); visuellt test ej verifierat.

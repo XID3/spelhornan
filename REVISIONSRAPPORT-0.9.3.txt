@@ -1,0 +1,9 @@
+Spelhörnan 0.9.3 – ändringsrapport
+Versionsbas: 0.9.2.1
+Research: SH-SPORT-006-BASKETBALL-DELIVERY.zip
+Basket: 7 kategorier, 23 tvåspråkiga researchblock, 16 nya underrubriker, tidigare statistiktabell och stödvägar bevarade.
+Inga ändringar i övriga HTML-sektioner eller stilmallen.
+Småkorten (demo och katalog) aktiverar befintlig länk även vid klick på kortytan. Inga nya länkmål eller ändrade länkattribut. Sveprörelser över 10 px och avbrutna pekgester blockeras; befintlig länk för tangentbord bevaras. Större erbjudandekort med flera kontroller lämnas orörda.
+Researchens källor har inte granskats oberoende på nytt; aktuellt svenskt spelutbud per operatör är inte heltäckande verifierat.
+
+Tester: ZIP CRC godkänd; 7/7 kategorikopplingar, språkfält, tillbakalänk, noindex,nofollow och byteidentisk HTML utanför basketsektionen verifierade statiskt. Node syntaxkontroll godkänd. 13/13 simulerade pek-/klicktester godkända. Chromium blockerade lokal filnavigation (ERR_BLOCKED_BY_ADMINISTRATOR), så faktisk visuell kontroll, språkbyte och mobilinteraktion återstår.

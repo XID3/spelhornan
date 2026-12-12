@@ -1,0 +1,7 @@
+Spelhörnan 0.8.7 – lokal fotbollsguide
+Bas: 0.8.6.2, inte Codex tekniska gren.
+Ändringar: index.html (endast sektionen sports-sport-fotboll), utveckling/SH-FOOTBALL-001-Data.json (intern).
+17 flikar, 19 innehållstabeller, 124 rader, 102 ordlisteposter, 28 FAQ, båda språk.
+Befintlig CSS och JS återanvänds. Källregister laddas inte av sidan.
+Statisk kontroll: 17 flikar och paneler, språkfält, tabeller, noindex, övrig HTML byte-identisk. Webbläsartest inte utfört.
+Integrera endast fotbollsdelen och intern data i Codex senaste gren; ersätt inte hela repositoryt. Kontrollera rutter, metadata och testgrind efter integration.
